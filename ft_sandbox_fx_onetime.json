@@ -1,0 +1,98 @@
+{
+ "generated_utc": "2026-12-08 19:44:46",
+ "prod_build": {
+  "n": 1844,
+  "wins": 1093,
+  "wr": 59.27,
+  "lo": 56.33,
+  "hi": 62.22,
+  "lo_naive": 57.03,
+  "hi_naive": 61.52,
+  "days": 417,
+  "ev_per_1": 0.0669,
+  "per_day": 3.56,
+  "ev_day": 0.2382
+ },
+ "tried": [
+  {
+   "name": "one ticket per agreement",
+   "stack": 2,
+   "one_per_bar": true,
+   "build": {
+    "n": 1143,
+    "wins": 688,
+    "wr": 60.19,
+    "lo": 56.8,
+    "hi": 63.58,
+    "lo_naive": 57.35,
+    "hi_naive": 63.03,
+    "days": 416,
+    "ev_per_1": 0.0835,
+    "per_day": 2.21,
+    "ev_day": 0.1845
+   }
+  },
+  {
+   "name": "stack 1",
+   "stack": 1,
+   "one_per_bar": false,
+   "build": {
+    "n": 881,
+    "wins": 522,
+    "wr": 59.25,
+    "lo": 55.8,
+    "hi": 62.7,
+    "lo_naive": 56.01,
+    "hi_naive": 62.5,
+    "days": 416,
+    "ev_per_1": 0.0665,
+    "per_day": 1.7,
+    "ev_day": 0.113
+   }
+  }
+ ],
+ "beats_on_build": true,
+ "prod_later": {
+  "n": 413,
+  "wins": 249,
+  "wr": 60.29,
+  "lo": 54.58,
+  "hi": 66.0,
+  "lo_naive": 55.57,
+  "hi_naive": 65.01,
+  "days": 95,
+  "ev_per_1": 0.0852,
+  "per_day": 3.39,
+  "ev_day": 0.2888
+ },
+ "chosen": {
+  "name": "one ticket per agreement",
+  "build": {
+   "n": 1143,
+   "wins": 688,
+   "wr": 60.19,
+   "lo": 56.8,
+   "hi": 63.58,
+   "lo_naive": 57.35,
+   "hi_naive": 63.03,
+   "days": 416,
+   "ev_per_1": 0.0835,
+   "per_day": 2.21,
+   "ev_day": 0.1845
+  },
+  "later": {
+   "n": 258,
+   "wins": 152,
+   "wr": 58.91,
+   "lo": 52.75,
+   "hi": 65.08,
+   "lo_naive": 52.91,
+   "hi_naive": 64.92,
+   "days": 94,
+   "ev_per_1": 0.0605,
+   "per_day": 2.11,
+   "ev_day": 0.1277
+  },
+  "beats_prod_later": false
+ }
+}

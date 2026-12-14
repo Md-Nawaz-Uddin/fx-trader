@@ -1,0 +1,954 @@
+{
+ "generated_utc": "2026-12-07 19:39:40",
+ "market": "crypto",
+ "assets": [
+  "Bitcoin",
+  "ETHUSD",
+  "LTCUSD"
+ ],
+ "breakeven_pct": 55.56,
+ "bars_from": "2024-06-17",
+ "bars_to": "2026-12-06",
+ "trading_days": 903,
+ "never_seen_days": 698,
+ "families": [
+  {
+   "family": "z120_snap3.0|all|10m",
+   "all": {
+    "n": 21613,
+    "wins": 12350,
+    "wr": 57.14,
+    "lo": 56.35,
+    "hi": 57.94,
+    "lo_naive": 56.48,
+    "hi_naive": 57.8,
+    "days": 901,
+    "ev_per_1": 0.0285
+   },
+   "best": {
+    "asset": "ETHUSD",
+    "n": 8086,
+    "wins": 4678,
+    "wr": 57.85,
+    "lo": 56.8,
+    "hi": 58.91,
+    "lo_naive": 56.78,
+    "hi_naive": 58.93,
+    "days": 901,
+    "ev_per_1": 0.0414
+   },
+   "worst": {
+    "asset": "LTCUSD",
+    "n": 6267,
+    "wins": 3506,
+    "wr": 55.94,
+    "lo": 54.66,
+    "hi": 57.22,
+    "lo_naive": 54.71,
+    "hi_naive": 57.17,
+    "days": 897,
+    "ev_per_1": 0.007
+   },
+   "assets_above_breakeven": 3,
+   "assets_scored": 3
+  },
+  {
+   "family": "z120_snap3.0|vol_hi|5m",
+   "all": {
+    "n": 19324,
+    "wins": 11019,
+    "wr": 57.02,
+    "lo": 56.15,
+    "hi": 57.89,
+    "lo_naive": 56.32,
+    "hi_naive": 57.72,
+    "days": 901,
+    "ev_per_1": 0.0264
+   },
+   "best": {
+    "asset": "ETHUSD",
+    "n": 7559,
+    "wins": 4373,
+    "wr": 57.85,
+    "lo": 56.68,
+    "hi": 59.03,
+    "lo_naive": 56.74,
+    "hi_naive": 58.96,
+    "days": 899,
+    "ev_per_1": 0.0413
+   },
+   "worst": {
+    "asset": "LTCUSD",
+    "n": 5036,
+    "wins": 2824,
+    "wr": 56.08,
+    "lo": 54.67,
+    "hi": 57.48,
+    "lo_naive": 54.71,
+    "hi_naive": 57.45,
+    "days": 884,
+    "ev_per_1": 0.0094
+   },
+   "assets_above_breakeven": 3,
+   "assets_scored": 3
+  },
+  {
+   "family": "z60_snap3.0|vol_hi|10m",
+   "all": {
+    "n": 12039,
+    "wins": 6953,
+    "wr": 57.75,
+    "lo": 56.68,
+    "hi": 58.82,
+    "lo_naive": 56.87,
+    "hi_naive": 58.64,
+    "days": 901,
+    "ev_per_1": 0.0396
+   },
+   "best": {
+    "asset": "ETHUSD",
+    "n": 4630,
+    "wins": 2768,
+    "wr": 59.78,
+    "lo": 58.36,
+    "hi": 61.2,
+    "lo_naive": 58.37,
+    "hi_naive": 61.2,
+    "days": 896,
+    "ev_per_1": 0.0761
+   },
+   "worst": {
+    "asset": "LTCUSD",
+    "n": 3325,
+    "wins": 1878,
+    "wr": 56.48,
+    "lo": 54.77,
+    "hi": 58.19,
+    "lo_naive": 54.8,
+    "hi_naive": 58.17,
+    "days": 881,
+    "ev_per_1": 0.0167
+   },
+   "assets_above_breakeven": 3,
+   "assets_scored": 3
+  },
+  {
+   "family": "rsi14_ext20|vol_hi|10m",
+   "all": {
+    "n": 7561,
+    "wins": 4448,
+    "wr": 58.83,
+    "lo": 57.49,
+    "hi": 60.17,
+    "lo_naive": 57.72,
+    "hi_naive": 59.94,
+    "days": 897,
+    "ev_per_1": 0.0589
+   },
+   "best": {
+    "asset": "ETHUSD",
+    "n": 2756,
+    "wins": 1661,
+    "wr": 60.27,
+    "lo": 58.32,
+    "hi": 62.22,
+    "lo_naive": 58.44,
+    "hi_naive": 62.1,
+    "days": 861,
+    "ev_per_1": 0.0848
+   },
+   "worst": {
+    "asset": "LTCUSD",
+    "n": 2134,
+    "wins": 1232,
+    "wr": 57.73,
+    "lo": 55.66,
+    "hi": 59.81,
+    "lo_naive": 55.64,
+    "hi_naive": 59.83,
+    "days": 797,
+    "ev_per_1": 0.0392
+   },
+   "assets_above_breakeven": 3,
+   "assets_scored": 3
+  },
+  {
+   "family": "rsi5_ext10|vol_hi|10m",
+   "all": {
+    "n": 14365,
+    "wins": 8144,
+    "wr": 56.69,
+    "lo": 55.69,
+    "hi": 57.7,
+    "lo_naive": 55.88,
+    "hi_naive": 57.5,
+    "days": 901,
+    "ev_per_1": 0.0205
+   },
+   "best": {
+    "asset": "ETHUSD",
+    "n": 4943,
+    "wins": 2938,
+    "wr": 59.44,
+    "lo": 58.04,
+    "hi": 60.83,
+    "lo_naive": 58.07,
+    "hi_naive": 60.81,
+    "days": 898,
+    "ev_per_1": 0.0699
+   },
+   "worst": {
+    "asset": "LTCUSD",
+    "n": 4325,
+    "wins": 2361,
+    "wr": 54.59,
+    "lo": 53.14,
+    "hi": 56.04,
+    "lo_naive": 53.11,
+    "hi_naive": 56.07,
+    "days": 891,
+    "ev_per_1": -0.0174
+   },
+   "assets_above_breakeven": 2,
+   "assets_scored": 3
+  },
+  {
+   "family": "rsi5_ext10|vol_hi|5m",
+   "all": {
+    "n": 15826,
+    "wins": 9038,
+    "wr": 57.11,
+    "lo": 56.18,
+    "hi": 58.04,
+    "lo_naive": 56.34,
+    "hi_naive": 57.88,
+    "days": 901,
+    "ev_per_1": 0.028
+   },
+   "best": {
+    "asset": "ETHUSD",
+    "n": 5414,
+    "wins": 3185,
+    "wr": 58.83,
+    "lo": 57.44,
+    "hi": 60.22,
+    "lo_naive": 57.52,
+    "hi_naive": 60.14,
+    "days": 898,
+    "ev_per_1": 0.0589
+   },
+   "worst": {
+    "asset": "LTCUSD",
+    "n": 4788,
+    "wins": 2643,
+    "wr": 55.2,
+    "lo": 53.79,
+    "hi": 56.61,
+    "lo_naive": 53.79,
+    "hi_naive": 56.61,
+    "days": 891,
+    "ev_per_1": -0.0064
+   },
+   "assets_above_breakeven": 2,
+   "assets_scored": 3
+  },
+  {
+   "family": "rsi7_ext10|adx_hi|10m",
+   "all": {
+    "n": 9776,
+    "wins": 5588,
+    "wr": 57.16,
+    "lo": 56.07,
+    "hi": 58.25,
+    "lo_naive": 56.18,
+    "hi_naive": 58.14,
+    "days": 899,
+    "ev_per_1": 0.0289
+   },
+   "best": {
+    "asset": "ETHUSD",
+    "n": 2828,
+    "wins": 1681,
+    "wr": 59.44,
+    "lo": 57.63,
+    "hi": 61.25,
+    "lo_naive": 57.63,
+    "hi_naive": 61.25,
+    "days": 857,
+    "ev_per_1": 0.0699
+   },
+   "worst": {
+    "asset": "LTCUSD",
+    "n": 3199,
+    "wins": 1759,
+    "wr": 54.99,
+    "lo": 53.21,
+    "hi": 56.76,
+    "lo_naive": 53.26,
+    "hi_naive": 56.71,
+    "days": 865,
+    "ev_per_1": -0.0103
+   },
+   "assets_above_breakeven": 2,
+   "assets_scored": 3
+  },
+  {
+   "family": "donch_break_240~inv|vol_hi|5m",
+   "all": {
+    "n": 27385,
+    "wins": 15269,
+    "wr": 55.76,
+    "lo": 55.08,
+    "hi": 56.44,
+    "lo_naive": 55.17,
+    "hi_naive": 56.35,
+    "days": 901,
+    "ev_per_1": 0.0036
+   },
+   "best": {
+    "asset": "ETHUSD",
+    "n": 9132,
+    "wins": 5141,
+    "wr": 56.3,
+    "lo": 55.32,
+    "hi": 57.27,
+    "lo_naive": 55.28,
+    "hi_naive": 57.31,
+    "days": 900,
+    "ev_per_1": 0.0133
+   },
+   "worst": {
+    "asset": "LTCUSD",
+    "n": 8249,
+    "wins": 4519,
+    "wr": 54.78,
+    "lo": 53.71,
+    "hi": 55.86,
+    "lo_naive": 53.71,
+    "hi_naive": 55.86,
+    "days": 898,
+    "ev_per_1": -0.0139
+   },
+   "assets_above_breakeven": 2,
+   "assets_scored": 3
+  },
+  {
+   "family": "donch_break_240~inv|vol_hi|15m",
+   "all": {
+    "n": 19742,
+    "wins": 11157,
+    "wr": 56.51,
+    "lo": 55.64,
+    "hi": 57.38,
+    "lo_naive": 55.82,
+    "hi_naive": 57.21,
+    "days": 901,
+    "ev_per_1": 0.0173
+   },
+   "best": {
+    "asset": "ETHUSD",
+    "n": 6717,
+    "wins": 3855,
+    "wr": 57.39,
+    "lo": 56.19,
+    "hi": 58.59,
+    "lo_naive": 56.21,
+    "hi_naive": 58.57,
+    "days": 900,
+    "ev_per_1": 0.0331
+   },
+   "worst": {
+    "asset": "LTCUSD",
+    "n": 5971,
+    "wins": 3300,
+    "wr": 55.27,
+    "lo": 53.97,
+    "hi": 56.57,
+    "lo_naive": 54.01,
+    "hi_naive": 56.53,
+    "days": 898,
+    "ev_per_1": -0.0052
+   },
+   "assets_above_breakeven": 2,
+   "assets_scored": 3
+  }
+ ],
+ "stretch": [
+  {
+   "z_from": 2.0,
+   "z_to": 2.5,
+   "n": 120404,
+   "wins": 64408,
+   "wr": 53.49,
+   "lo": 53.16,
+   "hi": 53.82,
+   "lo_naive": 53.21,
+   "hi_naive": 53.77,
+   "days": 901,
+   "ev_per_1": -0.0371
+  },
+  {
+   "z_from": 2.5,
+   "z_to": 3.0,
+   "n": 57245,
+   "wins": 31497,
+   "wr": 55.02,
+   "lo": 54.54,
+   "hi": 55.5,
+   "lo_naive": 54.61,
+   "hi_naive": 55.43,
+   "days": 901,
+   "ev_per_1": -0.0096
+  },
+  {
+   "z_from": 3.0,
+   "z_to": 3.5,
+   "n": 25016,
+   "wins": 14078,
+   "wr": 56.28,
+   "lo": 55.56,
+   "hi": 56.99,
+   "lo_naive": 55.66,
+   "hi_naive": 56.89,
+   "days": 901,
+   "ev_per_1": 0.013
+  },
+  {
+   "z_from": 3.5,
+   "z_to": 4.0,
+   "n": 10694,
+   "wins": 6143,
+   "wr": 57.44,
+   "lo": 56.35,
+   "hi": 58.54,
+   "lo_naive": 56.51,
+   "hi_naive": 58.38,
+   "days": 901,
+   "ev_per_1": 0.034
+  },
+  {
+   "z_from": 4.0,
+   "z_to": 5.0,
+   "n": 5350,
+   "wins": 3083,
+   "wr": 57.63,
+   "lo": 56.05,
+   "hi": 59.2,
+   "lo_naive": 56.3,
+   "hi_naive": 58.95,
+   "days": 886,
+   "ev_per_1": 0.0373
+  },
+  {
+   "z_from": 5.0,
+   "z_to": 99.0,
+   "n": 1351,
+   "wins": 787,
+   "wr": 58.25,
+   "lo": 55.07,
+   "hi": 61.44,
+   "lo_naive": 55.62,
+   "hi_naive": 60.88,
+   "days": 567,
+   "ev_per_1": 0.0486
+  }
+ ],
+ "frozen_models": [
+  {
+   "model": "ml_logit_5m",
+   "expiry_m": 5,
+   "buckets": [
+    {
+     "bucket": "top 20-5%",
+     "n": 194716,
+     "wins": 102253,
+     "wr": 52.51,
+     "lo": 52.24,
+     "hi": 52.79,
+     "lo_naive": 52.29,
+     "hi_naive": 52.74,
+     "days": 696,
+     "ev_per_1": -0.0547
+    },
+    {
+     "bucket": "top 5-1%",
+     "n": 53843,
+     "wins": 29274,
+     "wr": 54.37,
+     "lo": 53.83,
+     "hi": 54.91,
+     "lo_naive": 53.95,
+     "hi_naive": 54.79,
+     "days": 696,
+     "ev_per_1": -0.0214
+    },
+    {
+     "bucket": "top 1-0.2%",
+     "n": 10186,
+     "wins": 5685,
+     "wr": 55.81,
+     "lo": 54.69,
+     "hi": 56.93,
+     "lo_naive": 54.85,
+     "hi_naive": 56.78,
+     "days": 617,
+     "ev_per_1": 0.0046
+    },
+    {
+     "bucket": "top 0.2-0.05%",
+     "n": 1923,
+     "wins": 1083,
+     "wr": 56.32,
+     "lo": 53.81,
+     "hi": 58.82,
+     "lo_naive": 54.1,
+     "hi_naive": 58.54,
+     "days": 285,
+     "ev_per_1": 0.0137
+    },
+    {
+     "bucket": "top 0.05%",
+     "n": 534,
+     "wins": 307,
+     "wr": 57.49,
+     "lo": 52.57,
+     "hi": 62.41,
+     "lo_naive": 53.3,
+     "hi_naive": 61.68,
+     "days": 163,
+     "ev_per_1": 0.0348
+    }
+   ],
+   "cumulative": [
+    {
+     "slice": "top 5%",
+     "n": 56143,
+     "wins": 30639,
+     "wr": 54.57,
+     "lo": 54.04,
+     "hi": 55.1,
+     "lo_naive": 54.16,
+     "hi_naive": 54.99,
+     "days": 696,
+     "ev_per_1": -0.0177,
+     "per_day": 80.4,
+     "payout_needed": 0.833
+    },
+    {
+     "slice": "top 1%",
+     "n": 10692,
+     "wins": 5966,
+     "wr": 55.8,
+     "lo": 54.71,
+     "hi": 56.89,
+     "lo_naive": 54.86,
+     "hi_naive": 56.74,
+     "days": 617,
+     "ev_per_1": 0.0044,
+     "per_day": 15.3,
+     "payout_needed": 0.792
+    },
+    {
+     "slice": "top 0.2%",
+     "n": 2122,
+     "wins": 1206,
+     "wr": 56.83,
+     "lo": 54.44,
+     "hi": 59.23,
+     "lo_naive": 54.73,
+     "hi_naive": 58.94,
+     "days": 285,
+     "ev_per_1": 0.023,
+     "per_day": 3.0,
+     "payout_needed": 0.76
+    },
+    {
+     "slice": "top 0.05%",
+     "n": 534,
+     "wins": 307,
+     "wr": 57.49,
+     "lo": 52.57,
+     "hi": 62.41,
+     "lo_naive": 53.3,
+     "hi_naive": 61.68,
+     "days": 163,
+     "ev_per_1": 0.0348,
+     "per_day": 0.8,
+     "payout_needed": 0.739
+    }
+   ]
+  },
+  {
+   "model": "ml_logit_10m",
+   "expiry_m": 10,
+   "buckets": [
+    {
+     "bucket": "top 20-5%",
+     "n": 122054,
+     "wins": 64757,
+     "wr": 53.06,
+     "lo": 52.71,
+     "hi": 53.4,
+     "lo_naive": 52.78,
+     "hi_naive": 53.34,
+     "days": 696,
+     "ev_per_1": -0.045
+    },
+    {
+     "bucket": "top 5-1%",
+     "n": 36215,
+     "wins": 19875,
+     "wr": 54.88,
+     "lo": 54.26,
+     "hi": 55.5,
+     "lo_naive": 54.37,
+     "hi_naive": 55.39,
+     "days": 696,
+     "ev_per_1": -0.0121
+    },
+    {
+     "bucket": "top 1-0.2%",
+     "n": 6900,
+     "wins": 3894,
+     "wr": 56.43,
+     "lo": 55.06,
+     "hi": 57.8,
+     "lo_naive": 55.26,
+     "hi_naive": 57.6,
+     "days": 548,
+     "ev_per_1": 0.0158
+    },
+    {
+     "bucket": "top 0.2-0.05%",
+     "n": 1307,
+     "wins": 739,
+     "wr": 56.54,
+     "lo": 53.75,
+     "hi": 59.34,
+     "lo_naive": 53.85,
+     "hi_naive": 59.23,
+     "days": 230,
+     "ev_per_1": 0.0178
+    },
+    {
+     "bucket": "top 0.05%",
+     "n": 400,
+     "wins": 261,
+     "wr": 65.25,
+     "lo": 59.45,
+     "hi": 71.05,
+     "lo_naive": 60.58,
+     "hi_naive": 69.92,
+     "days": 135,
+     "ev_per_1": 0.1745
+    }
+   ],
+   "cumulative": [
+    {
+     "slice": "top 5%",
+     "n": 37122,
+     "wins": 20440,
+     "wr": 55.06,
+     "lo": 54.44,
+     "hi": 55.68,
+     "lo_naive": 54.56,
+     "hi_naive": 55.57,
+     "days": 696,
+     "ev_per_1": -0.0089,
+     "per_day": 53.2,
+     "payout_needed": 0.816
+    },
+    {
+     "slice": "top 1%",
+     "n": 7055,
+     "wins": 3992,
+     "wr": 56.58,
+     "lo": 55.19,
+     "hi": 57.98,
+     "lo_naive": 55.43,
+     "hi_naive": 57.74,
+     "days": 548,
+     "ev_per_1": 0.0185,
+     "per_day": 10.1,
+     "payout_needed": 0.767
+    },
+    {
+     "slice": "top 0.2%",
+     "n": 1389,
+     "wins": 789,
+     "wr": 56.8,
+     "lo": 53.96,
+     "hi": 59.64,
+     "lo_naive": 54.2,
+     "hi_naive": 59.41,
+     "days": 230,
+     "ev_per_1": 0.0225,
+     "per_day": 2.0,
+     "payout_needed": 0.761
+    },
+    {
+     "slice": "top 0.05%",
+     "n": 400,
+     "wins": 261,
+     "wr": 65.25,
+     "lo": 59.45,
+     "hi": 71.05,
+     "lo_naive": 60.58,
+     "hi_naive": 69.92,
+     "days": 135,
+     "ev_per_1": 0.1745,
+     "per_day": 0.6,
+     "payout_needed": 0.533
+    }
+   ]
+  },
+  {
+   "model": "ml_bins_5m",
+   "expiry_m": 5,
+   "buckets": [
+    {
+     "bucket": "top 20-5%",
+     "n": 193004,
+     "wins": 102080,
+     "wr": 52.89,
+     "lo": 52.61,
+     "hi": 53.17,
+     "lo_naive": 52.67,
+     "hi_naive": 53.11,
+     "days": 696,
+     "ev_per_1": -0.048
+    },
+    {
+     "bucket": "top 5-1%",
+     "n": 63427,
+     "wins": 34648,
+     "wr": 54.63,
+     "lo": 54.15,
+     "hi": 55.1,
+     "lo_naive": 54.24,
+     "hi_naive": 55.01,
+     "days": 696,
+     "ev_per_1": -0.0167
+    },
+    {
+     "bucket": "top 1-0.2%",
+     "n": 13417,
+     "wins": 7471,
+     "wr": 55.68,
+     "lo": 54.77,
+     "hi": 56.6,
+     "lo_naive": 54.84,
+     "hi_naive": 56.52,
+     "days": 537,
+     "ev_per_1": 0.0023
+    },
+    {
+     "bucket": "top 0.2-0.05%",
+     "n": 3211,
+     "wins": 1793,
+     "wr": 55.84,
+     "lo": 54.03,
+     "hi": 57.65,
+     "lo_naive": 54.12,
+     "hi_naive": 57.56,
+     "days": 198,
+     "ev_per_1": 0.0051
+    },
+    {
+     "bucket": "top 0.05%",
+     "n": 868,
+     "wins": 519,
+     "wr": 59.79,
+     "lo": 55.94,
+     "hi": 63.64,
+     "lo_naive": 56.53,
+     "hi_naive": 63.05,
+     "days": 178,
+     "ev_per_1": 0.0763
+    }
+   ],
+   "cumulative": [
+    {
+     "slice": "top 5%",
+     "n": 67240,
+     "wins": 36770,
+     "wr": 54.68,
+     "lo": 54.22,
+     "hi": 55.15,
+     "lo_naive": 54.31,
+     "hi_naive": 55.06,
+     "days": 696,
+     "ev_per_1": -0.0157,
+     "per_day": 96.3,
+     "payout_needed": 0.829
+    },
+    {
+     "slice": "top 1%",
+     "n": 14179,
+     "wins": 7879,
+     "wr": 55.57,
+     "lo": 54.66,
+     "hi": 56.48,
+     "lo_naive": 54.75,
+     "hi_naive": 56.39,
+     "days": 537,
+     "ev_per_1": 0.0002,
+     "per_day": 20.3,
+     "payout_needed": 0.8
+    },
+    {
+     "slice": "top 0.2%",
+     "n": 3519,
+     "wins": 1966,
+     "wr": 55.87,
+     "lo": 54.1,
+     "hi": 57.63,
+     "lo_naive": 54.23,
+     "hi_naive": 57.51,
+     "days": 198,
+     "ev_per_1": 0.0056,
+     "per_day": 5.0,
+     "payout_needed": 0.79
+    },
+    {
+     "slice": "top 0.05%",
+     "n": 868,
+     "wins": 519,
+     "wr": 59.79,
+     "lo": 55.94,
+     "hi": 63.64,
+     "lo_naive": 56.53,
+     "hi_naive": 63.05,
+     "days": 178,
+     "ev_per_1": 0.0763,
+     "per_day": 1.2,
+     "payout_needed": 0.673
+    }
+   ]
+  },
+  {
+   "model": "ml_logit_1m",
+   "expiry_m": 1,
+   "buckets": [
+    {
+     "bucket": "top 20-5%",
+     "n": 436066,
+     "wins": 226262,
+     "wr": 51.89,
+     "lo": 51.69,
+     "hi": 52.09,
+     "lo_naive": 51.74,
+     "hi_naive": 52.04,
+     "days": 696,
+     "ev_per_1": -0.066
+    },
+    {
+     "bucket": "top 5-1%",
+     "n": 106783,
+     "wins": 57228,
+     "wr": 53.59,
+     "lo": 53.21,
+     "hi": 53.98,
+     "lo_naive": 53.29,
+     "hi_naive": 53.89,
+     "days": 696,
+     "ev_per_1": -0.0353
+    },
+    {
+     "bucket": "top 1-0.2%",
+     "n": 16426,
+     "wins": 9069,
+     "wr": 55.21,
+     "lo": 54.28,
+     "hi": 56.15,
+     "lo_naive": 54.45,
+     "hi_naive": 55.97,
+     "days": 696,
+     "ev_per_1": -0.0062
+    },
+    {
+     "bucket": "top 0.2-0.05%",
+     "n": 2558,
+     "wins": 1450,
+     "wr": 56.68,
+     "lo": 54.57,
+     "hi": 58.8,
+     "lo_naive": 54.76,
+     "hi_naive": 58.61,
+     "days": 555,
+     "ev_per_1": 0.0203
+    },
+    {
+     "bucket": "top 0.05%",
+     "n": 594,
+     "wins": 338,
+     "wr": 56.9,
+     "lo": 52.23,
+     "hi": 61.58,
+     "lo_naive": 52.92,
+     "hi_naive": 60.88,
+     "days": 256,
+     "ev_per_1": 0.0242
+    }
+   ],
+   "cumulative": [
+    {
+     "slice": "top 5%",
+     "n": 126361,
+     "wins": 68085,
+     "wr": 53.88,
+     "lo": 53.5,
+     "hi": 54.27,
+     "lo_naive": 53.61,
+     "hi_naive": 54.16,
+     "days": 696,
+     "ev_per_1": -0.0301,
+     "per_day": 181.0,
+     "payout_needed": 0.856
+    },
+    {
+     "slice": "top 1%",
+     "n": 19578,
+     "wins": 10857,
+     "wr": 55.46,
+     "lo": 54.56,
+     "hi": 56.35,
+     "lo_naive": 54.76,
+     "hi_naive": 56.15,
+     "days": 696,
+     "ev_per_1": -0.0018,
+     "per_day": 28.0,
+     "payout_needed": 0.803
+    },
+    {
+     "slice": "top 0.2%",
+     "n": 3152,
+     "wins": 1788,
+     "wr": 56.73,
+     "lo": 54.74,
+     "hi": 58.71,
+     "lo_naive": 55.0,
+     "hi_naive": 58.46,
+     "days": 565,
+     "ev_per_1": 0.0211,
+     "per_day": 4.5,
+     "payout_needed": 0.763
+    },
+    {
+     "slice": "top 0.05%",
+     "n": 594,
+     "wins": 338,
+     "wr": 56.9,
+     "lo": 52.23,
+     "hi": 61.58,
+     "lo_naive": 52.92,
+     "hi_naive": 60.88,
+     "days": 256,
+     "ev_per_1": 0.0242,
+     "per_day": 0.9,
+     "payout_needed": 0.757
+    }
+   ]
+  }
+ ]
+}

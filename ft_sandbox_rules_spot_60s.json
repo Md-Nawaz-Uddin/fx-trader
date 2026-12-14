@@ -1,0 +1,76 @@
+{
+ "market": "spot",
+ "bar_seconds": 60,
+ "sandbox": true,
+ "status": "live on the USD account since 2026-12-08 05:53 UTC as ft_forward_rules_spot_60s.json (owner's decision, no DEMO settlement check first)",
+ "note": "Sandbox copy. The runner loads ft_forward_rules_spot_60s.json, which was built from this file. Every signal and filter is one the runner already has, and the book limits are the ones the runner already applies.",
+ "registered_utc": "2026-12-08",
+ "source": "ft_sandbox_fx_check.py and ft_sandbox_fx_pairs3.py; numbers in ft_sandbox_fx_check_spot_pairs.json, ft_sandbox_fx_check_spot_exam.json, ft_sandbox_fx_pairs3.json",
+ "picked_on": "19 Jun 2024 - 21 Jun 2026 (518 trading days). The nine fade families of the crypto lists, kept as they are. The two pairs stayed above breakeven in both halves of those days. The book limits were chosen on those days only: best win rate with at least 3 tickets a day.",
+ "payout_pct": 80.0,
+ "payout_seen_7_dec_2026": {
+  "EURUSD": "82% in all 700 logged minutes",
+  "EURGBP": "80% in 87% of logged minutes, 30% in the rest"
+ },
+ "book": {
+  "min_agree": 5,
+  "max_stack": 2,
+  "why": "The setting chosen on the build days was 5 agreeing with no stack limit (60.3% there, 59.6% on the later days). A limit of 2 open per pair and direction is used instead because the platform allows 10 open tickets for the whole account and the crypto book shares them."
+ },
+ "evidence": {
+  "book_5_agree_2_stack": {
+   "build_days": {"wr": 59.3, "n": 1844, "range_95": [56.3, 62.2]},
+   "later_121_days": {"wr": 60.3, "n": 413, "range_95": [54.6, 66.0]},
+   "all_days": {"wr": 59.5, "n": 2257, "range_95": [56.8, 62.1], "tickets_per_day": 3.5},
+   "all_days_by_pair": {"EURGBP": {"wr": 58.7, "n": 937}, "EURUSD": {"wr": 60.0, "n": 1320}},
+   "all_days_entered_one_minute_late": {"wr": 58.0, "n": 2262, "range_95": [55.3, 60.8]}
+  },
+  "win_rate_by_rules_agreeing_no_stack_limit": {
+   "build_days": {"1": 57.0, "2": 57.3, "3": 59.2, "4": 59.8, "5": 60.3},
+   "later_121_days": {"1": 56.5, "2": 56.8, "3": 58.4, "4": 58.4, "5": 59.6}
+  },
+  "other_settings_all_days": {
+   "3_agree_2_stack": {"wr": 57.9, "n": 4149},
+   "5_agree_no_stack_limit": {"wr": 60.2, "n": 7361}
+  },
+  "pairs_in_three_periods_nine_families_pooled": {
+   "EURGBP": [58.8, 56.8, 56.8],
+   "EURUSD": [56.5, 56.4, 56.2],
+   "EURNZD": [58.0, 50.8, 50.5],
+   "EURCHF": [57.8, 54.4, 49.0],
+   "note": "First half, second half, later 121 days. No other pair is above 55.56% in all three; the next best worst-period is AUDNZD at 53.3%."
+  },
+  "crypto_reference": "The live crypto list won 58.7% on the 134 days neither crypto list was picked on (note in ft_forward_rules_crypto_60s.json).",
+  "model_per_pair_on_its_own_earlier_days": "Best for the two pairs: 57.4% on 2,411 later-day tickets (10 minutes, top 2% of score). Not better than the book above."
+ },
+ "limits_of_this_evidence": [
+  "The later 121 days have now been read for these two pairs more than once, so only new days can add clean evidence.",
+  "The range on the later days is 54.6-66.0%: 413 tickets that come in clusters.",
+  "Two pairs were kept out of 28."
+ ],
+ "before_real_money": [
+  "DEMO settlement check on EURUSD and EURGBP: fill price against the next bar's open, settle price against the bar close, platform result against the bar model, payout paid against payout shown",
+  "Paper run of this book with the payout logged at every signal minute",
+  "A frozen model file is not needed: none of these rules uses a model"
+ ],
+ "rules": [
+  {"id": "z120_snap3.0|all|10m|EURUSD"},
+  {"id": "z120_snap3.0|vol_hi|5m|EURUSD"},
+  {"id": "z60_snap3.0|vol_hi|10m|EURUSD"},
+  {"id": "rsi14_ext20|vol_hi|10m|EURUSD"},
+  {"id": "rsi5_ext10|vol_hi|10m|EURUSD"},
+  {"id": "rsi5_ext10|vol_hi|5m|EURUSD"},
+  {"id": "rsi7_ext10|adx_hi|10m|EURUSD"},
+  {"id": "donch_break_240~inv|vol_hi|5m|EURUSD"},
+  {"id": "donch_break_240~inv|vol_hi|15m|EURUSD"},
+  {"id": "z120_snap3.0|all|10m|EURGBP"},
+  {"id": "z120_snap3.0|vol_hi|5m|EURGBP"},
+  {"id": "z60_snap3.0|vol_hi|10m|EURGBP"},
+  {"id": "rsi14_ext20|vol_hi|10m|EURGBP"},
+  {"id": "rsi5_ext10|vol_hi|10m|EURGBP"},
+  {"id": "rsi5_ext10|vol_hi|5m|EURGBP"},
+  {"id": "rsi7_ext10|adx_hi|10m|EURGBP"},
+  {"id": "donch_break_240~inv|vol_hi|5m|EURGBP"},
+  {"id": "donch_break_240~inv|vol_hi|15m|EURGBP"}
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "generated_utc": "2026-12-09 05:40:46",
+ "target_wr": 57.14,
+ "breakeven": {
+  "85": 54.05,
+  "80": 55.56
+ },
+ "top3_85_by_first_half_fades": [
+  "USDCAD",
+  "NZDUSD",
+  "USDCHF"
+ ],
+ "tried": 14880,
+ "cleared_first": 2,
+ "cleared_both": [],
+ "closest_first_half": {
+  "id": "EURUSD|rsi7_ext10~inv|weekday|5m",
+  "first": {
+   "n": 134,
+   "wins": 82,
+   "wr": 61.19,
+   "lo": 52.42,
+   "hi": 69.97,
+   "days": 32,
+   "per_day": 2.98,
+   "ev_per_1": 0.1321,
+   "clears": false
+  },
+  "second": {
+   "n": 121,
+   "wins": 58,
+   "wr": 47.93,
+   "lo": 38.98,
+   "hi": 56.89,
+   "days": 32,
+   "per_day": 2.69,
+   "ev_per_1": -0.1132,
+   "clears": false
+  }
+ },
+ "achieved": false
+}

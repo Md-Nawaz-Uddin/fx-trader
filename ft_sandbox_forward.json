@@ -1,0 +1,208 @@
+{
+ "generated_utc": "2026-12-05 16:37:28",
+ "bars_to_utc": "2026-12-05 16:26",
+ "newer_list_frozen_utc": "2026-12-05 13:24",
+ "limits": {
+  "before": {},
+  "live": {
+   "min_agree": 3,
+   "max_stack": 2
+  }
+ },
+ "results": {
+  "new": {
+   "before": {
+    "book": {
+     "n": 6,
+     "wins": 2,
+     "wr": 33.33,
+     "wr_lo": 33.33,
+     "wr_hi": 33.33,
+     "dollars": -2.4,
+     "per_ticket": -0.4,
+     "tickets_per_day": 6.0,
+     "per_day": -2.4,
+     "day_sd": 0.0,
+     "sharpe_day": null,
+     "worst_day": -2.4,
+     "max_drawdown": 2.4,
+     "losing_days_pct": 100.0,
+     "days_below_minus_15": 0,
+     "days": 1
+    }
+   },
+   "live": {
+    "book": {
+     "n": 0,
+     "days": 1
+    },
+    "dollars_vs_before": {
+     "dollars": 2.4,
+     "lo": 2.4,
+     "hi": 2.4
+    },
+    "win_rate_vs_before": {
+     "points": null,
+     "lo": null,
+     "hi": null
+    }
+   }
+  },
+  "D": {
+   "before": {
+    "book": {
+     "n": 284,
+     "wins": 138,
+     "wr": 48.59,
+     "wr_lo": 38.49,
+     "wr_hi": 58.69,
+     "dollars": -35.6,
+     "per_ticket": -0.1254,
+     "tickets_per_day": 94.7,
+     "per_day": -11.867,
+     "day_sd": 18.47,
+     "sharpe_day": -0.642,
+     "worst_day": -32.4,
+     "max_drawdown": 35.6,
+     "losing_days_pct": 66.7,
+     "days_below_minus_15": 1,
+     "days": 3
+    }
+   },
+   "live": {
+    "book": {
+     "n": 22,
+     "wins": 12,
+     "wr": 54.55,
+     "wr_lo": 21.47,
+     "wr_hi": 87.62,
+     "dollars": -0.4,
+     "per_ticket": -0.0182,
+     "tickets_per_day": 7.3,
+     "per_day": -0.133,
+     "day_sd": 3.89,
+     "sharpe_day": -0.034,
+     "worst_day": -4.4,
+     "max_drawdown": 4.4,
+     "losing_days_pct": 33.3,
+     "days_below_minus_15": 0,
+     "days": 3
+    },
+    "dollars_vs_before": {
+     "dollars": 35.2,
+     "lo": -17.05,
+     "hi": 87.45
+    },
+    "win_rate_vs_before": {
+     "points": 5.95,
+     "lo": -17.22,
+     "hi": 50.88
+    }
+   }
+  },
+  "C": {
+   "before": {
+    "book": {
+     "n": 33785,
+     "wins": 20096,
+     "wr": 59.48,
+     "wr_lo": 58.59,
+     "wr_hi": 60.37,
+     "dollars": 2387.8,
+     "per_ticket": 0.0707,
+     "tickets_per_day": 168.1,
+     "per_day": 11.88,
+     "day_sd": 19.3,
+     "sharpe_day": 0.615,
+     "worst_day": -39.6,
+     "max_drawdown": 64.0,
+     "losing_days_pct": 21.9,
+     "days_below_minus_15": 17,
+     "days": 201
+    }
+   },
+   "live": {
+    "book": {
+     "n": 3938,
+     "wins": 2376,
+     "wr": 60.34,
+     "wr_lo": 58.18,
+     "wr_hi": 62.49,
+     "dollars": 338.8,
+     "per_ticket": 0.086,
+     "tickets_per_day": 19.6,
+     "per_day": 1.686,
+     "day_sd": 5.56,
+     "sharpe_day": 0.303,
+     "worst_day": -12.8,
+     "max_drawdown": 27.6,
+     "losing_days_pct": 37.3,
+     "days_below_minus_15": 0,
+     "days": 201
+    },
+    "dollars_vs_before": {
+     "dollars": -2049.0,
+     "lo": -2523.89,
+     "hi": -1574.11
+    },
+    "win_rate_vs_before": {
+     "points": 0.85,
+     "lo": -0.98,
+     "hi": 2.71
+    }
+   }
+  },
+  "B2": {
+   "before": {
+    "book": {
+     "n": 21997,
+     "wins": 12538,
+     "wr": 57.0,
+     "wr_lo": 55.84,
+     "wr_hi": 58.16,
+     "dollars": 571.4,
+     "per_ticket": 0.026,
+     "tickets_per_day": 164.2,
+     "per_day": 4.264,
+     "day_sd": 20.15,
+     "sharpe_day": 0.212,
+     "worst_day": -43.2,
+     "max_drawdown": 132.8,
+     "losing_days_pct": 37.3,
+     "days_below_minus_15": 20,
+     "days": 134
+    }
+   },
+   "live": {
+    "book": {
+     "n": 2628,
+     "wins": 1587,
+     "wr": 60.39,
+     "wr_lo": 57.56,
+     "wr_hi": 63.21,
+     "dollars": 228.6,
+     "per_ticket": 0.087,
+     "tickets_per_day": 19.6,
+     "per_day": 1.706,
+     "day_sd": 5.86,
+     "sharpe_day": 0.291,
+     "worst_day": -19.6,
+     "max_drawdown": 35.4,
+     "losing_days_pct": 37.3,
+     "days_below_minus_15": 1,
+     "days": 134
+    },
+    "dollars_vs_before": {
+     "dollars": -342.8,
+     "lo": -748.16,
+     "hi": 62.56
+    },
+    "win_rate_vs_before": {
+     "points": 3.39,
+     "lo": 1.03,
+     "hi": 5.92
+    }
+   }
+  }
+ }
+}

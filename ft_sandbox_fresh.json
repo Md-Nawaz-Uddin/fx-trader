@@ -1,0 +1,50 @@
+{
+ "generated_utc": "2026-12-05 05:36:39",
+ "rule": "z120_snap3.0|vol_hi|5m|ALL, 16:00-24:00 UTC, atr_rel < 2.5",
+ "pass_bar": {
+  "n": 1000,
+  "wr": 65.0
+ },
+ "verdict": "the fresh sample stays below 65%",
+ "rows": [
+  {
+   "id": "all day (the live rule)",
+   "n": 9587,
+   "wins": 5349,
+   "wr": 55.79,
+   "lo": 54.8,
+   "hi": 56.79,
+   "span": "2024-06-18 \u2192 2025-10-08",
+   "pass": false
+  },
+  {
+   "id": "New York only",
+   "n": 2191,
+   "wins": 1279,
+   "wr": 58.38,
+   "lo": 56.3,
+   "hi": 60.42,
+   "span": "2024-06-18 \u2192 2025-10-07",
+   "pass": false
+  },
+  {
+   "id": "New York and atr under 2.5x",
+   "n": 1795,
+   "wins": 1047,
+   "wr": 58.33,
+   "lo": 56.03,
+   "hi": 60.59,
+   "span": "2024-06-18 \u2192 2025-10-07",
+   "pass": false
+  }
+ ],
+ "cutoff": {
+  "note": "First stored bar before the fresh-history fetch. Trades on bars before this have never been scored.",
+  "written_utc": "2026-12-05 05:11:03",
+  "first_ts": {
+   "Bitcoin": 1759915740,
+   "ETHUSD": 1759915260,
+   "LTCUSD": 1759914840
+  }
+ }
+}

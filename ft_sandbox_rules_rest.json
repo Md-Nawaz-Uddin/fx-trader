@@ -1,0 +1,341 @@
+{
+ "generated_utc": "2026-12-05 13:47:46",
+ "production_changed": false,
+ "precision_rule": "Keep an edit only when it removes more losses than wins on both windows.",
+ "already_done": [
+  "ml_bins_1m_top1|all|5m|ETHUSD",
+  "ml_net_5m_top5|adx_hi|10m|ETHUSD"
+ ],
+ "results": [
+  {
+   "rule": "ml_logit_5m_top5|adx_hi|10m|ETHUSD",
+   "kept": [],
+   "closest_earlier": {
+    "edit": "volatility cap 3x",
+    "gap": -11,
+    "losses_cut": 76,
+    "wins_cut": 87,
+    "left_n": 2770,
+    "left_wr": 58.84
+   },
+   "live_earlier": {
+    "n": 2933,
+    "wins": 1717,
+    "losses": 1216,
+    "wr": 58.54,
+    "dollars": 157.6
+   },
+   "live_later": {
+    "n": 2178,
+    "wins": 1329,
+    "losses": 849,
+    "wr": 61.02,
+    "dollars": 214.2
+   },
+   "copy_later": {
+    "n": 2178,
+    "wins": 1329,
+    "losses": 849,
+    "wr": 61.02,
+    "dollars": 214.2
+   }
+  },
+  {
+   "rule": "ml_logit_10m_top5|all|15m|ETHUSD",
+   "kept": [],
+   "closest_earlier": {
+    "edit": "block UP only after a 1.5% drop in 30m",
+    "gap": -2,
+    "losses_cut": 65,
+    "wins_cut": 67,
+    "left_n": 3938,
+    "left_wr": 56.48
+   },
+   "live_earlier": {
+    "n": 4070,
+    "wins": 2291,
+    "losses": 1779,
+    "wr": 56.29,
+    "dollars": 53.8
+   },
+   "live_later": {
+    "n": 2999,
+    "wins": 1815,
+    "losses": 1184,
+    "wr": 60.52,
+    "dollars": 268.0
+   },
+   "copy_later": {
+    "n": 2999,
+    "wins": 1815,
+    "losses": 1184,
+    "wr": 60.52,
+    "dollars": 268.0
+   }
+  },
+  {
+   "rule": "donch_break_240~inv|vol_hi|15m|ETHUSD",
+   "kept": [],
+   "closest_earlier": {
+    "edit": "volatility cap 3x",
+    "gap": -5,
+    "losses_cut": 54,
+    "wins_cut": 59,
+    "left_n": 1788,
+    "left_wr": 55.09
+   },
+   "live_earlier": {
+    "n": 1901,
+    "wins": 1044,
+    "losses": 857,
+    "wr": 54.92,
+    "dollars": -21.8
+   },
+   "live_later": {
+    "n": 1471,
+    "wins": 898,
+    "losses": 573,
+    "wr": 61.05,
+    "dollars": 145.4
+   },
+   "copy_later": {
+    "n": 1471,
+    "wins": 898,
+    "losses": 573,
+    "wr": 61.05,
+    "dollars": 145.4
+   }
+  },
+  {
+   "rule": "ml_bins_5m_top5|vol_hi|5m|ETHUSD",
+   "kept": [],
+   "closest_earlier": {
+    "edit": "volatility cap 3x",
+    "gap": -15,
+    "losses_cut": 104,
+    "wins_cut": 119,
+    "left_n": 3036,
+    "left_wr": 58.17
+   },
+   "live_earlier": {
+    "n": 3259,
+    "wins": 1885,
+    "losses": 1374,
+    "wr": 57.84,
+    "dollars": 134.0
+   },
+   "live_later": {
+    "n": 2604,
+    "wins": 1562,
+    "losses": 1042,
+    "wr": 59.98,
+    "dollars": 207.6
+   },
+   "copy_later": {
+    "n": 2604,
+    "wins": 1562,
+    "losses": 1042,
+    "wr": 59.98,
+    "dollars": 207.6
+   }
+  },
+  {
+   "rule": "ml_logit_10m_top5|weekday|15m|ALL",
+   "kept": [],
+   "closest_earlier": {
+    "edit": "block both sides after a 2% move in 60m",
+    "gap": 13,
+    "losses_cut": 128,
+    "wins_cut": 115,
+    "left_n": 5459,
+    "left_wr": 55.34
+   },
+   "live_earlier": {
+    "n": 5702,
+    "wins": 3136,
+    "losses": 2566,
+    "wr": 55.0,
+    "dollars": -57.2
+   },
+   "live_later": {
+    "n": 4306,
+    "wins": 2532,
+    "losses": 1774,
+    "wr": 58.8,
+    "dollars": 251.6
+   },
+   "copy_later": {
+    "n": 4306,
+    "wins": 2532,
+    "losses": 1774,
+    "wr": 58.8,
+    "dollars": 251.6
+   }
+  },
+  {
+   "rule": "z120_snap3.0|all|10m|ALL",
+   "kept": [],
+   "closest_earlier": {
+    "edit": "block both sides after a 2% move in 60m",
+    "gap": 4,
+    "losses_cut": 150,
+    "wins_cut": 146,
+    "left_n": 6148,
+    "left_wr": 58.04
+   },
+   "live_earlier": {
+    "n": 6444,
+    "wins": 3714,
+    "losses": 2730,
+    "wr": 57.64,
+    "dollars": 241.2
+   },
+   "live_later": {
+    "n": 5168,
+    "wins": 3030,
+    "losses": 2138,
+    "wr": 58.63,
+    "dollars": 286.0
+   },
+   "copy_later": {
+    "n": 5168,
+    "wins": 3030,
+    "losses": 2138,
+    "wr": 58.63,
+    "dollars": 286.0
+   }
+  },
+  {
+   "rule": "ml_logit_1m_top1|all|10m|ALL",
+   "kept": [],
+   "closest_earlier": {
+    "edit": "block UP only after a 1.5% drop in 30m",
+    "gap": -8,
+    "losses_cut": 68,
+    "wins_cut": 76,
+    "left_n": 5612,
+    "left_wr": 56.45
+   },
+   "live_earlier": {
+    "n": 5756,
+    "wins": 3244,
+    "losses": 2512,
+    "wr": 56.36,
+    "dollars": 83.2
+   },
+   "live_later": {
+    "n": 4733,
+    "wins": 2790,
+    "losses": 1943,
+    "wr": 58.95,
+    "dollars": 289.0
+   },
+   "copy_later": {
+    "n": 4733,
+    "wins": 2790,
+    "losses": 1943,
+    "wr": 58.95,
+    "dollars": 289.0
+   }
+  },
+  {
+   "rule": "donch_break_240~inv|vol_hi|5m|ALL",
+   "kept": [],
+   "closest_earlier": {
+    "edit": "volatility cap 3x",
+    "gap": -38,
+    "losses_cut": 268,
+    "wins_cut": 306,
+    "left_n": 7090,
+    "left_wr": 56.7
+   },
+   "live_earlier": {
+    "n": 7664,
+    "wins": 4326,
+    "losses": 3338,
+    "wr": 56.45,
+    "dollars": 122.8
+   },
+   "live_later": {
+    "n": 5858,
+    "wins": 3398,
+    "losses": 2460,
+    "wr": 58.01,
+    "dollars": 258.4
+   },
+   "copy_later": {
+    "n": 5858,
+    "wins": 3398,
+    "losses": 2460,
+    "wr": 58.01,
+    "dollars": 258.4
+   }
+  },
+  {
+   "rule": "z120_snap3.0|vol_hi|5m|ALL",
+   "kept": [],
+   "closest_earlier": {
+    "edit": "volatility cap 3x",
+    "gap": -8,
+    "losses_cut": 353,
+    "wins_cut": 361,
+    "left_n": 5192,
+    "left_wr": 58.47
+   },
+   "live_earlier": {
+    "n": 5906,
+    "wins": 3397,
+    "losses": 2509,
+    "wr": 57.52,
+    "dollars": 208.6
+   },
+   "live_later": {
+    "n": 4676,
+    "wins": 2766,
+    "losses": 1910,
+    "wr": 59.15,
+    "dollars": 302.8
+   },
+   "copy_later": {
+    "n": 4676,
+    "wins": 2766,
+    "losses": 1910,
+    "wr": 59.15,
+    "dollars": 302.8
+   }
+  },
+  {
+   "rule": "ml_net_5m_top5|adx_hi|5m|Bitcoin",
+   "kept": [],
+   "closest_earlier": {
+    "edit": "block UP only after a 1.5% drop in 30m",
+    "gap": 9,
+    "losses_cut": 28,
+    "wins_cut": 19,
+    "left_n": 3781,
+    "left_wr": 57.84
+   },
+   "live_earlier": {
+    "n": 3828,
+    "wins": 2206,
+    "losses": 1622,
+    "wr": 57.63,
+    "dollars": 142.8
+   },
+   "live_later": {
+    "n": 3079,
+    "wins": 1791,
+    "losses": 1288,
+    "wr": 58.17,
+    "dollars": 144.8
+   },
+   "copy_later": {
+    "n": 3079,
+    "wins": 1791,
+    "losses": 1288,
+    "wr": 58.17,
+    "dollars": 144.8
+   }
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "market": "spot",
+ "bar_seconds": 60,
+ "registered_utc": "2026-12-08 05:45:15",
+ "freeze_ts": 1796708715,
+ "criterion": "nine fade families on the two pairs above breakeven in every period; taken only when 5 rules agree, at most 2 open per pair and direction",
+ "payout_pct": 80.0,
+ "assets": [
+  "EURGBP",
+  "EURUSD"
+ ],
+ "book": {
+  "min_agree": 5,
+  "max_stack": 2
+ },
+ "rules": [
+  {
+   "id": "z120_snap3.0|all|10m|EURUSD"
+  },
+  {
+   "id": "z120_snap3.0|vol_hi|5m|EURUSD"
+  },
+  {
+   "id": "z60_snap3.0|vol_hi|10m|EURUSD"
+  },
+  {
+   "id": "rsi14_ext20|vol_hi|10m|EURUSD"
+  },
+  {
+   "id": "rsi5_ext10|vol_hi|10m|EURUSD"
+  },
+  {
+   "id": "rsi5_ext10|vol_hi|5m|EURUSD"
+  },
+  {
+   "id": "rsi7_ext10|adx_hi|10m|EURUSD"
+  },
+  {
+   "id": "donch_break_240~inv|vol_hi|5m|EURUSD"
+  },
+  {
+   "id": "donch_break_240~inv|vol_hi|15m|EURUSD"
+  },
+  {
+   "id": "z120_snap3.0|all|10m|EURGBP"
+  },
+  {
+   "id": "z120_snap3.0|vol_hi|5m|EURGBP"
+  },
+  {
+   "id": "z60_snap3.0|vol_hi|10m|EURGBP"
+  },
+  {
+   "id": "rsi14_ext20|vol_hi|10m|EURGBP"
+  },
+  {
+   "id": "rsi5_ext10|vol_hi|10m|EURGBP"
+  },
+  {
+   "id": "rsi5_ext10|vol_hi|5m|EURGBP"
+  },
+  {
+   "id": "rsi7_ext10|adx_hi|10m|EURGBP"
+  },
+  {
+   "id": "donch_break_240~inv|vol_hi|5m|EURGBP"
+  },
+  {
+   "id": "donch_break_240~inv|vol_hi|15m|EURGBP"
+  }
+ ],
+ "amended": [
+  {
+   "utc": "2026-12-08 05:45:15",
+   "replaced_list": "ft_forward_rules_spot_60s.v1.json",
+   "source": "ft_sandbox_rules_spot_60s.json",
+   "why": "The 2 Dec list (9 model rules on all 28 pairs, picked for an 85% payout) won 53.2% on older days and was never traded. This list is the nine fade families on EURGBP and EURUSD, the only pairs above breakeven in all three periods tested. With 5 rules agreeing and 2 open per pair and direction it won 59.3% on 518 days and 60.3% on the 121 days after them (ft_sandbox_fx_pairs3.json). It went live on the owner's decision without a DEMO settlement check."
+  }
+ ]
+}

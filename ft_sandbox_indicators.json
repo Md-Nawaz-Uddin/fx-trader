@@ -1,0 +1,144 @@
+{
+ "generated_utc": "2026-12-05 05:49:52",
+ "note": "Missing widely used price indicators. Fresh window opened only after the 2026 gates. Production was not modified.",
+ "ny_parent": {
+  "disc": 60.75,
+  "val": 58.6
+ },
+ "cleared": [
+  {
+   "id": "keltner_break~inv|vol_hi|5m|ETHUSD",
+   "disc": 58.62,
+   "val": 57.04,
+   "fresh": {
+    "n": 7885,
+    "wr": 53.84,
+    "lo": 52.73,
+    "hi": 54.93
+   }
+  },
+  {
+   "id": "keltner_break~inv|adx_hi|5m|ETHUSD",
+   "disc": 57.1,
+   "val": 56.83,
+   "fresh": {
+    "n": 8940,
+    "wr": 54.72,
+    "lo": 53.69,
+    "hi": 55.75
+   }
+  },
+  {
+   "id": "pivot_cross~inv|adx_hi|15m|ALL",
+   "disc": 56.74,
+   "val": 56.68,
+   "fresh": {
+    "n": 2531,
+    "wr": 52.23,
+    "lo": 50.28,
+    "hi": 54.17
+   }
+  },
+  {
+   "id": "pivot_cross~inv|vol_hi|5m|ALL",
+   "disc": 55.88,
+   "val": 56.62,
+   "fresh": {
+    "n": 4169,
+    "wr": 53.08,
+    "lo": 51.57,
+    "hi": 54.59
+   }
+  },
+  {
+   "id": "keltner_break~inv|vol_hi|10m|ETHUSD",
+   "disc": 57.82,
+   "val": 56.42,
+   "fresh": {
+    "n": 6446,
+    "wr": 54.08,
+    "lo": 52.86,
+    "hi": 55.29
+   }
+  },
+  {
+   "id": "pdh_break~inv|adx_hi|15m|ALL",
+   "disc": 55.68,
+   "val": 56.06,
+   "fresh": {
+    "n": 2284,
+    "wr": 53.15,
+    "lo": 51.1,
+    "hi": 55.19
+   }
+  },
+  {
+   "id": "orb30~inv|vol_hi|15m|ETHUSD",
+   "disc": 59.13,
+   "val": 55.91,
+   "fresh": {
+    "n": 1574,
+    "wr": 50.64,
+    "lo": 48.17,
+    "hi": 53.1
+   }
+  },
+  {
+   "id": "keltner_break~inv|adx_hi|5m|ALL",
+   "disc": 55.68,
+   "val": 55.58,
+   "fresh": {
+    "n": 28466,
+    "wr": 53.24,
+    "lo": 52.66,
+    "hi": 53.81
+   }
+  },
+  {
+   "id": "keltner_break~inv|vol_hi|10m|ALL",
+   "disc": 55.58,
+   "val": 55.58,
+   "fresh": {
+    "n": 20820,
+    "wr": 53.43,
+    "lo": 52.76,
+    "hi": 54.11
+   }
+  }
+ ],
+ "attributes": [
+  {
+   "id": "supertrend agrees",
+   "disc": 100.0,
+   "val": 0.0,
+   "kept": false,
+   "fresh": null
+  },
+  {
+   "id": "above the prior-day pivot",
+   "disc": 61.42,
+   "val": 59.09,
+   "kept": false,
+   "fresh": null
+  },
+  {
+   "id": "Hull slope agrees",
+   "disc": 39.29,
+   "val": 87.5,
+   "kept": false,
+   "fresh": null
+  },
+  {
+   "id": "weekday only",
+   "disc": 62.45,
+   "val": 63.73,
+   "kept": true,
+   "fresh": {
+    "n": 1223,
+    "wr": 57.32,
+    "lo": 54.53,
+    "hi": 60.06
+   }
+  }
+ ]
+}

@@ -1,0 +1,333 @@
+{
+ "generated_utc": "2026-12-08 04:02:57",
+ "top5": [
+  "EURGBP",
+  "EURNZD",
+  "EURCHF"
+ ],
+ "chosen_on": "first half of days before 22 Jun 2026, pooled crypto fade families",
+ "crypto_bar": {
+  "wr": 57.14,
+  "lo_above": 55.56
+ },
+ "n_variants": 78,
+ "confirmed": [],
+ "top_second": [
+  {
+   "id": "rsi7_ext10|vol_hi|10m",
+   "first": {
+    "n": 273,
+    "wr": 66.67,
+    "lo": 61.0,
+    "hi": 72.33,
+    "days": 267
+   },
+   "second": {
+    "n": 304,
+    "wr": 56.91,
+    "lo": 51.29,
+    "hi": 62.53,
+    "days": 300
+   },
+   "first_per_day": 0.75,
+   "second_per_day": 0.83,
+   "cleared_first": false,
+   "cleared_second": false
+  },
+  {
+   "id": "z120_snap3.0|vol_hi|10m",
+   "first": {
+    "n": 769,
+    "wr": 58.78,
+    "lo": 55.2,
+    "hi": 62.36,
+    "days": 727
+   },
+   "second": {
+    "n": 864,
+    "wr": 56.71,
+    "lo": 53.39,
+    "hi": 60.04,
+    "days": 845
+   },
+   "first_per_day": 2.11,
+   "second_per_day": 2.35,
+   "cleared_first": false,
+   "cleared_second": false
+  },
+  {
+   "id": "z60_snap3.0|vol_hi|10m",
+   "first": {
+    "n": 645,
+    "wr": 61.09,
+    "lo": 57.22,
+    "hi": 64.95,
+    "days": 600
+   },
+   "second": {
+    "n": 727,
+    "wr": 56.67,
+    "lo": 52.99,
+    "hi": 60.35,
+    "days": 703
+   },
+   "first_per_day": 1.77,
+   "second_per_day": 1.98,
+   "cleared_first": true,
+   "cleared_second": false
+  },
+  {
+   "id": "z60_snap3.0|all|10m",
+   "first": {
+    "n": 1670,
+    "wr": 55.27,
+    "lo": 52.84,
+    "hi": 57.7,
+    "days": 1597
+   },
+   "second": {
+    "n": 1781,
+    "wr": 56.43,
+    "lo": 54.09,
+    "hi": 58.77,
+    "days": 1734
+   },
+   "first_per_day": 4.58,
+   "second_per_day": 4.84,
+   "cleared_first": false,
+   "cleared_second": false
+  },
+  {
+   "id": "agree3|15m",
+   "first": {
+    "n": 528,
+    "wr": 60.98,
+    "lo": 56.69,
+    "hi": 65.28,
+    "days": 501
+   },
+   "second": {
+    "n": 585,
+    "wr": 56.24,
+    "lo": 52.21,
+    "hi": 60.27,
+    "days": 575
+   },
+   "first_per_day": 1.45,
+   "second_per_day": 1.59,
+   "cleared_first": true,
+   "cleared_second": false
+  },
+  {
+   "id": "z60_snap3.0|all|5m",
+   "first": {
+    "n": 1916,
+    "wr": 54.54,
+    "lo": 52.27,
+    "hi": 56.81,
+    "days": 1834
+   },
+   "second": {
+    "n": 2018,
+    "wr": 56.14,
+    "lo": 53.96,
+    "hi": 58.33,
+    "days": 1956
+   },
+   "first_per_day": 5.25,
+   "second_per_day": 5.48,
+   "cleared_first": false,
+   "cleared_second": false
+  },
+  {
+   "id": "z120_snap3.0|vol_hi|15m",
+   "first": {
+    "n": 685,
+    "wr": 58.1,
+    "lo": 54.3,
+    "hi": 61.91,
+    "days": 646
+   },
+   "second": {
+    "n": 772,
+    "wr": 55.96,
+    "lo": 52.43,
+    "hi": 59.49,
+    "days": 753
+   },
+   "first_per_day": 1.88,
+   "second_per_day": 2.1,
+   "cleared_first": false,
+   "cleared_second": false
+  },
+  {
+   "id": "z120_snap3.0|vol_hi|5m",
+   "first": {
+    "n": 1009,
+    "wr": 57.19,
+    "lo": 54.04,
+    "hi": 60.33,
+    "days": 952
+   },
+   "second": {
+    "n": 1148,
+    "wr": 55.75,
+    "lo": 52.84,
+    "hi": 58.66,
+    "days": 1119
+   },
+   "first_per_day": 2.76,
+   "second_per_day": 3.12,
+   "cleared_first": false,
+   "cleared_second": false
+  },
+  {
+   "id": "z60_snap3.0|vol_hi|5m",
+   "first": {
+    "n": 731,
+    "wr": 58.55,
+    "lo": 54.87,
+    "hi": 62.23,
+    "days": 682
+   },
+   "second": {
+    "n": 832,
+    "wr": 55.53,
+    "lo": 52.07,
+    "hi": 58.98,
+    "days": 800
+   },
+   "first_per_day": 2.0,
+   "second_per_day": 2.26,
+   "cleared_first": false,
+   "cleared_second": false
+  },
+  {
+   "id": "z120_snap3.0|all|10m",
+   "first": {
+    "n": 1441,
+    "wr": 58.99,
+    "lo": 56.4,
+    "hi": 61.57,
+    "days": 1386
+   },
+   "second": {
+    "n": 1531,
+    "wr": 55.19,
+    "lo": 52.69,
+    "hi": 57.69,
+    "days": 1508
+   },
+   "first_per_day": 3.95,
+   "second_per_day": 4.16,
+   "cleared_first": true,
+   "cleared_second": false
+  },
+  {
+   "id": "rsi7_ext10|all|10m",
+   "first": {
+    "n": 906,
+    "wr": 60.15,
+    "lo": 56.95,
+    "hi": 63.36,
+    "days": 897
+   },
+   "second": {
+    "n": 879,
+    "wr": 55.18,
+    "lo": 51.87,
+    "hi": 58.48,
+    "days": 870
+   },
+   "first_per_day": 2.48,
+   "second_per_day": 2.39,
+   "cleared_first": true,
+   "cleared_second": false
+  },
+  {
+   "id": "agree2|15m",
+   "first": {
+    "n": 1037,
+    "wr": 59.79,
+    "lo": 56.72,
+    "hi": 62.85,
+    "days": 988
+   },
+   "second": {
+    "n": 1172,
+    "wr": 55.12,
+    "lo": 52.23,
+    "hi": 58.01,
+    "days": 1144
+   },
+   "first_per_day": 2.84,
+   "second_per_day": 3.18,
+   "cleared_first": true,
+   "cleared_second": false
+  },
+  {
+   "id": "agree4|10m",
+   "first": {
+    "n": 309,
+    "wr": 62.14,
+    "lo": 56.56,
+    "hi": 67.71,
+    "days": 292
+   },
+   "second": {
+    "n": 318,
+    "wr": 55.03,
+    "lo": 49.5,
+    "hi": 60.57,
+    "days": 312
+   },
+   "first_per_day": 0.85,
+   "second_per_day": 0.86,
+   "cleared_first": false,
+   "cleared_second": false
+  },
+  {
+   "id": "agree3|5m",
+   "first": {
+    "n": 617,
+    "wr": 61.1,
+    "lo": 57.15,
+    "hi": 65.05,
+    "days": 588
+   },
+   "second": {
+    "n": 688,
+    "wr": 54.94,
+    "lo": 51.19,
+    "hi": 58.7,
+    "days": 674
+   },
+   "first_per_day": 1.69,
+   "second_per_day": 1.87,
+   "cleared_first": true,
+   "cleared_second": false
+  },
+  {
+   "id": "z120_snap3.0|all|5m",
+   "first": {
+    "n": 1859,
+    "wr": 57.29,
+    "lo": 54.99,
+    "hi": 59.59,
+    "days": 1777
+   },
+   "second": {
+    "n": 2028,
+    "wr": 54.93,
+    "lo": 52.75,
+    "hi": 57.11,
+    "days": 1990
+   },
+   "first_per_day": 5.09,
+   "second_per_day": 5.51,
+   "cleared_first": false,
+   "cleared_second": false
+  }
+ ],
+ "beats_crypto": false
+}

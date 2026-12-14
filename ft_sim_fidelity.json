@@ -1,0 +1,10 @@
+{
+ "tickets": 80,
+ "no_history": 0,
+ "open_found": 80,
+ "close_found": 80,
+ "replay_same": 79,
+ "bar_model_n": 57,
+ "bar_model_same": 54,
+ "open_lag_median_s": 0
+}

@@ -1,0 +1,185 @@
+{
+ "generated_utc": "2026-12-05 13:25:39",
+ "rule": "Keep a guard only when both windows have a win rate at least as high and smaller losing days. Rank the survivors on the earlier window only.",
+ "plain": {
+  "choose": {
+   "n": 53099,
+   "wins": 30262,
+   "wr": 56.99,
+   "dollars": 1372.6,
+   "loss_days": -2362.2,
+   "worst_day": -94.4
+  },
+  "confirm": {
+   "n": 41420,
+   "wins": 24562,
+   "wr": 59.3,
+   "dollars": 2791.6,
+   "loss_days": -965.6,
+   "worst_day": -66.0
+  }
+ },
+ "candidates": [
+  {
+   "minutes": 30,
+   "threshold_pct": 1.5,
+   "windows": {
+    "choose": {
+     "n": 48506,
+     "wins": 27763,
+     "wr": 57.24,
+     "dollars": 1467.4,
+     "loss_days": -2013.0,
+     "worst_day": -95.4
+    },
+    "confirm": {
+     "n": 38745,
+     "wins": 23067,
+     "wr": 59.54,
+     "dollars": 2775.6,
+     "loss_days": -838.0,
+     "worst_day": -66.0
+    }
+   },
+   "kept": true
+  },
+  {
+   "minutes": 60,
+   "threshold_pct": 1.5,
+   "windows": {
+    "choose": {
+     "n": 46120,
+     "wins": 26431,
+     "wr": 57.31,
+     "dollars": 1455.8,
+     "loss_days": -2033.0,
+     "worst_day": -90.0
+    },
+    "confirm": {
+     "n": 37405,
+     "wins": 22268,
+     "wr": 59.53,
+     "dollars": 2677.4,
+     "loss_days": -825.6,
+     "worst_day": -82.6
+    }
+   },
+   "kept": true
+  },
+  {
+   "minutes": 60,
+   "threshold_pct": 2.0,
+   "windows": {
+    "choose": {
+     "n": 49562,
+     "wins": 28350,
+     "wr": 57.2,
+     "dollars": 1468.0,
+     "loss_days": -2141.2,
+     "worst_day": -92.0
+    },
+    "confirm": {
+     "n": 39437,
+     "wins": 23474,
+     "wr": 59.52,
+     "dollars": 2816.2,
+     "loss_days": -866.0,
+     "worst_day": -66.4
+    }
+   },
+   "kept": true
+  },
+  {
+   "minutes": 60,
+   "threshold_pct": 2.5,
+   "windows": {
+    "choose": {
+     "n": 51103,
+     "wins": 29231,
+     "wr": 57.2,
+     "dollars": 1512.8,
+     "loss_days": -2178.4,
+     "worst_day": -91.2
+    },
+    "confirm": {
+     "n": 40270,
+     "wins": 23941,
+     "wr": 59.45,
+     "dollars": 2823.8,
+     "loss_days": -892.8,
+     "worst_day": -60.0
+    }
+   },
+   "kept": true
+  },
+  {
+   "minutes": 120,
+   "threshold_pct": 2.0,
+   "windows": {
+    "choose": {
+     "n": 47551,
+     "wins": 27263,
+     "wr": 57.33,
+     "dollars": 1522.4,
+     "loss_days": -2023.4,
+     "worst_day": -93.4
+    },
+    "confirm": {
+     "n": 38397,
+     "wins": 22862,
+     "wr": 59.54,
+     "dollars": 2754.6,
+     "loss_days": -793.2,
+     "worst_day": -66.4
+    }
+   },
+   "kept": true
+  },
+  {
+   "minutes": 120,
+   "threshold_pct": 3.0,
+   "windows": {
+    "choose": {
+     "n": 51013,
+     "wins": 29166,
+     "wr": 57.17,
+     "dollars": 1485.8,
+     "loss_days": -2209.0,
+     "worst_day": -91.2
+    },
+    "confirm": {
+     "n": 40299,
+     "wins": 23903,
+     "wr": 59.31,
+     "dollars": 2726.4,
+     "loss_days": -931.0,
+     "worst_day": -60.2
+    }
+   },
+   "kept": true
+  }
+ ],
+ "chosen": {
+  "minutes": 30,
+  "threshold_pct": 1.5,
+  "windows": {
+   "choose": {
+    "n": 48506,
+    "wins": 27763,
+    "wr": 57.24,
+    "dollars": 1467.4,
+    "loss_days": -2013.0,
+    "worst_day": -95.4
+   },
+   "confirm": {
+    "n": 38745,
+    "wins": 23067,
+    "wr": 59.54,
+    "dollars": 2775.6,
+    "loss_days": -838.0,
+    "worst_day": -66.0
+   }
+  },
+  "kept": true
+ }
+}

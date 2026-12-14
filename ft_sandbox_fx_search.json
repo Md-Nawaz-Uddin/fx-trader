@@ -1,0 +1,230 @@
+{
+ "generated_utc": "2026-12-08 03:40:10",
+ "crypto_benchmark": {
+  "wr": 57.14,
+  "lo": 56.35,
+  "source": "z120_snap3.0|all|10m on all crypto bars"
+ },
+ "sealed": "2026-06-22 onward, not read",
+ "n_variants": 30,
+ "n_cleared_first": 1,
+ "n_confirmed": 0,
+ "beats_crypto": false,
+ "chosen_pairs_first_half": [
+  "AUDNZD",
+  "EURCHF",
+  "EURGBP",
+  "EURNZD",
+  "GBPAUD",
+  "GBPCHF",
+  "GBPUSD",
+  "USDJPY"
+ ],
+ "top_second": [
+  {
+   "id": "z60_snap3.0|vol_hi|10m|ALL",
+   "first": {
+    "n": 7234,
+    "wr": 53.72,
+    "lo": 52.03,
+    "hi": 55.41,
+    "days": 3975
+   },
+   "second": {
+    "n": 7781,
+    "wr": 56.19,
+    "lo": 54.57,
+    "hi": 57.81,
+    "days": 4312
+   }
+  },
+  {
+   "id": "agree3|10m|AUDNZD+EURCHF+EURGBP+EURNZD+GBPAUD+GBPCHF+GBPUSD+USDJPY",
+   "first": {
+    "n": 2180,
+    "wr": 57.39,
+    "lo": 55.11,
+    "hi": 59.66,
+    "days": 1807
+   },
+   "second": {
+    "n": 2357,
+    "wr": 56.0,
+    "lo": 53.86,
+    "hi": 58.15,
+    "days": 1997
+   }
+  },
+  {
+   "id": "z60_snap3.0|all|10m|ALL",
+   "first": {
+    "n": 16484,
+    "wr": 53.37,
+    "lo": 52.35,
+    "hi": 54.4,
+    "days": 10270
+   },
+   "second": {
+    "n": 17106,
+    "wr": 55.4,
+    "lo": 54.39,
+    "hi": 56.4,
+    "days": 10538
+   }
+  },
+  {
+   "id": "snap|10m|AUDNZD+EURCHF+EURGBP+EURNZD+GBPAUD+GBPCHF+GBPUSD+USDJPY",
+   "first": {
+    "n": 3964,
+    "wr": 57.72,
+    "lo": 56.1,
+    "hi": 59.34,
+    "days": 3486
+   },
+   "second": {
+    "n": 4067,
+    "wr": 55.3,
+    "lo": 53.69,
+    "hi": 56.9,
+    "days": 3640
+   }
+  },
+  {
+   "id": "agree3|10m|ALL",
+   "first": {
+    "n": 8600,
+    "wr": 54.24,
+    "lo": 52.73,
+    "hi": 55.76,
+    "days": 4952
+   },
+   "second": {
+    "n": 8848,
+    "wr": 55.13,
+    "lo": 53.67,
+    "hi": 56.59,
+    "days": 5250
+   }
+  },
+  {
+   "id": "z120_snap3.0|all|10m|ALL",
+   "first": {
+    "n": 14650,
+    "wr": 53.97,
+    "lo": 52.91,
+    "hi": 55.04,
+    "days": 9464
+   },
+   "second": {
+    "n": 14869,
+    "wr": 54.62,
+    "lo": 53.56,
+    "hi": 55.69,
+    "days": 9742
+   }
+  },
+  {
+   "id": "z120_snap3.0|vol_hi|10m|ALL",
+   "first": {
+    "n": 8420,
+    "wr": 53.79,
+    "lo": 52.25,
+    "hi": 55.32,
+    "days": 4913
+   },
+   "second": {
+    "n": 8671,
+    "wr": 54.37,
+    "lo": 52.88,
+    "hi": 55.85,
+    "days": 5275
+   }
+  },
+  {
+   "id": "z60_snap3.0|vol_hi|5m|ALL",
+   "first": {
+    "n": 8519,
+    "wr": 53.95,
+    "lo": 52.38,
+    "hi": 55.52,
+    "days": 4468
+   },
+   "second": {
+    "n": 9057,
+    "wr": 54.33,
+    "lo": 52.79,
+    "hi": 55.87,
+    "days": 4833
+   }
+  },
+  {
+   "id": "snap|5m|AUDNZD+EURCHF+EURGBP+EURNZD+GBPAUD+GBPCHF+GBPUSD+USDJPY",
+   "first": {
+    "n": 5209,
+    "wr": 56.25,
+    "lo": 54.83,
+    "hi": 57.67,
+    "days": 4510
+   },
+   "second": {
+    "n": 5430,
+    "wr": 54.29,
+    "lo": 52.89,
+    "hi": 55.7,
+    "days": 4770
+   }
+  },
+  {
+   "id": "z60_snap3.0|all|5m|ALL",
+   "first": {
+    "n": 19111,
+    "wr": 53.42,
+    "lo": 52.46,
+    "hi": 54.38,
+    "days": 11475
+   },
+   "second": {
+    "n": 19788,
+    "wr": 54.23,
+    "lo": 53.28,
+    "hi": 55.19,
+    "days": 11784
+   }
+  },
+  {
+   "id": "agree3|5m|ALL",
+   "first": {
+    "n": 10560,
+    "wr": 53.43,
+    "lo": 52.05,
+    "hi": 54.8,
+    "days": 5739
+   },
+   "second": {
+    "n": 10802,
+    "wr": 54.16,
+    "lo": 52.79,
+    "hi": 55.52,
+    "days": 6057
+   }
+  },
+  {
+   "id": "agree3|5m|AUDNZD+EURCHF+EURGBP+EURNZD+GBPAUD+GBPCHF+GBPUSD+USDJPY",
+   "first": {
+    "n": 2634,
+    "wr": 56.53,
+    "lo": 54.48,
+    "hi": 58.58,
+    "days": 2157
+   },
+   "second": {
+    "n": 2861,
+    "wr": 54.11,
+    "lo": 52.12,
+    "hi": 56.09,
+    "days": 2387
+   }
+  }
+ ],
+ "confirmed": []
+}

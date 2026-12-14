@@ -1,0 +1,343 @@
+{
+ "generated_utc": "2026-12-05 04:59:31",
+ "note": "Large-sample check. 70% is rejected when z_vs_70 is below -2. Production was not modified.",
+ "rules": [
+  {
+   "id": "z120 10m Asia",
+   "parent": "z120_snap3.0|all|10m|ALL",
+   "all_n": 3234,
+   "all_wr": 58.75,
+   "all_lo": 57.04,
+   "all_hi": 60.44,
+   "exam_n": 2043,
+   "exam_wins": 1188,
+   "exam_wr": 58.15,
+   "exam_lo": 56.0,
+   "exam_hi": 60.27,
+   "z_vs_70": -11.69
+  },
+  {
+   "id": "donchian 5m Asia",
+   "parent": "donch_break_240~inv|vol_hi|5m|ALL",
+   "all_n": 3440,
+   "all_wr": 59.07,
+   "all_lo": 57.42,
+   "all_hi": 60.7,
+   "exam_n": 2096,
+   "exam_wins": 1233,
+   "exam_wr": 58.83,
+   "exam_lo": 56.71,
+   "exam_hi": 60.92,
+   "z_vs_70": -11.16
+  },
+  {
+   "id": "z120 5m New York",
+   "parent": "z120_snap3.0|vol_hi|5m|ALL",
+   "all_n": 2055,
+   "all_wr": 61.31,
+   "all_lo": 59.19,
+   "all_hi": 63.4,
+   "exam_n": 1274,
+   "exam_wins": 791,
+   "exam_wr": 62.09,
+   "exam_lo": 59.39,
+   "exam_hi": 64.71,
+   "z_vs_70": -6.16
+  },
+  {
+   "id": "ETH bins vol cap",
+   "parent": "ml_bins_5m_top5|vol_hi|5m|ETHUSD",
+   "all_n": 4512,
+   "all_wr": 59.69,
+   "all_lo": 58.25,
+   "all_hi": 61.11,
+   "exam_n": 2819,
+   "exam_wins": 1666,
+   "exam_wr": 59.1,
+   "exam_lo": 57.27,
+   "exam_hi": 60.9,
+   "z_vs_70": -12.63
+  }
+ ],
+ "blocks": [
+  {
+   "rule": "z120 10m Asia",
+   "from": "2025-10-08",
+   "n": 221,
+   "wr": 52.94
+  },
+  {
+   "rule": "z120 10m Asia",
+   "from": "2025-11-07",
+   "n": 218,
+   "wr": 62.39
+  },
+  {
+   "rule": "z120 10m Asia",
+   "from": "2025-12-07",
+   "n": 214,
+   "wr": 60.28
+  },
+  {
+   "rule": "z120 10m Asia",
+   "from": "2026-01-06",
+   "n": 197,
+   "wr": 56.35
+  },
+  {
+   "rule": "z120 10m Asia",
+   "from": "2026-02-05",
+   "n": 247,
+   "wr": 55.87
+  },
+  {
+   "rule": "z120 10m Asia",
+   "from": "2026-03-07",
+   "n": 241,
+   "wr": 56.02
+  },
+  {
+   "rule": "z120 10m Asia",
+   "from": "2026-04-06",
+   "n": 242,
+   "wr": 56.61
+  },
+  {
+   "rule": "z120 10m Asia",
+   "from": "2026-05-06",
+   "n": 69,
+   "wr": 65.22
+  },
+  {
+   "rule": "z120 10m Asia",
+   "from": "2026-10-14",
+   "n": 221,
+   "wr": 61.99
+  },
+  {
+   "rule": "z120 10m Asia",
+   "from": "2026-11-13",
+   "n": 173,
+   "wr": 59.54
+  },
+  {
+   "rule": "donchian 5m Asia",
+   "from": "2025-10-08",
+   "n": 331,
+   "wr": 57.1
+  },
+  {
+   "rule": "donchian 5m Asia",
+   "from": "2025-11-07",
+   "n": 194,
+   "wr": 54.64
+  },
+  {
+   "rule": "donchian 5m Asia",
+   "from": "2025-12-07",
+   "n": 198,
+   "wr": 56.57
+  },
+  {
+   "rule": "donchian 5m Asia",
+   "from": "2026-01-06",
+   "n": 196,
+   "wr": 57.65
+  },
+  {
+   "rule": "donchian 5m Asia",
+   "from": "2026-02-05",
+   "n": 238,
+   "wr": 57.56
+  },
+  {
+   "rule": "donchian 5m Asia",
+   "from": "2026-03-07",
+   "n": 233,
+   "wr": 62.23
+  },
+  {
+   "rule": "donchian 5m Asia",
+   "from": "2026-04-06",
+   "n": 238,
+   "wr": 57.56
+  },
+  {
+   "rule": "donchian 5m Asia",
+   "from": "2026-05-06",
+   "n": 82,
+   "wr": 73.17
+  },
+  {
+   "rule": "donchian 5m Asia",
+   "from": "2026-10-14",
+   "n": 220,
+   "wr": 60.91
+  },
+  {
+   "rule": "donchian 5m Asia",
+   "from": "2026-11-13",
+   "n": 166,
+   "wr": 60.24
+  },
+  {
+   "rule": "z120 5m New York",
+   "from": "2025-10-08",
+   "n": 139,
+   "wr": 59.71
+  },
+  {
+   "rule": "z120 5m New York",
+   "from": "2025-11-07",
+   "n": 102,
+   "wr": 54.9
+  },
+  {
+   "rule": "z120 5m New York",
+   "from": "2025-12-07",
+   "n": 119,
+   "wr": 66.39
+  },
+  {
+   "rule": "z120 5m New York",
+   "from": "2026-01-06",
+   "n": 172,
+   "wr": 58.14
+  },
+  {
+   "rule": "z120 5m New York",
+   "from": "2026-02-05",
+   "n": 101,
+   "wr": 73.27
+  },
+  {
+   "rule": "z120 5m New York",
+   "from": "2026-03-07",
+   "n": 201,
+   "wr": 63.18
+  },
+  {
+   "rule": "z120 5m New York",
+   "from": "2026-04-06",
+   "n": 170,
+   "wr": 58.82
+  },
+  {
+   "rule": "z120 5m New York",
+   "from": "2026-10-14",
+   "n": 160,
+   "wr": 57.5
+  },
+  {
+   "rule": "z120 5m New York",
+   "from": "2026-11-13",
+   "n": 86,
+   "wr": 75.58
+  },
+  {
+   "rule": "ETH bins vol cap",
+   "from": "2025-10-08",
+   "n": 290,
+   "wr": 57.59
+  },
+  {
+   "rule": "ETH bins vol cap",
+   "from": "2025-11-07",
+   "n": 311,
+   "wr": 51.77
+  },
+  {
+   "rule": "ETH bins vol cap",
+   "from": "2025-12-07",
+   "n": 247,
+   "wr": 66.4
+  },
+  {
+   "rule": "ETH bins vol cap",
+   "from": "2026-01-06",
+   "n": 342,
+   "wr": 59.06
+  },
+  {
+   "rule": "ETH bins vol cap",
+   "from": "2026-02-05",
+   "n": 329,
+   "wr": 59.27
+  },
+  {
+   "rule": "ETH bins vol cap",
+   "from": "2026-03-07",
+   "n": 347,
+   "wr": 60.23
+  },
+  {
+   "rule": "ETH bins vol cap",
+   "from": "2026-04-06",
+   "n": 327,
+   "wr": 59.94
+  },
+  {
+   "rule": "ETH bins vol cap",
+   "from": "2026-05-06",
+   "n": 117,
+   "wr": 54.7
+  },
+  {
+   "rule": "ETH bins vol cap",
+   "from": "2026-10-14",
+   "n": 311,
+   "wr": 62.38
+  },
+  {
+   "rule": "ETH bins vol cap",
+   "from": "2026-11-13",
+   "n": 198,
+   "wr": 57.58
+  }
+ ],
+ "stacked_vol_cap": [
+  {
+   "id": "z120 10m Asia + vol cap",
+   "kept": false,
+   "disc": 59.87,
+   "disc_n": 745,
+   "val": 60.0,
+   "val_n": 365,
+   "parent_disc": 59.92,
+   "parent_val": 60.1,
+   "exam_wr": null,
+   "exam_n": null,
+   "exam_lo": null,
+   "exam_hi": null
+  },
+  {
+   "id": "donchian 5m Asia + vol cap",
+   "kept": false,
+   "disc": 59.85,
+   "disc_n": 792,
+   "val": 60.78,
+   "val_n": 459,
+   "parent_disc": 59.34,
+   "parent_val": 60.95,
+   "exam_wr": null,
+   "exam_n": null,
+   "exam_lo": null,
+   "exam_hi": null
+  },
+  {
+   "id": "z120 5m New York + vol cap",
+   "kept": true,
+   "disc": 62.93,
+   "disc_n": 437,
+   "val": 61.68,
+   "val_n": 167,
+   "parent_disc": 60.75,
+   "parent_val": 58.6,
+   "exam_wr": 62.85,
+   "exam_n": 1058,
+   "exam_lo": 59.9,
+   "exam_hi": 65.71
+  }
+ ],
+ "runtime_s": 41.9
+}

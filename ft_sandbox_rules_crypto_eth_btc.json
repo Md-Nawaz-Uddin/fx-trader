@@ -1,0 +1,85 @@
+{
+ "market": "crypto",
+ "bar_seconds": 60,
+ "sandbox": true,
+ "note": "Candidate list. The runner does not load this file. Live ETH rules unchanged, plus the coins that passed ft_sandbox_coins.py. Going live is the owner's step.",
+ "payout_pct": 80.0,
+ "book": {
+  "min_agree": 3,
+  "max_stack": 2
+ },
+ "added_coins": [
+  "Bitcoin"
+ ],
+ "rules": [
+  {
+   "id": "ml_logit_5m_top1|vol_hi|10m|ETHUSD"
+  },
+  {
+   "id": "z60_snap3.0|vol_hi|10m|ETHUSD"
+  },
+  {
+   "id": "ml_bins_5m_top1|adx_hi|10m|ETHUSD"
+  },
+  {
+   "id": "rsi14_ext20|vol_hi|10m|ETHUSD"
+  },
+  {
+   "id": "rsi5_ext10|vol_hi|10m|ETHUSD"
+  },
+  {
+   "id": "ml_logit_1m_top5|adx_hi|10m|ETHUSD"
+  },
+  {
+   "id": "rsi5_ext10|vol_hi|5m|ETHUSD"
+  },
+  {
+   "id": "rsi7_ext10|adx_hi|10m|ETHUSD"
+  },
+  {
+   "id": "ml_bins_1m_top5|adx_hi|10m|ETHUSD"
+  },
+  {
+   "id": "rsi14_ext30|weekend|5m|ETHUSD"
+  },
+  {
+   "id": "ml_net_5m_top5|adx_hi|10m|ETHUSD"
+  },
+  {
+   "id": "z120_snap3.0|weekend|10m|Bitcoin"
+  },
+  {
+   "id": "ml_bins_10m_top1|adx_hi|15m|Bitcoin"
+  },
+  {
+   "id": "rsi28_ext30|weekend|10m|Bitcoin"
+  },
+  {
+   "id": "ml_net_10m_top1|adx_hi|15m|Bitcoin"
+  },
+  {
+   "id": "ml_bins_1m_top5|adx_hi|10m|Bitcoin"
+  },
+  {
+   "id": "ml_bins_5m_top5|adx_hi|15m|Bitcoin"
+  },
+  {
+   "id": "ml_bins_1m_top1|adx_hi|10m|Bitcoin"
+  },
+  {
+   "id": "ml_bins_1m_top5|adx_hi|15m|Bitcoin"
+  },
+  {
+   "id": "donch_break_60~inv|adx_hi|15m|Bitcoin"
+  },
+  {
+   "id": "ml_bins_5m_top1|adx_hi|10m|Bitcoin"
+  },
+  {
+   "id": "ml_bins_10m_top1|adx_hi|10m|Bitcoin"
+  },
+  {
+   "id": "ml_logit_10m_top1|adx_hi|15m|Bitcoin"
+  }
+ ]
+}

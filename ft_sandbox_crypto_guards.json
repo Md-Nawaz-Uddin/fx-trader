@@ -1,0 +1,852 @@
+{
+ "generated_utc": "2026-12-13 08:15:57",
+ "tables_explore": {
+  "Bitcoin": {
+   "30-minute move it bets against": [
+    {
+     "cell": "with the move",
+     "n": 6,
+     "wr": 66.67
+    },
+    {
+     "cell": "0\u20130.2%",
+     "n": 1333,
+     "wr": 60.02
+    },
+    {
+     "cell": "0.2\u20130.4%",
+     "n": 3704,
+     "wr": 59.04
+    },
+    {
+     "cell": "0.4\u20130.6%",
+     "n": 3672,
+     "wr": 60.35
+    },
+    {
+     "cell": "0.6\u20131.0%",
+     "n": 4751,
+     "wr": 58.72
+    },
+    {
+     "cell": "1.0\u20131.5%",
+     "n": 2892,
+     "wr": 58.85
+    }
+   ],
+   "time of day (IST)": [
+    {
+     "cell": "00\u201306",
+     "n": 3975,
+     "wr": 60.0
+    },
+    {
+     "cell": "06\u201312",
+     "n": 3829,
+     "wr": 59.91
+    },
+    {
+     "cell": "12\u201318",
+     "n": 4461,
+     "wr": 59.2
+    },
+    {
+     "cell": "18\u201324",
+     "n": 4093,
+     "wr": 58.12
+    }
+   ],
+   "rules agreeing": [
+    {
+     "cell": "3",
+     "n": 8378,
+     "wr": 59.45
+    },
+    {
+     "cell": "4",
+     "n": 2955,
+     "wr": 59.86
+    },
+    {
+     "cell": "5",
+     "n": 2164,
+     "wr": 56.65
+    },
+    {
+     "cell": "6+",
+     "n": 2861,
+     "wr": 60.22
+    }
+   ],
+   "weekend": [
+    {
+     "cell": "weekday",
+     "n": 8940,
+     "wr": 57.34
+    },
+    {
+     "cell": "weekend",
+     "n": 7418,
+     "wr": 61.65
+    }
+   ],
+   "expiry": [
+    {
+     "cell": "5m",
+     "n": 0,
+     "wr": null
+    },
+    {
+     "cell": "10m",
+     "n": 8390,
+     "wr": 59.42
+    },
+    {
+     "cell": "15m",
+     "n": 7968,
+     "wr": 59.16
+    }
+   ]
+  },
+  "ETHUSD": {
+   "30-minute move it bets against": [
+    {
+     "cell": "with the move",
+     "n": 44,
+     "wr": 59.09
+    },
+    {
+     "cell": "0\u20130.2%",
+     "n": 563,
+     "wr": 59.15
+    },
+    {
+     "cell": "0.2\u20130.4%",
+     "n": 2030,
+     "wr": 57.04
+    },
+    {
+     "cell": "0.4\u20130.6%",
+     "n": 3190,
+     "wr": 55.02
+    },
+    {
+     "cell": "0.6\u20131.0%",
+     "n": 6135,
+     "wr": 57.65
+    },
+    {
+     "cell": "1.0\u20131.5%",
+     "n": 4744,
+     "wr": 57.0
+    }
+   ],
+   "time of day (IST)": [
+    {
+     "cell": "00\u201306",
+     "n": 4042,
+     "wr": 54.85
+    },
+    {
+     "cell": "06\u201312",
+     "n": 3741,
+     "wr": 57.12
+    },
+    {
+     "cell": "12\u201318",
+     "n": 4872,
+     "wr": 58.03
+    },
+    {
+     "cell": "18\u201324",
+     "n": 4051,
+     "wr": 57.57
+    }
+   ],
+   "rules agreeing": [
+    {
+     "cell": "3",
+     "n": 8901,
+     "wr": 56.87
+    },
+    {
+     "cell": "4",
+     "n": 3607,
+     "wr": 57.08
+    },
+    {
+     "cell": "5",
+     "n": 2345,
+     "wr": 58.76
+    },
+    {
+     "cell": "6+",
+     "n": 1853,
+     "wr": 54.72
+    }
+   ],
+   "weekend": [
+    {
+     "cell": "weekday",
+     "n": 8171,
+     "wr": 55.31
+    },
+    {
+     "cell": "weekend",
+     "n": 8535,
+     "wr": 58.51
+    }
+   ],
+   "expiry": [
+    {
+     "cell": "5m",
+     "n": 1201,
+     "wr": 58.12
+    },
+    {
+     "cell": "10m",
+     "n": 15505,
+     "wr": 56.85
+    },
+    {
+     "cell": "15m",
+     "n": 0,
+     "wr": null
+    }
+   ]
+  }
+ },
+ "settings": {
+  "live book": {
+   "explore": {
+    "n": 33064,
+    "wr": 58.11,
+    "wr_lo": 57.37,
+    "wr_hi": 58.84,
+    "tickets_per_day": 30.4,
+    "per_day": 1.394,
+    "max_drawdown": 96.4,
+    "worst_day": -22.2,
+    "Bitcoin": {
+     "n": 16358,
+     "wr": 59.29,
+     "per_day": 1.01
+    },
+    "ETHUSD": {
+     "n": 16706,
+     "wr": 56.94,
+     "per_day": 0.383
+    }
+   },
+   "confirm": {
+    "n": 58951,
+    "wr": 58.39,
+    "wr_lo": 57.79,
+    "wr_hi": 58.99,
+    "tickets_per_day": 41.2,
+    "per_day": 2.101,
+    "max_drawdown": 102.8,
+    "worst_day": -40.6,
+    "Bitcoin": {
+     "n": 30458,
+     "wr": 57.85,
+     "per_day": 0.88
+    },
+    "ETHUSD": {
+     "n": 28493,
+     "wr": 58.97,
+     "per_day": 1.221
+    }
+   }
+  },
+  "Bitcoin: skip fades of moves under 0.2%": {
+   "explore": {
+    "n": 32223,
+    "wr": 58.11,
+    "wr_lo": 57.36,
+    "wr_hi": 58.85,
+    "tickets_per_day": 29.6,
+    "per_day": 1.359,
+    "max_drawdown": 100.0,
+    "worst_day": -23.0,
+    "Bitcoin": {
+     "n": 15517,
+     "wr": 59.36,
+     "per_day": 0.976
+    },
+    "ETHUSD": {
+     "n": 16706,
+     "wr": 56.94,
+     "per_day": 0.383
+    }
+   },
+   "confirm": {
+    "n": 51891,
+    "wr": 58.52,
+    "wr_lo": 57.89,
+    "wr_hi": 59.15,
+    "tickets_per_day": 36.2,
+    "per_day": 1.932,
+    "max_drawdown": 121.0,
+    "worst_day": -32.0,
+    "Bitcoin": {
+     "n": 23398,
+     "wr": 57.97,
+     "per_day": 0.71
+    },
+    "ETHUSD": {
+     "n": 28493,
+     "wr": 58.97,
+     "per_day": 1.221
+    }
+   }
+  },
+  "Bitcoin: skip fades of moves under 0.3%": {
+   "explore": {
+    "n": 30976,
+    "wr": 58.04,
+    "wr_lo": 57.28,
+    "wr_hi": 58.81,
+    "tickets_per_day": 28.4,
+    "per_day": 1.273,
+    "max_drawdown": 97.4,
+    "worst_day": -23.0,
+    "Bitcoin": {
+     "n": 14270,
+     "wr": 59.33,
+     "per_day": 0.89
+    },
+    "ETHUSD": {
+     "n": 16706,
+     "wr": 56.94,
+     "per_day": 0.383
+    }
+   },
+   "confirm": {
+    "n": 46913,
+    "wr": 58.58,
+    "wr_lo": 57.91,
+    "wr_hi": 59.24,
+    "tickets_per_day": 32.8,
+    "per_day": 1.781,
+    "max_drawdown": 86.6,
+    "worst_day": -36.2,
+    "Bitcoin": {
+     "n": 18420,
+     "wr": 57.98,
+     "per_day": 0.56
+    },
+    "ETHUSD": {
+     "n": 28493,
+     "wr": 58.97,
+     "per_day": 1.221
+    }
+   }
+  },
+  "Bitcoin: skip fades of moves under 0.4%": {
+   "explore": {
+    "n": 29322,
+    "wr": 57.88,
+    "wr_lo": 57.09,
+    "wr_hi": 58.67,
+    "tickets_per_day": 26.9,
+    "per_day": 1.127,
+    "max_drawdown": 95.6,
+    "worst_day": -22.4,
+    "Bitcoin": {
+     "n": 12616,
+     "wr": 59.12,
+     "per_day": 0.744
+    },
+    "ETHUSD": {
+     "n": 16706,
+     "wr": 56.94,
+     "per_day": 0.383
+    }
+   },
+   "confirm": {
+    "n": 42731,
+    "wr": 58.58,
+    "wr_lo": 57.88,
+    "wr_hi": 59.27,
+    "tickets_per_day": 29.8,
+    "per_day": 1.622,
+    "max_drawdown": 105.6,
+    "worst_day": -33.6,
+    "Bitcoin": {
+     "n": 14238,
+     "wr": 57.8,
+     "per_day": 0.401
+    },
+    "ETHUSD": {
+     "n": 28493,
+     "wr": 58.97,
+     "per_day": 1.221
+    }
+   }
+  },
+  "Bitcoin: skip fades of moves under 0.5%": {
+   "explore": {
+    "n": 27694,
+    "wr": 57.68,
+    "wr_lo": 56.88,
+    "wr_hi": 58.49,
+    "tickets_per_day": 25.4,
+    "per_day": 0.974,
+    "max_drawdown": 122.0,
+    "worst_day": -25.2,
+    "Bitcoin": {
+     "n": 10988,
+     "wr": 58.81,
+     "per_day": 0.591
+    },
+    "ETHUSD": {
+     "n": 16706,
+     "wr": 56.94,
+     "per_day": 0.383
+    }
+   },
+   "confirm": {
+    "n": 39491,
+    "wr": 58.77,
+    "wr_lo": 58.05,
+    "wr_hi": 59.5,
+    "tickets_per_day": 27.6,
+    "per_day": 1.597,
+    "max_drawdown": 110.6,
+    "worst_day": -36.4,
+    "Bitcoin": {
+     "n": 10998,
+     "wr": 58.27,
+     "per_day": 0.376
+    },
+    "ETHUSD": {
+     "n": 28493,
+     "wr": 58.97,
+     "per_day": 1.221
+    }
+   }
+  },
+  "both coins: skip fades of moves under 0.2%": {
+   "explore": {
+    "n": 31818,
+    "wr": 58.1,
+    "wr_lo": 57.35,
+    "wr_hi": 58.85,
+    "tickets_per_day": 29.2,
+    "per_day": 1.339,
+    "max_drawdown": 97.6,
+    "worst_day": -23.0,
+    "Bitcoin": {
+     "n": 15517,
+     "wr": 59.36,
+     "per_day": 0.976
+    },
+    "ETHUSD": {
+     "n": 16301,
+     "wr": 56.9,
+     "per_day": 0.363
+    }
+   },
+   "confirm": {
+    "n": 48991,
+    "wr": 58.74,
+    "wr_lo": 58.08,
+    "wr_hi": 59.4,
+    "tickets_per_day": 34.2,
+    "per_day": 1.963,
+    "max_drawdown": 106.4,
+    "worst_day": -30.0,
+    "Bitcoin": {
+     "n": 23398,
+     "wr": 57.97,
+     "per_day": 0.71
+    },
+    "ETHUSD": {
+     "n": 25593,
+     "wr": 59.45,
+     "per_day": 1.253
+    }
+   }
+  },
+  "both coins: skip fades of moves under 0.3%": {
+   "explore": {
+    "n": 29996,
+    "wr": 58.13,
+    "wr_lo": 57.36,
+    "wr_hi": 58.91,
+    "tickets_per_day": 27.5,
+    "per_day": 1.277,
+    "max_drawdown": 84.6,
+    "worst_day": -23.0,
+    "Bitcoin": {
+     "n": 14270,
+     "wr": 59.33,
+     "per_day": 0.89
+    },
+    "ETHUSD": {
+     "n": 15726,
+     "wr": 57.05,
+     "per_day": 0.387
+    }
+   },
+   "confirm": {
+    "n": 40998,
+    "wr": 58.96,
+    "wr_lo": 58.23,
+    "wr_hi": 59.69,
+    "tickets_per_day": 28.6,
+    "per_day": 1.755,
+    "max_drawdown": 90.4,
+    "worst_day": -37.4,
+    "Bitcoin": {
+     "n": 18420,
+     "wr": 57.98,
+     "per_day": 0.56
+    },
+    "ETHUSD": {
+     "n": 22578,
+     "wr": 59.77,
+     "per_day": 1.195
+    }
+   }
+  },
+  "both coins: skip fades of moves under 0.4%": {
+   "explore": {
+    "n": 27405,
+    "wr": 57.88,
+    "wr_lo": 57.05,
+    "wr_hi": 58.7,
+    "tickets_per_day": 25.2,
+    "per_day": 1.051,
+    "max_drawdown": 92.0,
+    "worst_day": -25.2,
+    "Bitcoin": {
+     "n": 12616,
+     "wr": 59.12,
+     "per_day": 0.744
+    },
+    "ETHUSD": {
+     "n": 14789,
+     "wr": 56.81,
+     "per_day": 0.307
+    }
+   },
+   "confirm": {
+    "n": 33744,
+    "wr": 58.74,
+    "wr_lo": 57.96,
+    "wr_hi": 59.52,
+    "tickets_per_day": 23.6,
+    "per_day": 1.352,
+    "max_drawdown": 121.2,
+    "worst_day": -29.4,
+    "Bitcoin": {
+     "n": 14238,
+     "wr": 57.8,
+     "per_day": 0.401
+    },
+    "ETHUSD": {
+     "n": 19506,
+     "wr": 59.43,
+     "per_day": 0.951
+    }
+   }
+  },
+  "Bitcoin: crash guard at 0.75% (ETH stays 1.5%)": {
+   "explore": {
+    "n": 27794,
+    "wr": 57.93,
+    "wr_lo": 57.11,
+    "wr_hi": 58.76,
+    "tickets_per_day": 25.5,
+    "per_day": 1.092,
+    "max_drawdown": 146.4,
+    "worst_day": -26.2,
+    "Bitcoin": {
+     "n": 11088,
+     "wr": 59.42,
+     "per_day": 0.709
+    },
+    "ETHUSD": {
+     "n": 16706,
+     "wr": 56.94,
+     "per_day": 0.383
+    }
+   },
+   "confirm": {
+    "n": 55267,
+    "wr": 58.52,
+    "wr_lo": 57.91,
+    "wr_hi": 59.14,
+    "tickets_per_day": 38.6,
+    "per_day": 2.062,
+    "max_drawdown": 88.4,
+    "worst_day": -37.2,
+    "Bitcoin": {
+     "n": 26774,
+     "wr": 58.05,
+     "per_day": 0.84
+    },
+    "ETHUSD": {
+     "n": 28493,
+     "wr": 58.97,
+     "per_day": 1.221
+    }
+   }
+  },
+  "Bitcoin: crash guard at 1.00% (ETH stays 1.5%)": {
+   "explore": {
+    "n": 30362,
+    "wr": 58.1,
+    "wr_lo": 57.33,
+    "wr_hi": 58.87,
+    "tickets_per_day": 27.9,
+    "per_day": 1.278,
+    "max_drawdown": 109.0,
+    "worst_day": -22.2,
+    "Bitcoin": {
+     "n": 13656,
+     "wr": 59.52,
+     "per_day": 0.895
+    },
+    "ETHUSD": {
+     "n": 16706,
+     "wr": 56.94,
+     "per_day": 0.383
+    }
+   },
+   "confirm": {
+    "n": 57349,
+    "wr": 58.46,
+    "wr_lo": 57.85,
+    "wr_hi": 59.07,
+    "tickets_per_day": 40.0,
+    "per_day": 2.096,
+    "max_drawdown": 84.8,
+    "worst_day": -39.6,
+    "Bitcoin": {
+     "n": 28856,
+     "wr": 57.97,
+     "per_day": 0.875
+    },
+    "ETHUSD": {
+     "n": 28493,
+     "wr": 58.97,
+     "per_day": 1.221
+    }
+   }
+  },
+  "no tickets 00\u201306 IST": {
+   "explore": {
+    "n": 25088,
+    "wr": 58.32,
+    "wr_lo": 57.48,
+    "wr_hi": 59.16,
+    "tickets_per_day": 23.0,
+    "per_day": 1.146,
+    "max_drawdown": 66.8,
+    "worst_day": -20.2,
+    "Bitcoin": {
+     "n": 12413,
+     "wr": 59.08,
+     "per_day": 0.722
+    },
+    "ETHUSD": {
+     "n": 12675,
+     "wr": 57.58,
+     "per_day": 0.424
+    }
+   },
+   "confirm": {
+    "n": 45202,
+    "wr": 58.33,
+    "wr_lo": 57.66,
+    "wr_hi": 58.99,
+    "tickets_per_day": 31.6,
+    "per_day": 1.575,
+    "max_drawdown": 80.4,
+    "worst_day": -40.4,
+    "Bitcoin": {
+     "n": 23232,
+     "wr": 57.67,
+     "per_day": 0.618
+    },
+    "ETHUSD": {
+     "n": 21970,
+     "wr": 59.02,
+     "per_day": 0.957
+    }
+   }
+  },
+  "no tickets 06\u201312 IST": {
+   "explore": {
+    "n": 25542,
+    "wr": 57.98,
+    "wr_lo": 57.15,
+    "wr_hi": 58.82,
+    "tickets_per_day": 23.5,
+    "per_day": 1.025,
+    "max_drawdown": 124.2,
+    "worst_day": -25.4,
+    "Bitcoin": {
+     "n": 12555,
+     "wr": 59.12,
+     "per_day": 0.739
+    },
+    "ETHUSD": {
+     "n": 12987,
+     "wr": 56.89,
+     "per_day": 0.286
+    }
+   },
+   "confirm": {
+    "n": 44558,
+    "wr": 58.37,
+    "wr_lo": 57.69,
+    "wr_hi": 59.06,
+    "tickets_per_day": 31.1,
+    "per_day": 1.578,
+    "max_drawdown": 96.8,
+    "worst_day": -39.8,
+    "Bitcoin": {
+     "n": 22883,
+     "wr": 57.81,
+     "per_day": 0.648
+    },
+    "ETHUSD": {
+     "n": 21675,
+     "wr": 58.97,
+     "per_day": 0.931
+    }
+   }
+  },
+  "no tickets 12\u201318 IST": {
+   "explore": {
+    "n": 23785,
+    "wr": 57.92,
+    "wr_lo": 57.03,
+    "wr_hi": 58.82,
+    "tickets_per_day": 21.8,
+    "per_day": 0.931,
+    "max_drawdown": 89.4,
+    "worst_day": -22.6,
+    "Bitcoin": {
+     "n": 11934,
+     "wr": 59.38,
+     "per_day": 0.754
+    },
+    "ETHUSD": {
+     "n": 11851,
+     "wr": 56.46,
+     "per_day": 0.177
+    }
+   },
+   "confirm": {
+    "n": 43252,
+    "wr": 58.58,
+    "wr_lo": 57.88,
+    "wr_hi": 59.29,
+    "tickets_per_day": 30.2,
+    "per_day": 1.647,
+    "max_drawdown": 84.6,
+    "worst_day": -33.6,
+    "Bitcoin": {
+     "n": 22224,
+     "wr": 57.91,
+     "per_day": 0.658
+    },
+    "ETHUSD": {
+     "n": 21028,
+     "wr": 59.3,
+     "per_day": 0.989
+    }
+   }
+  },
+  "no tickets 18\u201324 IST": {
+   "explore": {
+    "n": 24950,
+    "wr": 58.2,
+    "wr_lo": 57.32,
+    "wr_hi": 59.07,
+    "tickets_per_day": 22.9,
+    "per_day": 1.089,
+    "max_drawdown": 85.2,
+    "worst_day": -29.0,
+    "Bitcoin": {
+     "n": 12287,
+     "wr": 59.68,
+     "per_day": 0.838
+    },
+    "ETHUSD": {
+     "n": 12663,
+     "wr": 56.76,
+     "per_day": 0.251
+    }
+   },
+   "confirm": {
+    "n": 44210,
+    "wr": 58.28,
+    "wr_lo": 57.59,
+    "wr_hi": 58.98,
+    "tickets_per_day": 30.9,
+    "per_day": 1.516,
+    "max_drawdown": 90.2,
+    "worst_day": -30.6,
+    "Bitcoin": {
+     "n": 23246,
+     "wr": 58.0,
+     "per_day": 0.715
+    },
+    "ETHUSD": {
+     "n": 20964,
+     "wr": 58.6,
+     "per_day": 0.801
+    }
+   }
+  },
+  "Bitcoin: weekdays only": {
+   "explore": {
+    "n": 25646,
+    "wr": 57.08,
+    "wr_lo": 56.26,
+    "wr_hi": 57.9,
+    "tickets_per_day": 23.6,
+    "per_day": 0.647,
+    "max_drawdown": 178.6,
+    "worst_day": -20.6,
+    "Bitcoin": {
+     "n": 8940,
+     "wr": 57.34,
+     "per_day": 0.263
+    },
+    "ETHUSD": {
+     "n": 16706,
+     "wr": 56.94,
+     "per_day": 0.383
+    }
+   },
+   "confirm": {
+    "n": 43592,
+    "wr": 58.17,
+    "wr_lo": 57.51,
+    "wr_hi": 58.82,
+    "tickets_per_day": 30.4,
+    "per_day": 1.431,
+    "max_drawdown": 93.8,
+    "worst_day": -28.8,
+    "Bitcoin": {
+     "n": 15099,
+     "wr": 56.66,
+     "per_day": 0.209
+    },
+    "ETHUSD": {
+     "n": 28493,
+     "wr": 58.97,
+     "per_day": 1.221
+    }
+   }
+  }
+ },
+ "better_on_both_windows": []
+}

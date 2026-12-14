@@ -1,0 +1,32 @@
+# AI-Generated Code - 2026-12-08 - Claude Fable 5.2
+# USD runner for the two currency pairs (EURGBP, EURUSD). Stake $1. No ticket
+# under an 80% payout, none once real cash is under $20, at most 4 open here
+# so the crypto runner keeps room under the platform's limit of 10.
+# It follows ft-rule-runner: starting, stopping or restarting that one does
+# the same to this one.
+#   systemctl --user start ft-rule-runner      (both)
+#   systemctl --user stop ft-rule-runner       (both)
+#   systemctl --user stop ft-rule-runner-fx    (currencies only)
+#
+# Paths assume the clone lives at /home/nawaz/ps-docs. If it does not, change
+# WorkingDirectory, ExecStart, and both log paths before installing.
+
+[Unit]
+Description=Olymp USD runner for the two currency pairs
+After=network-online.target
+Wants=network-online.target
+PartOf=ft-rule-runner.service
+StartLimitIntervalSec=600
+StartLimitBurst=5
+
+[Service]
+Type=simple
+WorkingDirectory=/home/nawaz/ps-docs
+ExecStart=/home/nawaz/ps-docs/.venv/bin/python -u ft_rule_runner.py --market spot --verbose --account real --stake 1 --cash-floor 20 --max-open 4
+StandardOutput=append:/home/nawaz/ps-docs/ft_rule_runner_spot.log
+StandardError=append:/home/nawaz/ps-docs/ft_rule_runner_spot.log
+Restart=on-failure
+RestartSec=60
+
+[Install]
+WantedBy=default.target

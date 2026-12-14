@@ -1,0 +1,266 @@
+{
+  "recipes": [
+    {
+      "name": "baseline_qualify",
+      "n": 31,
+      "wins": 13,
+      "wr": 41.9,
+      "wlo": 28.6,
+      "oos_n": 15,
+      "oos_wr": 40.0
+    },
+    {
+      "name": "hard+macd_pa",
+      "n": 81,
+      "wins": 43,
+      "wr": 53.1,
+      "wlo": 44.0,
+      "oos_n": 24,
+      "oos_wr": 50.0
+    },
+    {
+      "name": "h+pa+reject",
+      "n": 33,
+      "wins": 17,
+      "wr": 51.5,
+      "wlo": 37.6,
+      "oos_n": 11,
+      "oos_wr": 36.4
+    },
+    {
+      "name": "h+pa+rsi55",
+      "n": 67,
+      "wins": 35,
+      "wr": 52.2,
+      "wlo": 42.3,
+      "oos_n": 21,
+      "oos_wr": 52.4
+    },
+    {
+      "name": "h+pa+swing75",
+      "n": 19,
+      "wins": 11,
+      "wr": 57.9,
+      "wlo": 39.5,
+      "oos_n": 3,
+      "oos_wr": 66.7
+    },
+    {
+      "name": "h+pa+room08",
+      "n": 59,
+      "wins": 30,
+      "wr": 50.8,
+      "wlo": 40.3,
+      "oos_n": 20,
+      "oos_wr": 55.0
+    },
+    {
+      "name": "h+pa+htf5",
+      "n": 81,
+      "wins": 43,
+      "wr": 53.1,
+      "wlo": 44.0,
+      "oos_n": 24,
+      "oos_wr": 50.0
+    },
+    {
+      "name": "h+pa+reject+swing75",
+      "n": 8,
+      "wins": 5,
+      "wr": 62.5,
+      "wlo": 34.8,
+      "oos_n": 1,
+      "oos_wr": 0.0
+    },
+    {
+      "name": "h+pa+rsi55+swing75",
+      "n": 10,
+      "wins": 5,
+      "wr": 50.0,
+      "wlo": 26.9,
+      "oos_n": 1,
+      "oos_wr": 100.0
+    },
+    {
+      "name": "h+pa+reject+rsi55",
+      "n": 27,
+      "wins": 14,
+      "wr": 51.9,
+      "wlo": 36.6,
+      "oos_n": 10,
+      "oos_wr": 40.0
+    },
+    {
+      "name": "h+pa+reject+rsi55+swing75",
+      "n": 3,
+      "wins": 2,
+      "wr": 66.7,
+      "wlo": 25.4,
+      "oos_n": 0,
+      "oos_wr": null
+    },
+    {
+      "name": "h+pa+rsi55+swing75+room08",
+      "n": 6,
+      "wins": 1,
+      "wr": 16.7,
+      "wlo": 3.8,
+      "oos_n": 0,
+      "oos_wr": null
+    },
+    {
+      "name": "h+pa+reject+htf5+swing75",
+      "n": 8,
+      "wins": 5,
+      "wr": 62.5,
+      "wlo": 34.8,
+      "oos_n": 1,
+      "oos_wr": 0.0
+    },
+    {
+      "name": "h+pa+reject+rsi55+htf5+swing75",
+      "n": 3,
+      "wins": 2,
+      "wr": 66.7,
+      "wlo": 25.4,
+      "oos_n": 0,
+      "oos_wr": null
+    },
+    {
+      "name": "h+pa+not_in+room08+swing75",
+      "n": 11,
+      "wins": 5,
+      "wr": 45.5,
+      "wlo": 24.2,
+      "oos_n": 1,
+      "oos_wr": 100.0
+    },
+    {
+      "name": "qualify+macd_pa",
+      "n": 16,
+      "wins": 9,
+      "wr": 56.2,
+      "wlo": 36.5,
+      "oos_n": 9,
+      "oos_wr": 44.4
+    },
+    {
+      "name": "qualify+reject",
+      "n": 24,
+      "wins": 10,
+      "wr": 41.7,
+      "wlo": 26.8,
+      "oos_n": 12,
+      "oos_wr": 41.7
+    },
+    {
+      "name": "qualify+rsi55+swing75",
+      "n": 5,
+      "wins": 1,
+      "wr": 20.0,
+      "wlo": 4.6,
+      "oos_n": 2,
+      "oos_wr": 50.0
+    },
+    {
+      "name": "h+pa+ema08+swing75",
+      "n": 8,
+      "wins": 8,
+      "wr": 100.0,
+      "wlo": 74.7,
+      "oos_n": 1,
+      "oos_wr": 100.0
+    },
+    {
+      "name": "h+pa+adx45+swing75+rsi52",
+      "n": 13,
+      "wins": 7,
+      "wr": 53.8,
+      "wlo": 32.5,
+      "oos_n": 1,
+      "oos_wr": 100.0
+    }
+  ],
+  "best": [
+    {
+      "name": "hard+macd_pa",
+      "n": 81,
+      "wins": 43,
+      "wr": 53.1,
+      "wlo": 44.0,
+      "oos_n": 24,
+      "oos_wr": 50.0
+    },
+    {
+      "name": "h+pa+htf5",
+      "n": 81,
+      "wins": 43,
+      "wr": 53.1,
+      "wlo": 44.0,
+      "oos_n": 24,
+      "oos_wr": 50.0
+    },
+    {
+      "name": "h+pa+rsi55",
+      "n": 67,
+      "wins": 35,
+      "wr": 52.2,
+      "wlo": 42.3,
+      "oos_n": 21,
+      "oos_wr": 52.4
+    },
+    {
+      "name": "h+pa+reject+rsi55",
+      "n": 27,
+      "wins": 14,
+      "wr": 51.9,
+      "wlo": 36.6,
+      "oos_n": 10,
+      "oos_wr": 40.0
+    },
+    {
+      "name": "h+pa+reject",
+      "n": 33,
+      "wins": 17,
+      "wr": 51.5,
+      "wlo": 37.6,
+      "oos_n": 11,
+      "oos_wr": 36.4
+    },
+    {
+      "name": "h+pa+room08",
+      "n": 59,
+      "wins": 30,
+      "wr": 50.8,
+      "wlo": 40.3,
+      "oos_n": 20,
+      "oos_wr": 55.0
+    },
+    {
+      "name": "baseline_qualify",
+      "n": 31,
+      "wins": 13,
+      "wr": 41.9,
+      "wlo": 28.6,
+      "oos_n": 15,
+      "oos_wr": 40.0
+    },
+    {
+      "name": "qualify+reject",
+      "n": 24,
+      "wins": 10,
+      "wr": 41.7,
+      "wlo": 26.8,
+      "oos_n": 12,
+      "oos_wr": 41.7
+    }
+  ],
+  "mom": {
+    "w": 0,
+    "n": 0
+  },
+  "range": {
+    "w": 0,
+    "n": 2
+  }
+}

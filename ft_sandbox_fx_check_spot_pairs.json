@@ -1,0 +1,746 @@
+{
+ "split_day_index": 365,
+ "assets": [
+  {
+   "asset": "AUDCAD",
+   "first": {
+    "n": 3982,
+    "wins": 1984,
+    "wr": 49.82,
+    "lo": 47.27,
+    "hi": 52.38,
+    "lo_naive": 48.27,
+    "hi_naive": 51.38,
+    "days": 256,
+    "ev_per_1": -0.1032
+   },
+   "second": {
+    "n": 3957,
+    "wins": 2146,
+    "wr": 54.23,
+    "lo": 51.61,
+    "hi": 56.86,
+    "lo_naive": 52.68,
+    "hi_naive": 55.79,
+    "days": 258,
+    "ev_per_1": -0.0238
+   }
+  },
+  {
+   "asset": "AUDCHF",
+   "first": {
+    "n": 3610,
+    "wins": 1921,
+    "wr": 53.21,
+    "lo": 50.42,
+    "hi": 56.0,
+    "lo_naive": 51.59,
+    "hi_naive": 54.84,
+    "days": 257,
+    "ev_per_1": -0.0422
+   },
+   "second": {
+    "n": 3702,
+    "wins": 1932,
+    "wr": 52.19,
+    "lo": 49.45,
+    "hi": 54.92,
+    "lo_naive": 50.58,
+    "hi_naive": 53.8,
+    "days": 256,
+    "ev_per_1": -0.0606
+   }
+  },
+  {
+   "asset": "AUDJPY",
+   "first": {
+    "n": 3845,
+    "wins": 2027,
+    "wr": 52.72,
+    "lo": 49.9,
+    "hi": 55.53,
+    "lo_naive": 51.14,
+    "hi_naive": 54.3,
+    "days": 258,
+    "ev_per_1": -0.0511
+   },
+   "second": {
+    "n": 3868,
+    "wins": 2044,
+    "wr": 52.84,
+    "lo": 50.23,
+    "hi": 55.46,
+    "lo_naive": 51.27,
+    "hi_naive": 54.42,
+    "days": 258,
+    "ev_per_1": -0.0488
+   }
+  },
+  {
+   "asset": "AUDNZD",
+   "first": {
+    "n": 2606,
+    "wins": 1388,
+    "wr": 53.26,
+    "lo": 50.25,
+    "hi": 56.28,
+    "lo_naive": 51.35,
+    "hi_naive": 55.18,
+    "days": 252,
+    "ev_per_1": -0.0413
+   },
+   "second": {
+    "n": 3100,
+    "wins": 1697,
+    "wr": 54.74,
+    "lo": 51.93,
+    "hi": 57.56,
+    "lo_naive": 52.99,
+    "hi_naive": 56.49,
+    "days": 256,
+    "ev_per_1": -0.0146
+   }
+  },
+  {
+   "asset": "AUDUSD",
+   "first": {
+    "n": 4197,
+    "wins": 2182,
+    "wr": 51.99,
+    "lo": 49.47,
+    "hi": 54.51,
+    "lo_naive": 50.48,
+    "hi_naive": 53.5,
+    "days": 256,
+    "ev_per_1": -0.0642
+   },
+   "second": {
+    "n": 4369,
+    "wins": 2260,
+    "wr": 51.73,
+    "lo": 49.29,
+    "hi": 54.17,
+    "lo_naive": 50.25,
+    "hi_naive": 53.21,
+    "days": 257,
+    "ev_per_1": -0.0689
+   }
+  },
+  {
+   "asset": "CADCHF",
+   "first": {
+    "n": 3953,
+    "wins": 2083,
+    "wr": 52.69,
+    "lo": 50.17,
+    "hi": 55.22,
+    "lo_naive": 51.14,
+    "hi_naive": 54.25,
+    "days": 258,
+    "ev_per_1": -0.0515
+   },
+   "second": {
+    "n": 3908,
+    "wins": 2092,
+    "wr": 53.53,
+    "lo": 50.82,
+    "hi": 56.24,
+    "lo_naive": 51.97,
+    "hi_naive": 55.09,
+    "days": 258,
+    "ev_per_1": -0.0364
+   }
+  },
+  {
+   "asset": "CADJPY",
+   "first": {
+    "n": 4162,
+    "wins": 2168,
+    "wr": 52.09,
+    "lo": 49.54,
+    "hi": 54.64,
+    "lo_naive": 50.57,
+    "hi_naive": 53.61,
+    "days": 255,
+    "ev_per_1": -0.0624
+   },
+   "second": {
+    "n": 4097,
+    "wins": 2174,
+    "wr": 53.06,
+    "lo": 50.58,
+    "hi": 55.55,
+    "lo_naive": 51.54,
+    "hi_naive": 54.59,
+    "days": 257,
+    "ev_per_1": -0.0449
+   }
+  },
+  {
+   "asset": "CHFJPY",
+   "first": {
+    "n": 3161,
+    "wins": 1698,
+    "wr": 53.72,
+    "lo": 50.66,
+    "hi": 56.78,
+    "lo_naive": 51.98,
+    "hi_naive": 55.46,
+    "days": 255,
+    "ev_per_1": -0.0331
+   },
+   "second": {
+    "n": 3208,
+    "wins": 1764,
+    "wr": 54.99,
+    "lo": 51.76,
+    "hi": 58.21,
+    "lo_naive": 53.27,
+    "hi_naive": 56.71,
+    "days": 253,
+    "ev_per_1": -0.0102
+   }
+  },
+  {
+   "asset": "EURAUD",
+   "first": {
+    "n": 3450,
+    "wins": 1857,
+    "wr": 53.83,
+    "lo": 50.76,
+    "hi": 56.89,
+    "lo_naive": 52.16,
+    "hi_naive": 55.49,
+    "days": 258,
+    "ev_per_1": -0.0311
+   },
+   "second": {
+    "n": 3913,
+    "wins": 2069,
+    "wr": 52.88,
+    "lo": 50.23,
+    "hi": 55.52,
+    "lo_naive": 51.31,
+    "hi_naive": 54.44,
+    "days": 254,
+    "ev_per_1": -0.0482
+   }
+  },
+  {
+   "asset": "EURCAD",
+   "first": {
+    "n": 4068,
+    "wins": 2196,
+    "wr": 53.98,
+    "lo": 51.22,
+    "hi": 56.74,
+    "lo_naive": 52.45,
+    "hi_naive": 55.51,
+    "days": 255,
+    "ev_per_1": -0.0283
+   },
+   "second": {
+    "n": 4087,
+    "wins": 2285,
+    "wr": 55.91,
+    "lo": 53.39,
+    "hi": 58.42,
+    "lo_naive": 54.39,
+    "hi_naive": 57.43,
+    "days": 257,
+    "ev_per_1": 0.0064
+   }
+  },
+  {
+   "asset": "EURCHF",
+   "first": {
+    "n": 3196,
+    "wins": 1848,
+    "wr": 57.82,
+    "lo": 54.98,
+    "hi": 60.66,
+    "lo_naive": 56.11,
+    "hi_naive": 59.53,
+    "days": 254,
+    "ev_per_1": 0.0408
+   },
+   "second": {
+    "n": 3457,
+    "wins": 1879,
+    "wr": 54.35,
+    "lo": 51.69,
+    "hi": 57.01,
+    "lo_naive": 52.69,
+    "hi_naive": 56.01,
+    "days": 255,
+    "ev_per_1": -0.0216
+   }
+  },
+  {
+   "asset": "EURGBP",
+   "first": {
+    "n": 2985,
+    "wins": 1756,
+    "wr": 58.83,
+    "lo": 55.54,
+    "hi": 62.12,
+    "lo_naive": 57.06,
+    "hi_naive": 60.59,
+    "days": 255,
+    "ev_per_1": 0.0589
+   },
+   "second": {
+    "n": 3172,
+    "wins": 1803,
+    "wr": 56.84,
+    "lo": 53.78,
+    "hi": 59.9,
+    "lo_naive": 55.12,
+    "hi_naive": 58.56,
+    "days": 255,
+    "ev_per_1": 0.0231
+   }
+  },
+  {
+   "asset": "EURJPY",
+   "first": {
+    "n": 3363,
+    "wins": 1798,
+    "wr": 53.46,
+    "lo": 50.55,
+    "hi": 56.38,
+    "lo_naive": 51.78,
+    "hi_naive": 55.15,
+    "days": 254,
+    "ev_per_1": -0.0376
+   },
+   "second": {
+    "n": 3019,
+    "wins": 1737,
+    "wr": 57.54,
+    "lo": 54.6,
+    "hi": 60.47,
+    "lo_naive": 55.77,
+    "hi_naive": 59.3,
+    "days": 250,
+    "ev_per_1": 0.0356
+   }
+  },
+  {
+   "asset": "EURNZD",
+   "first": {
+    "n": 3088,
+    "wins": 1792,
+    "wr": 58.03,
+    "lo": 54.77,
+    "hi": 61.3,
+    "lo_naive": 56.29,
+    "hi_naive": 59.77,
+    "days": 253,
+    "ev_per_1": 0.0446
+   },
+   "second": {
+    "n": 3525,
+    "wins": 1792,
+    "wr": 50.84,
+    "lo": 48.25,
+    "hi": 53.43,
+    "lo_naive": 49.19,
+    "hi_naive": 52.49,
+    "days": 257,
+    "ev_per_1": -0.0849
+   }
+  },
+  {
+   "asset": "EURUSD",
+   "first": {
+    "n": 3812,
+    "wins": 2152,
+    "wr": 56.45,
+    "lo": 53.74,
+    "hi": 59.17,
+    "lo_naive": 54.88,
+    "hi_naive": 58.03,
+    "days": 254,
+    "ev_per_1": 0.0162
+   },
+   "second": {
+    "n": 3933,
+    "wins": 2219,
+    "wr": 56.42,
+    "lo": 53.94,
+    "hi": 58.91,
+    "lo_naive": 54.87,
+    "hi_naive": 57.97,
+    "days": 257,
+    "ev_per_1": 0.0156
+   }
+  },
+  {
+   "asset": "GBPAUD",
+   "first": {
+    "n": 3078,
+    "wins": 1708,
+    "wr": 55.49,
+    "lo": 52.66,
+    "hi": 58.32,
+    "lo_naive": 53.73,
+    "hi_naive": 57.25,
+    "days": 254,
+    "ev_per_1": -0.0012
+   },
+   "second": {
+    "n": 3583,
+    "wins": 1933,
+    "wr": 53.95,
+    "lo": 51.11,
+    "hi": 56.79,
+    "lo_naive": 52.32,
+    "hi_naive": 55.58,
+    "days": 256,
+    "ev_per_1": -0.0289
+   }
+  },
+  {
+   "asset": "GBPCAD",
+   "first": {
+    "n": 3843,
+    "wins": 1993,
+    "wr": 51.86,
+    "lo": 49.09,
+    "hi": 54.63,
+    "lo_naive": 50.28,
+    "hi_naive": 53.44,
+    "days": 257,
+    "ev_per_1": -0.0665
+   },
+   "second": {
+    "n": 3828,
+    "wins": 2072,
+    "wr": 54.13,
+    "lo": 51.53,
+    "hi": 56.73,
+    "lo_naive": 52.55,
+    "hi_naive": 55.71,
+    "days": 258,
+    "ev_per_1": -0.0257
+   }
+  },
+  {
+   "asset": "GBPCHF",
+   "first": {
+    "n": 3117,
+    "wins": 1640,
+    "wr": 52.61,
+    "lo": 49.77,
+    "hi": 55.46,
+    "lo_naive": 50.86,
+    "hi_naive": 54.37,
+    "days": 255,
+    "ev_per_1": -0.0529
+   },
+   "second": {
+    "n": 3082,
+    "wins": 1731,
+    "wr": 56.16,
+    "lo": 53.31,
+    "hi": 59.02,
+    "lo_naive": 54.41,
+    "hi_naive": 57.92,
+    "days": 255,
+    "ev_per_1": 0.011
+   }
+  },
+  {
+   "asset": "GBPJPY",
+   "first": {
+    "n": 3367,
+    "wins": 1739,
+    "wr": 51.65,
+    "lo": 48.72,
+    "hi": 54.58,
+    "lo_naive": 49.96,
+    "hi_naive": 53.34,
+    "days": 256,
+    "ev_per_1": -0.0703
+   },
+   "second": {
+    "n": 3075,
+    "wins": 1718,
+    "wr": 55.87,
+    "lo": 52.9,
+    "hi": 58.84,
+    "lo_naive": 54.11,
+    "hi_naive": 57.62,
+    "days": 254,
+    "ev_per_1": 0.0057
+   }
+  },
+  {
+   "asset": "GBPNZD",
+   "first": {
+    "n": 2848,
+    "wins": 1610,
+    "wr": 56.53,
+    "lo": 53.6,
+    "hi": 59.47,
+    "lo_naive": 54.71,
+    "hi_naive": 58.35,
+    "days": 254,
+    "ev_per_1": 0.0176
+   },
+   "second": {
+    "n": 3289,
+    "wins": 1796,
+    "wr": 54.61,
+    "lo": 51.82,
+    "hi": 57.39,
+    "lo_naive": 52.9,
+    "hi_naive": 56.31,
+    "days": 255,
+    "ev_per_1": -0.0171
+   }
+  },
+  {
+   "asset": "GBPUSD",
+   "first": {
+    "n": 3719,
+    "wins": 2034,
+    "wr": 54.69,
+    "lo": 52.08,
+    "hi": 57.3,
+    "lo_naive": 53.09,
+    "hi_naive": 56.29,
+    "days": 255,
+    "ev_per_1": -0.0155
+   },
+   "second": {
+    "n": 3869,
+    "wins": 2106,
+    "wr": 54.43,
+    "lo": 51.95,
+    "hi": 56.92,
+    "lo_naive": 52.86,
+    "hi_naive": 56.0,
+    "days": 257,
+    "ev_per_1": -0.0202
+   }
+  },
+  {
+   "asset": "NZDCAD",
+   "first": {
+    "n": 3938,
+    "wins": 1939,
+    "wr": 49.24,
+    "lo": 46.45,
+    "hi": 52.03,
+    "lo_naive": 47.68,
+    "hi_naive": 50.8,
+    "days": 257,
+    "ev_per_1": -0.1137
+   },
+   "second": {
+    "n": 3686,
+    "wins": 1935,
+    "wr": 52.5,
+    "lo": 50.0,
+    "hi": 54.99,
+    "lo_naive": 50.88,
+    "hi_naive": 54.11,
+    "days": 258,
+    "ev_per_1": -0.0551
+   }
+  },
+  {
+   "asset": "NZDCHF",
+   "first": {
+    "n": 3384,
+    "wins": 1838,
+    "wr": 54.31,
+    "lo": 51.61,
+    "hi": 57.02,
+    "lo_naive": 52.64,
+    "hi_naive": 55.99,
+    "days": 254,
+    "ev_per_1": -0.0223
+   },
+   "second": {
+    "n": 3401,
+    "wins": 1837,
+    "wr": 54.01,
+    "lo": 51.33,
+    "hi": 56.69,
+    "lo_naive": 52.34,
+    "hi_naive": 55.69,
+    "days": 255,
+    "ev_per_1": -0.0278
+   }
+  },
+  {
+   "asset": "NZDJPY",
+   "first": {
+    "n": 3616,
+    "wins": 1932,
+    "wr": 53.43,
+    "lo": 50.53,
+    "hi": 56.32,
+    "lo_naive": 51.8,
+    "hi_naive": 55.06,
+    "days": 256,
+    "ev_per_1": -0.0383
+   },
+   "second": {
+    "n": 3563,
+    "wins": 1959,
+    "wr": 54.98,
+    "lo": 52.24,
+    "hi": 57.72,
+    "lo_naive": 53.35,
+    "hi_naive": 56.62,
+    "days": 254,
+    "ev_per_1": -0.0103
+   }
+  },
+  {
+   "asset": "NZDUSD",
+   "first": {
+    "n": 3826,
+    "wins": 2019,
+    "wr": 52.77,
+    "lo": 50.24,
+    "hi": 55.3,
+    "lo_naive": 51.19,
+    "hi_naive": 54.35,
+    "days": 255,
+    "ev_per_1": -0.0501
+   },
+   "second": {
+    "n": 4058,
+    "wins": 2100,
+    "wr": 51.75,
+    "lo": 49.15,
+    "hi": 54.35,
+    "lo_naive": 50.21,
+    "hi_naive": 53.29,
+    "days": 257,
+    "ev_per_1": -0.0685
+   }
+  },
+  {
+   "asset": "USDCAD",
+   "first": {
+    "n": 4970,
+    "wins": 2567,
+    "wr": 51.65,
+    "lo": 49.67,
+    "hi": 53.63,
+    "lo_naive": 50.26,
+    "hi_naive": 53.04,
+    "days": 259,
+    "ev_per_1": -0.0703
+   },
+   "second": {
+    "n": 5197,
+    "wins": 2660,
+    "wr": 51.18,
+    "lo": 49.05,
+    "hi": 53.31,
+    "lo_naive": 49.82,
+    "hi_naive": 52.54,
+    "days": 258,
+    "ev_per_1": -0.0787
+   }
+  },
+  {
+   "asset": "USDCHF",
+   "first": {
+    "n": 3736,
+    "wins": 2018,
+    "wr": 54.01,
+    "lo": 51.53,
+    "hi": 56.5,
+    "lo_naive": 52.42,
+    "hi_naive": 55.61,
+    "days": 257,
+    "ev_per_1": -0.0277
+   },
+   "second": {
+    "n": 4099,
+    "wins": 2060,
+    "wr": 50.26,
+    "lo": 47.67,
+    "hi": 52.84,
+    "lo_naive": 48.73,
+    "hi_naive": 51.79,
+    "days": 258,
+    "ev_per_1": -0.0954
+   }
+  },
+  {
+   "asset": "USDJPY",
+   "first": {
+    "n": 3975,
+    "wins": 2186,
+    "wr": 54.99,
+    "lo": 52.41,
+    "hi": 57.57,
+    "lo_naive": 53.45,
+    "hi_naive": 56.54,
+    "days": 256,
+    "ev_per_1": -0.0101
+   },
+   "second": {
+    "n": 3809,
+    "wins": 2053,
+    "wr": 53.9,
+    "lo": 50.75,
+    "hi": 57.05,
+    "lo_naive": 52.32,
+    "hi_naive": 55.48,
+    "days": 255,
+    "ev_per_1": -0.0298
+   }
+  }
+ ],
+ "top5": [
+  "EURGBP",
+  "EURNZD",
+  "EURCHF",
+  "GBPNZD",
+  "EURUSD"
+ ],
+ "top5_first_half": {
+  "n": 15929,
+  "wins": 9158,
+  "wr": 57.49,
+  "lo": 55.83,
+  "hi": 59.15,
+  "lo_naive": 56.72,
+  "hi_naive": 58.26,
+  "days": 259,
+  "ev_per_1": 0.0349
+ },
+ "top5_second_half": {
+  "n": 17376,
+  "wins": 9489,
+  "wr": 54.61,
+  "lo": 53.17,
+  "hi": 56.05,
+  "lo_naive": 53.87,
+  "hi_naive": 55.35,
+  "days": 258,
+  "ev_per_1": -0.017
+ },
+ "rest_second_half": {
+  "n": 86478,
+  "wins": 46364,
+  "wr": 53.61,
+  "lo": 52.4,
+  "hi": 54.83,
+  "lo_naive": 53.28,
+  "hi_naive": 53.95,
+  "days": 258,
+  "ev_per_1": -0.035
+ },
+ "rank_correlation": 0.224
+}

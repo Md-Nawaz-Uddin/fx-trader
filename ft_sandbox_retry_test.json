@@ -1,0 +1,187 @@
+{
+ "generated_utc": "2026-12-13 08:50:52",
+ "minutes": 5760,
+ "cases": {
+  "never refused": {
+   "live_runner": {
+    "signals_with_an_order": 140,
+    "orders_sent": 140,
+    "placed": 140,
+    "placed_on_a_later_try": 0,
+    "tries_per_signal": {
+     "1": 140
+    },
+    "latest_send_s": 13.1,
+    "problems": []
+   },
+   "patched": {
+    "signals_with_an_order": 140,
+    "orders_sent": 140,
+    "placed": 140,
+    "placed_on_a_later_try": 0,
+    "tries_per_signal": {
+     "1": 140
+    },
+    "latest_send_s": 13.1,
+    "problems": []
+   },
+   "same_tickets": true,
+   "verdict": [
+    "identical to the live runner, row for row"
+   ],
+   "patched_stats": {
+    "signals": 696,
+    "placed": 140,
+    "failed": 0,
+    "retry_placed": 0,
+    "skip_stack": 204
+   }
+  },
+  "every first try refused, then accepted": {
+   "live_runner": {
+    "signals_with_an_order": 326,
+    "orders_sent": 326,
+    "placed": 0,
+    "placed_on_a_later_try": 0,
+    "tries_per_signal": {
+     "1": 326
+    },
+    "latest_send_s": 29.3,
+    "problems": []
+   },
+   "patched": {
+    "signals_with_an_order": 270,
+    "orders_sent": 390,
+    "placed": 120,
+    "placed_on_a_later_try": 120,
+    "tries_per_signal": {
+     "1": 150,
+     "2": 120
+    },
+    "latest_send_s": 29.3,
+    "problems": []
+   },
+   "same_tickets": false,
+   "verdict": [
+    "recovers 120 of the 140 tickets of a stretch with no refusals; the 68 orders it gave up on had all run out of the 30 seconds"
+   ],
+   "patched_stats": {
+    "signals": 696,
+    "placed": 120,
+    "failed": 68,
+    "retry_placed": 120,
+    "skip_stack": 138
+   }
+  },
+  "always refused": {
+   "live_runner": {
+    "signals_with_an_order": 326,
+    "orders_sent": 326,
+    "placed": 0,
+    "placed_on_a_later_try": 0,
+    "tries_per_signal": {
+     "1": 326
+    },
+    "latest_send_s": 29.3,
+    "problems": []
+   },
+   "patched": {
+    "signals_with_an_order": 326,
+    "orders_sent": 635,
+    "placed": 0,
+    "placed_on_a_later_try": 0,
+    "tries_per_signal": {
+     "1": 111,
+     "2": 121,
+     "3": 94
+    },
+    "latest_send_s": 29.3,
+    "problems": []
+   },
+   "same_tickets": true,
+   "verdict": [
+    "nothing placed, at most 3 tries per signal"
+   ],
+   "patched_stats": {
+    "signals": 696,
+    "placed": 0,
+    "failed": 326,
+    "retry_placed": 0,
+    "skip_stack": 0
+   }
+  },
+  "each try refused 4 times in 10 (the live week's rate)": {
+   "live_runner": {
+    "signals_with_an_order": 214,
+    "orders_sent": 214,
+    "placed": 125,
+    "placed_on_a_later_try": 0,
+    "tries_per_signal": {
+     "1": 214
+    },
+    "latest_send_s": 23.9,
+    "problems": []
+   },
+   "patched": {
+    "signals_with_an_order": 205,
+    "orders_sent": 238,
+    "placed": 138,
+    "placed_on_a_later_try": 18,
+    "tries_per_signal": {
+     "1": 176,
+     "2": 25,
+     "3": 4
+    },
+    "latest_send_s": 28.6,
+    "problems": []
+   },
+   "same_tickets": false,
+   "verdict": [
+    "live runner places 125, patched 138 (18 on a later try, +10%)"
+   ],
+   "patched_stats": {
+    "signals": 696,
+    "placed": 138,
+    "failed": 11,
+    "retry_placed": 18,
+    "skip_stack": 195
+   }
+  },
+  "refused for another reason (pair unavailable)": {
+   "live_runner": {
+    "signals_with_an_order": 214,
+    "orders_sent": 214,
+    "placed": 125,
+    "placed_on_a_later_try": 0,
+    "tries_per_signal": {
+     "1": 214
+    },
+    "latest_send_s": 23.9,
+    "problems": []
+   },
+   "patched": {
+    "signals_with_an_order": 214,
+    "orders_sent": 214,
+    "placed": 125,
+    "placed_on_a_later_try": 0,
+    "tries_per_signal": {
+     "1": 214
+    },
+    "latest_send_s": 23.9,
+    "problems": []
+   },
+   "same_tickets": true,
+   "verdict": [
+    "identical to the live runner, row for row"
+   ],
+   "patched_stats": {
+    "signals": 696,
+    "placed": 125,
+    "failed": 89,
+    "retry_placed": 0,
+    "skip_stack": 130
+   }
+  }
+ },
+ "all_checks_passed": true
+}

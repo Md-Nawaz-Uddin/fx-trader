@@ -1,0 +1,451 @@
+{
+ "generated_utc": "2026-12-08 06:18:23",
+ "tried": [
+  {
+   "name": "prod",
+   "agree": 5,
+   "stack": 2,
+   "build": {
+    "n": 1844,
+    "wins": 1093,
+    "wr": 59.27,
+    "lo": 56.33,
+    "hi": 62.22,
+    "lo_naive": 57.03,
+    "hi_naive": 61.52,
+    "days": 417,
+    "ev_per_1": 0.0669,
+    "per_day": 3.56
+   }
+  },
+  {
+   "name": "drop z120_snap3.0|all|10m",
+   "agree": 5,
+   "stack": 2,
+   "build": {
+    "n": 1329,
+    "wins": 794,
+    "wr": 59.74,
+    "lo": 56.31,
+    "hi": 63.18,
+    "lo_naive": 57.11,
+    "hi_naive": 62.38,
+    "days": 369,
+    "ev_per_1": 0.0754,
+    "per_day": 2.57
+   }
+  },
+  {
+   "name": "drop z120_snap3.0|vol_hi|5m",
+   "agree": 5,
+   "stack": 2,
+   "build": {
+    "n": 1290,
+    "wins": 763,
+    "wr": 59.15,
+    "lo": 55.23,
+    "hi": 63.06,
+    "lo_naive": 56.46,
+    "hi_naive": 61.83,
+    "days": 369,
+    "ev_per_1": 0.0647,
+    "per_day": 2.49
+   }
+  },
+  {
+   "name": "drop z60_snap3.0|vol_hi|10m",
+   "agree": 5,
+   "stack": 2,
+   "build": {
+    "n": 1258,
+    "wins": 760,
+    "wr": 60.41,
+    "lo": 56.84,
+    "hi": 63.99,
+    "lo_naive": 57.71,
+    "hi_naive": 63.12,
+    "days": 353,
+    "ev_per_1": 0.0874,
+    "per_day": 2.43
+   }
+  },
+  {
+   "name": "drop rsi14_ext20|vol_hi|10m",
+   "agree": 5,
+   "stack": 2,
+   "build": {
+    "n": 1707,
+    "wins": 1020,
+    "wr": 59.75,
+    "lo": 56.82,
+    "hi": 62.69,
+    "lo_naive": 57.43,
+    "hi_naive": 62.08,
+    "days": 407,
+    "ev_per_1": 0.0756,
+    "per_day": 3.3
+   }
+  },
+  {
+   "name": "drop rsi5_ext10|vol_hi|10m",
+   "agree": 5,
+   "stack": 2,
+   "build": {
+    "n": 1579,
+    "wins": 955,
+    "wr": 60.48,
+    "lo": 57.41,
+    "hi": 63.55,
+    "lo_naive": 58.07,
+    "hi_naive": 62.89,
+    "days": 389,
+    "ev_per_1": 0.0887,
+    "per_day": 3.05
+   }
+  },
+  {
+   "name": "drop rsi5_ext10|vol_hi|5m",
+   "agree": 5,
+   "stack": 2,
+   "build": {
+    "n": 1577,
+    "wins": 953,
+    "wr": 60.43,
+    "lo": 57.34,
+    "hi": 63.52,
+    "lo_naive": 58.02,
+    "hi_naive": 62.84,
+    "days": 389,
+    "ev_per_1": 0.0878,
+    "per_day": 3.04
+   }
+  },
+  {
+   "name": "drop rsi7_ext10|adx_hi|10m",
+   "agree": 5,
+   "stack": 2,
+   "build": {
+    "n": 1797,
+    "wins": 1072,
+    "wr": 59.65,
+    "lo": 56.67,
+    "hi": 62.64,
+    "lo_naive": 57.39,
+    "hi_naive": 61.92,
+    "days": 413,
+    "ev_per_1": 0.0738,
+    "per_day": 3.47
+   }
+  },
+  {
+   "name": "drop donch_break_240~inv|vol_hi|5m",
+   "agree": 5,
+   "stack": 2,
+   "build": {
+    "n": 1269,
+    "wins": 770,
+    "wr": 60.68,
+    "lo": 57.26,
+    "hi": 64.1,
+    "lo_naive": 57.99,
+    "hi_naive": 63.37,
+    "days": 363,
+    "ev_per_1": 0.0922,
+    "per_day": 2.45
+   }
+  },
+  {
+   "name": "drop donch_break_240~inv|vol_hi|15m",
+   "agree": 5,
+   "stack": 2,
+   "build": {
+    "n": 1269,
+    "wins": 770,
+    "wr": 60.68,
+    "lo": 57.26,
+    "hi": 64.1,
+    "lo_naive": 57.99,
+    "hi_naive": 63.37,
+    "days": 363,
+    "ev_per_1": 0.0922,
+    "per_day": 2.45
+   }
+  },
+  {
+   "name": "add z240_snap2.0|vol_hi|10m",
+   "agree": 5,
+   "stack": 2,
+   "build": {
+    "n": 2719,
+    "wins": 1595,
+    "wr": 58.66,
+    "lo": 56.14,
+    "hi": 61.19,
+    "lo_naive": 56.81,
+    "hi_naive": 60.51,
+    "days": 455,
+    "ev_per_1": 0.0559,
+    "per_day": 5.25
+   }
+  },
+  {
+   "name": "add z240_snap2.0|vol_hi|10m agree6",
+   "agree": 6,
+   "stack": 2,
+   "build": {
+    "n": 1732,
+    "wins": 1033,
+    "wr": 59.64,
+    "lo": 56.65,
+    "hi": 62.63,
+    "lo_naive": 57.33,
+    "hi_naive": 61.95,
+    "days": 407,
+    "ev_per_1": 0.0736,
+    "per_day": 3.34
+   }
+  },
+  {
+   "name": "add z120_snap2.0|vol_hi|10m",
+   "agree": 5,
+   "stack": 2,
+   "build": {
+    "n": 2753,
+    "wins": 1613,
+    "wr": 58.59,
+    "lo": 56.06,
+    "hi": 61.12,
+    "lo_naive": 56.75,
+    "hi_naive": 60.43,
+    "days": 457,
+    "ev_per_1": 0.0546,
+    "per_day": 5.31
+   }
+  },
+  {
+   "name": "add z120_snap2.0|vol_hi|10m agree6",
+   "agree": 6,
+   "stack": 2,
+   "build": {
+    "n": 1820,
+    "wins": 1086,
+    "wr": 59.67,
+    "lo": 56.73,
+    "hi": 62.61,
+    "lo_naive": 57.42,
+    "hi_naive": 61.92,
+    "days": 415,
+    "ev_per_1": 0.0741,
+    "per_day": 3.51
+   }
+  },
+  {
+   "name": "add z60_snap2.0|vol_hi|5m",
+   "agree": 5,
+   "stack": 2,
+   "build": {
+    "n": 2760,
+    "wins": 1630,
+    "wr": 59.06,
+    "lo": 56.56,
+    "hi": 61.55,
+    "lo_naive": 57.22,
+    "hi_naive": 60.89,
+    "days": 457,
+    "ev_per_1": 0.063,
+    "per_day": 5.33
+   }
+  },
+  {
+   "name": "add z60_snap2.0|vol_hi|5m agree6",
+   "agree": 6,
+   "stack": 2,
+   "build": {
+    "n": 1831,
+    "wins": 1091,
+    "wr": 59.58,
+    "lo": 56.68,
+    "hi": 62.49,
+    "lo_naive": 57.34,
+    "hi_naive": 61.83,
+    "days": 417,
+    "ev_per_1": 0.0725,
+    "per_day": 3.53
+   }
+  },
+  {
+   "name": "add bb_out_2.5|vol_hi|10m",
+   "agree": 5,
+   "stack": 2,
+   "build": {
+    "n": 2077,
+    "wins": 1236,
+    "wr": 59.51,
+    "lo": 56.72,
+    "hi": 62.29,
+    "lo_naive": 57.4,
+    "hi_naive": 61.62,
+    "days": 435,
+    "ev_per_1": 0.0712,
+    "per_day": 4.01
+   }
+  },
+  {
+   "name": "add bb_out_2.5|vol_hi|10m agree6",
+   "agree": 6,
+   "stack": 2,
+   "build": {
+    "n": 1485,
+    "wins": 888,
+    "wr": 59.8,
+    "lo": 56.59,
+    "hi": 63.01,
+    "lo_naive": 57.3,
+    "hi_naive": 62.29,
+    "days": 382,
+    "ev_per_1": 0.0764,
+    "per_day": 2.87
+   }
+  },
+  {
+   "name": "add stoch_ext10|vol_hi|10m",
+   "agree": 5,
+   "stack": 2,
+   "build": {
+    "n": 2535,
+    "wins": 1490,
+    "wr": 58.78,
+    "lo": 56.19,
+    "hi": 61.36,
+    "lo_naive": 56.86,
+    "hi_naive": 60.69,
+    "days": 448,
+    "ev_per_1": 0.058,
+    "per_day": 4.89
+   }
+  },
+  {
+   "name": "add stoch_ext10|vol_hi|10m agree6",
+   "agree": 6,
+   "stack": 2,
+   "build": {
+    "n": 1632,
+    "wins": 981,
+    "wr": 60.11,
+    "lo": 56.95,
+    "hi": 63.27,
+    "lo_naive": 57.73,
+    "hi_naive": 62.49,
+    "days": 405,
+    "ev_per_1": 0.082,
+    "per_day": 3.15
+   }
+  },
+  {
+   "name": "agree4 no stack cap",
+   "agree": 4,
+   "stack": 0,
+   "build": {
+    "n": 7926,
+    "wins": 4741,
+    "wr": 59.82,
+    "lo": 57.42,
+    "hi": 62.22,
+    "lo_naive": 58.74,
+    "hi_naive": 60.9,
+    "days": 458,
+    "ev_per_1": 0.0767,
+    "per_day": 15.3
+   }
+  },
+  {
+   "name": "agree5 no stack cap",
+   "agree": 5,
+   "stack": 0,
+   "build": {
+    "n": 5992,
+    "wins": 3615,
+    "wr": 60.33,
+    "lo": 57.51,
+    "hi": 63.15,
+    "lo_naive": 59.09,
+    "hi_naive": 61.57,
+    "days": 417,
+    "ev_per_1": 0.0859,
+    "per_day": 11.57
+   }
+  },
+  {
+   "name": "hours 08-16",
+   "agree": 5,
+   "stack": 2,
+   "build": {
+    "n": 1833,
+    "wins": 1086,
+    "wr": 59.25,
+    "lo": 56.31,
+    "hi": 62.18,
+    "lo_naive": 57.0,
+    "hi_naive": 61.5,
+    "days": 416,
+    "ev_per_1": 0.0664,
+    "per_day": 3.54
+   }
+  }
+ ],
+ "prod_build": {
+  "n": 1844,
+  "wins": 1093,
+  "wr": 59.27,
+  "lo": 56.33,
+  "hi": 62.22,
+  "lo_naive": 57.03,
+  "hi_naive": 61.52,
+  "days": 417,
+  "ev_per_1": 0.0669,
+  "per_day": 3.56
+ },
+ "prod_later": {
+  "n": 413,
+  "wins": 249,
+  "wr": 60.29,
+  "lo": 54.58,
+  "hi": 66.0,
+  "lo_naive": 55.57,
+  "hi_naive": 65.01,
+  "days": 95,
+  "ev_per_1": 0.0852,
+  "per_day": 3.39
+ },
+ "beats_on_build": true,
+ "chosen": {
+  "name": "drop rsi5_ext10|vol_hi|10m",
+  "agree": 5,
+  "stack": 2,
+  "build": {
+   "n": 1579,
+   "wins": 955,
+   "wr": 60.48,
+   "lo": 57.41,
+   "hi": 63.55,
+   "lo_naive": 58.07,
+   "hi_naive": 62.89,
+   "days": 389,
+   "ev_per_1": 0.0887,
+   "per_day": 3.05
+  },
+  "later": {
+   "n": 358,
+   "wins": 215,
+   "wr": 60.06,
+   "lo": 53.65,
+   "hi": 66.46,
+   "lo_naive": 54.98,
+   "hi_naive": 65.13,
+   "days": 88,
+   "ev_per_1": 0.081,
+   "per_day": 2.93
+  },
+  "beats_prod_later": false
+ }
+}

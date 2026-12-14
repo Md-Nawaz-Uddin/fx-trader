@@ -1,0 +1,465 @@
+{
+  "generated_at": "2026-12-02 13:08:19",
+  "payout_pct": 85.0,
+  "breakeven_wr_pct": 54.05,
+  "rules": {
+    "follow": "next block continues the previous block",
+    "fade": "next block reverses the previous block",
+    "htf4": "next block continues the net sign of the prior 4 blocks"
+  },
+  "horizons_min": [
+    1,
+    2,
+    3,
+    5,
+    10,
+    15,
+    30
+  ],
+  "split": "per pair, first 60% train, last 40% out of sample",
+  "sub_minute": "not scored; cache is 1-minute bars",
+  "rows": [
+    {
+      "horizon_min": 1,
+      "rule": "follow",
+      "train": {
+        "n": 29455,
+        "wins": 15009,
+        "losses": 14446,
+        "wr_pct": 50.96,
+        "wilson90_lower_pct": 50.48,
+        "expectancy_per_1": -0.0573
+      },
+      "oos": {
+        "n": 19647,
+        "wins": 9747,
+        "losses": 9900,
+        "wr_pct": 49.61,
+        "wilson90_lower_pct": 49.02,
+        "expectancy_per_1": -0.0822
+      },
+      "passed": false
+    },
+    {
+      "horizon_min": 1,
+      "rule": "fade",
+      "train": {
+        "n": 29455,
+        "wins": 14446,
+        "losses": 15009,
+        "wr_pct": 49.04,
+        "wilson90_lower_pct": 48.57,
+        "expectancy_per_1": -0.0927
+      },
+      "oos": {
+        "n": 19647,
+        "wins": 9900,
+        "losses": 9747,
+        "wr_pct": 50.39,
+        "wilson90_lower_pct": 49.8,
+        "expectancy_per_1": -0.0678
+      },
+      "passed": false
+    },
+    {
+      "horizon_min": 1,
+      "rule": "htf4",
+      "train": {
+        "n": 18688,
+        "wins": 9392,
+        "losses": 9296,
+        "wr_pct": 50.26,
+        "wilson90_lower_pct": 49.66,
+        "expectancy_per_1": -0.0702
+      },
+      "oos": {
+        "n": 12210,
+        "wins": 5987,
+        "losses": 6223,
+        "wr_pct": 49.03,
+        "wilson90_lower_pct": 48.29,
+        "expectancy_per_1": -0.0929
+      },
+      "passed": false
+    },
+    {
+      "horizon_min": 2,
+      "rule": "follow",
+      "train": {
+        "n": 14825,
+        "wins": 7382,
+        "losses": 7443,
+        "wr_pct": 49.79,
+        "wilson90_lower_pct": 49.12,
+        "expectancy_per_1": -0.0788
+      },
+      "oos": {
+        "n": 9892,
+        "wins": 4951,
+        "losses": 4941,
+        "wr_pct": 50.05,
+        "wilson90_lower_pct": 49.22,
+        "expectancy_per_1": -0.0741
+      },
+      "passed": false
+    },
+    {
+      "horizon_min": 2,
+      "rule": "fade",
+      "train": {
+        "n": 14825,
+        "wins": 7443,
+        "losses": 7382,
+        "wr_pct": 50.21,
+        "wilson90_lower_pct": 49.53,
+        "expectancy_per_1": -0.0712
+      },
+      "oos": {
+        "n": 9892,
+        "wins": 4941,
+        "losses": 4951,
+        "wr_pct": 49.95,
+        "wilson90_lower_pct": 49.12,
+        "expectancy_per_1": -0.0759
+      },
+      "passed": false
+    },
+    {
+      "horizon_min": 2,
+      "rule": "htf4",
+      "train": {
+        "n": 9147,
+        "wins": 4510,
+        "losses": 4637,
+        "wr_pct": 49.31,
+        "wilson90_lower_pct": 48.45,
+        "expectancy_per_1": -0.0878
+      },
+      "oos": {
+        "n": 6113,
+        "wins": 3041,
+        "losses": 3072,
+        "wr_pct": 49.75,
+        "wilson90_lower_pct": 48.69,
+        "expectancy_per_1": -0.0797
+      },
+      "passed": false
+    },
+    {
+      "horizon_min": 3,
+      "rule": "follow",
+      "train": {
+        "n": 9926,
+        "wins": 4952,
+        "losses": 4974,
+        "wr_pct": 49.89,
+        "wilson90_lower_pct": 49.06,
+        "expectancy_per_1": -0.0771
+      },
+      "oos": {
+        "n": 6627,
+        "wins": 3281,
+        "losses": 3346,
+        "wr_pct": 49.51,
+        "wilson90_lower_pct": 48.5,
+        "expectancy_per_1": -0.0841
+      },
+      "passed": false
+    },
+    {
+      "horizon_min": 3,
+      "rule": "fade",
+      "train": {
+        "n": 9926,
+        "wins": 4974,
+        "losses": 4952,
+        "wr_pct": 50.11,
+        "wilson90_lower_pct": 49.29,
+        "expectancy_per_1": -0.0729
+      },
+      "oos": {
+        "n": 6627,
+        "wins": 3346,
+        "losses": 3281,
+        "wr_pct": 50.49,
+        "wilson90_lower_pct": 49.48,
+        "expectancy_per_1": -0.0659
+      },
+      "passed": false
+    },
+    {
+      "horizon_min": 3,
+      "rule": "htf4",
+      "train": {
+        "n": 6079,
+        "wins": 2966,
+        "losses": 3113,
+        "wr_pct": 48.79,
+        "wilson90_lower_pct": 47.74,
+        "expectancy_per_1": -0.0974
+      },
+      "oos": {
+        "n": 4102,
+        "wins": 2092,
+        "losses": 2010,
+        "wr_pct": 51.0,
+        "wilson90_lower_pct": 49.72,
+        "expectancy_per_1": -0.0565
+      },
+      "passed": false
+    },
+    {
+      "horizon_min": 5,
+      "rule": "follow",
+      "train": {
+        "n": 5952,
+        "wins": 2859,
+        "losses": 3093,
+        "wr_pct": 48.03,
+        "wilson90_lower_pct": 46.97,
+        "expectancy_per_1": -0.1114
+      },
+      "oos": {
+        "n": 3980,
+        "wins": 1959,
+        "losses": 2021,
+        "wr_pct": 49.22,
+        "wilson90_lower_pct": 47.92,
+        "expectancy_per_1": -0.0894
+      },
+      "passed": false
+    },
+    {
+      "horizon_min": 5,
+      "rule": "fade",
+      "train": {
+        "n": 5952,
+        "wins": 3093,
+        "losses": 2859,
+        "wr_pct": 51.97,
+        "wilson90_lower_pct": 50.9,
+        "expectancy_per_1": -0.0386
+      },
+      "oos": {
+        "n": 3980,
+        "wins": 2021,
+        "losses": 1959,
+        "wr_pct": 50.78,
+        "wilson90_lower_pct": 49.48,
+        "expectancy_per_1": -0.0606
+      },
+      "passed": false
+    },
+    {
+      "horizon_min": 5,
+      "rule": "htf4",
+      "train": {
+        "n": 3533,
+        "wins": 1733,
+        "losses": 1800,
+        "wr_pct": 49.05,
+        "wilson90_lower_pct": 47.67,
+        "expectancy_per_1": -0.0925
+      },
+      "oos": {
+        "n": 2412,
+        "wins": 1207,
+        "losses": 1205,
+        "wr_pct": 50.04,
+        "wilson90_lower_pct": 48.37,
+        "expectancy_per_1": -0.0742
+      },
+      "passed": false
+    },
+    {
+      "horizon_min": 10,
+      "rule": "follow",
+      "train": {
+        "n": 2947,
+        "wins": 1469,
+        "losses": 1478,
+        "wr_pct": 49.85,
+        "wilson90_lower_pct": 48.33,
+        "expectancy_per_1": -0.0778
+      },
+      "oos": {
+        "n": 1976,
+        "wins": 1007,
+        "losses": 969,
+        "wr_pct": 50.96,
+        "wilson90_lower_pct": 49.11,
+        "expectancy_per_1": -0.0572
+      },
+      "passed": false
+    },
+    {
+      "horizon_min": 10,
+      "rule": "fade",
+      "train": {
+        "n": 2947,
+        "wins": 1478,
+        "losses": 1469,
+        "wr_pct": 50.15,
+        "wilson90_lower_pct": 48.64,
+        "expectancy_per_1": -0.0722
+      },
+      "oos": {
+        "n": 1976,
+        "wins": 969,
+        "losses": 1007,
+        "wr_pct": 49.04,
+        "wilson90_lower_pct": 47.19,
+        "expectancy_per_1": -0.0928
+      },
+      "passed": false
+    },
+    {
+      "horizon_min": 10,
+      "rule": "htf4",
+      "train": {
+        "n": 1847,
+        "wins": 939,
+        "losses": 908,
+        "wr_pct": 50.84,
+        "wilson90_lower_pct": 48.93,
+        "expectancy_per_1": -0.0595
+      },
+      "oos": {
+        "n": 1202,
+        "wins": 625,
+        "losses": 577,
+        "wr_pct": 52.0,
+        "wilson90_lower_pct": 49.62,
+        "expectancy_per_1": -0.0381
+      },
+      "passed": false
+    },
+    {
+      "horizon_min": 15,
+      "rule": "follow",
+      "train": {
+        "n": 1970,
+        "wins": 964,
+        "losses": 1006,
+        "wr_pct": 48.93,
+        "wilson90_lower_pct": 47.08,
+        "expectancy_per_1": -0.0947
+      },
+      "oos": {
+        "n": 1315,
+        "wins": 689,
+        "losses": 626,
+        "wr_pct": 52.4,
+        "wilson90_lower_pct": 50.13,
+        "expectancy_per_1": -0.0307
+      },
+      "passed": false
+    },
+    {
+      "horizon_min": 15,
+      "rule": "fade",
+      "train": {
+        "n": 1970,
+        "wins": 1006,
+        "losses": 964,
+        "wr_pct": 51.07,
+        "wilson90_lower_pct": 49.21,
+        "expectancy_per_1": -0.0553
+      },
+      "oos": {
+        "n": 1315,
+        "wins": 626,
+        "losses": 689,
+        "wr_pct": 47.6,
+        "wilson90_lower_pct": 45.35,
+        "expectancy_per_1": -0.1193
+      },
+      "passed": false
+    },
+    {
+      "horizon_min": 15,
+      "rule": "htf4",
+      "train": {
+        "n": 1175,
+        "wins": 590,
+        "losses": 585,
+        "wr_pct": 50.21,
+        "wilson90_lower_pct": 47.82,
+        "expectancy_per_1": -0.0711
+      },
+      "oos": {
+        "n": 782,
+        "wins": 407,
+        "losses": 375,
+        "wr_pct": 52.05,
+        "wilson90_lower_pct": 49.11,
+        "expectancy_per_1": -0.0371
+      },
+      "passed": false
+    },
+    {
+      "horizon_min": 30,
+      "rule": "follow",
+      "train": {
+        "n": 942,
+        "wins": 495,
+        "losses": 447,
+        "wr_pct": 52.55,
+        "wilson90_lower_pct": 49.87,
+        "expectancy_per_1": -0.0279
+      },
+      "oos": {
+        "n": 643,
+        "wins": 351,
+        "losses": 292,
+        "wr_pct": 54.59,
+        "wilson90_lower_pct": 51.35,
+        "expectancy_per_1": 0.0099
+      },
+      "passed": false
+    },
+    {
+      "horizon_min": 30,
+      "rule": "fade",
+      "train": {
+        "n": 942,
+        "wins": 447,
+        "losses": 495,
+        "wr_pct": 47.45,
+        "wilson90_lower_pct": 44.79,
+        "expectancy_per_1": -0.1221
+      },
+      "oos": {
+        "n": 643,
+        "wins": 292,
+        "losses": 351,
+        "wr_pct": 45.41,
+        "wilson90_lower_pct": 42.21,
+        "expectancy_per_1": -0.1599
+      },
+      "passed": false
+    },
+    {
+      "horizon_min": 30,
+      "rule": "htf4",
+      "train": {
+        "n": 540,
+        "wins": 254,
+        "losses": 286,
+        "wr_pct": 47.04,
+        "wilson90_lower_pct": 43.53,
+        "expectancy_per_1": -0.1298
+      },
+      "oos": {
+        "n": 373,
+        "wins": 196,
+        "losses": 177,
+        "wr_pct": 52.55,
+        "wilson90_lower_pct": 48.29,
+        "expectancy_per_1": -0.0279
+      },
+      "passed": false
+    }
+  ],
+  "passes": []
+}

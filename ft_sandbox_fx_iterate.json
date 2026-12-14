@@ -1,0 +1,261 @@
+{
+ "generated_utc": "2026-12-09 05:57:50",
+ "target_wr": 57.14,
+ "breakeven_lo": 55.56,
+ "window": "days before 22 Jun 2026, split in half. Later days not read.",
+ "tried": 4464,
+ "cleared_first": [
+  {
+   "id": "EURUSD+EURGBP|z120_snap3.0|adx_hi|10m",
+   "first": {
+    "n": 685,
+    "wins": 408,
+    "wr": 59.56,
+    "lo": 55.73,
+    "hi": 63.4,
+    "days": 244,
+    "per_day": 2.64,
+    "ev_per_1": 0.0721,
+    "clears": true
+   },
+   "second": {
+    "n": 695,
+    "wins": 396,
+    "wr": 56.98,
+    "lo": 53.33,
+    "hi": 60.63,
+    "days": 238,
+    "per_day": 2.69,
+    "ev_per_1": 0.0256,
+    "clears": false
+   }
+  },
+  {
+   "id": "EURUSD+EURGBP|rsi7_ext10|adx_hi|10m",
+   "first": {
+    "n": 478,
+    "wins": 292,
+    "wr": 61.09,
+    "lo": 56.46,
+    "hi": 65.72,
+    "days": 204,
+    "per_day": 1.85,
+    "ev_per_1": 0.0996,
+    "clears": true
+   },
+   "second": {
+    "n": 433,
+    "wins": 238,
+    "wr": 54.97,
+    "lo": 50.43,
+    "hi": 59.5,
+    "days": 210,
+    "per_day": 1.68,
+    "ev_per_1": -0.0106,
+    "clears": false
+   }
+  },
+  {
+   "id": "EURUSD|donch_break_240~inv|vol_hi|10m",
+   "first": {
+    "n": 613,
+    "wins": 365,
+    "wr": 59.54,
+    "lo": 56.08,
+    "hi": 63.01,
+    "days": 221,
+    "per_day": 2.37,
+    "ev_per_1": 0.0718,
+    "clears": true
+   },
+   "second": {
+    "n": 671,
+    "wins": 371,
+    "wr": 55.29,
+    "lo": 51.75,
+    "hi": 58.83,
+    "days": 234,
+    "per_day": 2.6,
+    "ev_per_1": -0.0048,
+    "clears": false
+   }
+  },
+  {
+   "id": "EURGBP|z120_snap3.0|adx_hi|10m",
+   "first": {
+    "n": 306,
+    "wins": 192,
+    "wr": 62.75,
+    "lo": 57.06,
+    "hi": 68.43,
+    "days": 191,
+    "per_day": 1.18,
+    "ev_per_1": 0.1294,
+    "clears": true
+   },
+   "second": {
+    "n": 314,
+    "wins": 175,
+    "wr": 55.73,
+    "lo": 50.66,
+    "hi": 60.8,
+    "days": 187,
+    "per_day": 1.22,
+    "ev_per_1": 0.0032,
+    "clears": false
+   }
+  },
+  {
+   "id": "EURGBP|rsi7_ext10|adx_hi|10m",
+   "first": {
+    "n": 222,
+    "wins": 140,
+    "wr": 63.06,
+    "lo": 56.38,
+    "hi": 69.75,
+    "days": 148,
+    "per_day": 0.86,
+    "ev_per_1": 0.1351,
+    "clears": true
+   },
+   "second": {
+    "n": 210,
+    "wins": 118,
+    "wr": 56.19,
+    "lo": 49.82,
+    "hi": 62.56,
+    "days": 148,
+    "per_day": 0.81,
+    "ev_per_1": 0.0114,
+    "clears": false
+   }
+  },
+  {
+   "id": "EURUSD+EURGBP|fade-agree4|10m",
+   "first": {
+    "n": 793,
+    "wins": 485,
+    "wr": 61.16,
+    "lo": 57.51,
+    "hi": 64.82,
+    "days": 235,
+    "per_day": 3.06,
+    "ev_per_1": 0.1009,
+    "clears": true
+   },
+   "second": {
+    "n": 836,
+    "wins": 485,
+    "wr": 58.01,
+    "lo": 54.67,
+    "hi": 61.36,
+    "days": 239,
+    "per_day": 3.24,
+    "ev_per_1": 0.0443,
+    "clears": false
+   }
+  },
+  {
+   "id": "EURUSD|fade-agree4|10m",
+   "first": {
+    "n": 455,
+    "wins": 273,
+    "wr": 60.0,
+    "lo": 55.8,
+    "hi": 64.2,
+    "days": 220,
+    "per_day": 1.76,
+    "ev_per_1": 0.08,
+    "clears": true
+   },
+   "second": {
+    "n": 469,
+    "wins": 273,
+    "wr": 58.21,
+    "lo": 53.84,
+    "hi": 62.58,
+    "days": 211,
+    "per_day": 1.82,
+    "ev_per_1": 0.0478,
+    "clears": false
+   }
+  },
+  {
+   "id": "EURUSD|fade-agree5|15m",
+   "first": {
+    "n": 313,
+    "wins": 197,
+    "wr": 62.94,
+    "lo": 57.21,
+    "hi": 68.67,
+    "days": 203,
+    "per_day": 1.21,
+    "ev_per_1": 0.1329,
+    "clears": true
+   },
+   "second": {
+    "n": 297,
+    "wins": 173,
+    "wr": 58.25,
+    "lo": 52.64,
+    "hi": 63.86,
+    "days": 185,
+    "per_day": 1.15,
+    "ev_per_1": 0.0485,
+    "clears": false
+   }
+  },
+  {
+   "id": "EURGBP|fade-agree4|10m",
+   "first": {
+    "n": 338,
+    "wins": 212,
+    "wr": 62.72,
+    "lo": 57.13,
+    "hi": 68.32,
+    "days": 184,
+    "per_day": 1.31,
+    "ev_per_1": 0.129,
+    "clears": true
+   },
+   "second": {
+    "n": 367,
+    "wins": 212,
+    "wr": 57.77,
+    "lo": 52.51,
+    "hi": 63.03,
+    "days": 196,
+    "per_day": 1.42,
+    "ev_per_1": 0.0398,
+    "clears": false
+   }
+  }
+ ],
+ "cleared_both": [],
+ "closest_first_half": {
+  "id": "EURGBP|rsi7_ext10|adx_hi|10m",
+  "first": {
+   "n": 222,
+   "wins": 140,
+   "wr": 63.06,
+   "lo": 56.38,
+   "hi": 69.75,
+   "days": 148,
+   "per_day": 0.86,
+   "ev_per_1": 0.1351,
+   "clears": true
+  },
+  "second": {
+   "n": 210,
+   "wins": 118,
+   "wr": 56.19,
+   "lo": 49.82,
+   "hi": 62.56,
+   "days": 148,
+   "per_day": 0.81,
+   "ev_per_1": 0.0114,
+   "clears": false
+  }
+ },
+ "achieved": false
+}

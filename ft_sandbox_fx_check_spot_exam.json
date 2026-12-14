@@ -1,0 +1,220 @@
+{
+ "pass_rule": {
+  "pooled_at_least": 56.5,
+  "EURUSD_at_least": 54.95,
+  "EURGBP_at_least": 55.56,
+  "each_half_at_least": 55.56
+ },
+ "sealed_days": 121,
+ "per_pair": {
+  "EURUSD": {
+   "n": 1741,
+   "wins": 979,
+   "wr": 56.23,
+   "lo": 52.06,
+   "hi": 60.4,
+   "lo_naive": 53.9,
+   "hi_naive": 58.56,
+   "days": 118,
+   "ev_per_1": 0.0122
+  },
+  "EURGBP": {
+   "n": 1381,
+   "wins": 785,
+   "wr": 56.84,
+   "lo": 52.48,
+   "hi": 61.21,
+   "lo_naive": 54.23,
+   "hi_naive": 59.46,
+   "days": 115,
+   "ev_per_1": 0.0232
+  }
+ },
+ "both": {
+  "n": 3122,
+  "wins": 1764,
+  "wr": 56.5,
+  "lo": 53.31,
+  "hi": 59.7,
+  "lo_naive": 54.76,
+  "hi_naive": 58.24,
+  "days": 120,
+  "ev_per_1": 0.017
+ },
+ "halves": [
+  {
+   "n": 1595,
+   "wins": 889,
+   "wr": 55.74,
+   "lo": 51.2,
+   "hi": 60.27,
+   "lo_naive": 53.3,
+   "hi_naive": 58.17,
+   "days": 58,
+   "ev_per_1": 0.0033
+  },
+  {
+   "n": 1527,
+   "wins": 875,
+   "wr": 57.3,
+   "lo": 52.79,
+   "hi": 61.81,
+   "lo_naive": 54.82,
+   "hi_naive": 59.78,
+   "days": 62,
+   "ev_per_1": 0.0314
+  }
+ ],
+ "by_family": {
+  "z120_snap3.0|all|10m": {
+   "n": 460,
+   "wins": 253,
+   "wr": 55.0,
+   "lo": 49.91,
+   "hi": 60.09,
+   "lo_naive": 50.45,
+   "hi_naive": 59.55,
+   "days": 120,
+   "ev_per_1": -0.01
+  },
+  "z120_snap3.0|vol_hi|5m": {
+   "n": 352,
+   "wins": 211,
+   "wr": 59.94,
+   "lo": 54.65,
+   "hi": 65.24,
+   "lo_naive": 54.82,
+   "hi_naive": 65.06,
+   "days": 106,
+   "ev_per_1": 0.079
+  },
+  "z60_snap3.0|vol_hi|10m": {
+   "n": 225,
+   "wins": 142,
+   "wr": 63.11,
+   "lo": 56.64,
+   "hi": 69.59,
+   "lo_naive": 56.81,
+   "hi_naive": 69.42,
+   "days": 105,
+   "ev_per_1": 0.136
+  },
+  "rsi14_ext20|vol_hi|10m": {
+   "n": 127,
+   "wins": 76,
+   "wr": 59.84,
+   "lo": 52.47,
+   "hi": 67.22,
+   "lo_naive": 51.32,
+   "hi_naive": 68.37,
+   "days": 68,
+   "ev_per_1": 0.0772
+  },
+  "rsi5_ext10|vol_hi|10m": {
+   "n": 296,
+   "wins": 166,
+   "wr": 56.08,
+   "lo": 50.0,
+   "hi": 62.17,
+   "lo_naive": 50.43,
+   "hi_naive": 61.73,
+   "days": 101,
+   "ev_per_1": 0.0095
+  },
+  "rsi5_ext10|vol_hi|5m": {
+   "n": 328,
+   "wins": 182,
+   "wr": 55.49,
+   "lo": 50.13,
+   "hi": 60.84,
+   "lo_naive": 50.11,
+   "hi_naive": 60.87,
+   "days": 103,
+   "ev_per_1": -0.0012
+  },
+  "rsi7_ext10|adx_hi|10m": {
+   "n": 206,
+   "wins": 104,
+   "wr": 50.49,
+   "lo": 43.32,
+   "hi": 57.65,
+   "lo_naive": 43.66,
+   "hi_naive": 57.31,
+   "days": 92,
+   "ev_per_1": -0.0913
+  },
+  "donch_break_240~inv|vol_hi|5m": {
+   "n": 659,
+   "wins": 369,
+   "wr": 55.99,
+   "lo": 52.26,
+   "hi": 59.73,
+   "lo_naive": 52.2,
+   "hi_naive": 59.78,
+   "days": 114,
+   "ev_per_1": 0.0079
+  },
+  "donch_break_240~inv|vol_hi|15m": {
+   "n": 469,
+   "wins": 261,
+   "wr": 55.65,
+   "lo": 50.79,
+   "hi": 60.51,
+   "lo_naive": 51.15,
+   "hi_naive": 60.15,
+   "days": 113,
+   "ev_per_1": 0.0017
+  }
+ },
+ "passed": true,
+ "entry_timing": {
+  "EURUSD": {
+   "on_time": {
+    "n": 9486,
+    "wins": 5350,
+    "wr": 56.4,
+    "lo": 54.72,
+    "hi": 58.08,
+    "lo_naive": 55.4,
+    "hi_naive": 57.4,
+    "days": 629,
+    "ev_per_1": 0.0152
+   },
+   "one_minute_late": {
+    "n": 9478,
+    "wins": 5249,
+    "wr": 55.38,
+    "lo": 53.65,
+    "hi": 57.11,
+    "lo_naive": 54.38,
+    "hi_naive": 56.38,
+    "days": 628,
+    "ev_per_1": -0.0031
+   }
+  },
+  "EURGBP": {
+   "on_time": {
+    "n": 7538,
+    "wins": 4344,
+    "wr": 57.63,
+    "lo": 55.63,
+    "hi": 59.62,
+    "lo_naive": 56.51,
+    "hi_naive": 58.74,
+    "days": 625,
+    "ev_per_1": 0.0373
+   },
+   "one_minute_late": {
+    "n": 7534,
+    "wins": 4241,
+    "wr": 56.29,
+    "lo": 54.29,
+    "hi": 58.29,
+    "lo_naive": 55.17,
+    "hi_naive": 57.41,
+    "days": 624,
+    "ev_per_1": 0.0132
+   }
+  }
+ }
+}

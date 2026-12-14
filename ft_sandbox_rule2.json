@@ -1,0 +1,38 @@
+{
+ "updated_utc": "2026-12-05 13:45:03",
+ "rule": "ml_net_5m_top5|adx_hi|10m|ETHUSD",
+ "production_changed": false,
+ "precision_rule": "Keep an edit only when it removes more losses than wins on both windows.",
+ "kept": [],
+ "stack": [],
+ "final_versus_live": {
+  "choose_live": {
+   "n": 3465,
+   "wins": 2015,
+   "losses": 1450,
+   "wr": 58.15,
+   "dollars": 162.0
+  },
+  "choose_copy": {
+   "n": 3465,
+   "wins": 2015,
+   "losses": 1450,
+   "wr": 58.15,
+   "dollars": 162.0
+  },
+  "confirm_live": {
+   "n": 2630,
+   "wins": 1592,
+   "losses": 1038,
+   "wr": 60.53,
+   "dollars": 235.6
+  },
+  "confirm_copy": {
+   "n": 2630,
+   "wins": 1592,
+   "losses": 1038,
+   "wr": 60.53,
+   "dollars": 235.6
+  }
+ }
+}

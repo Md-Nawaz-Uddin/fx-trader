@@ -1,0 +1,1434 @@
+{
+ "generated_utc": "2026-12-05 04:46:28",
+ "note": "Sandbox fine-tune of copies of the locked rules. Production was not modified.",
+ "beat_margin_pp": 0.5,
+ "weakest_locked_worst3": 57.55,
+ "parents": [
+  {
+   "id": "ml_bins_1m_top1|all|5m|ETHUSD",
+   "fit": {
+    "n": 396,
+    "wr": 59.85,
+    "z": 3.31,
+    "ev_per_1": 0.0773
+   },
+   "confirm": {
+    "n": 467,
+    "wr": 61.88,
+    "z": 3.74,
+    "ev_per_1": 0.1139
+   },
+   "disc": {
+    "n": 863,
+    "wr": 60.95,
+    "z": 4.98,
+    "ev_per_1": 0.0971
+   },
+   "val": {
+    "n": 469,
+    "wr": 60.55,
+    "z": 3.84,
+    "ev_per_1": 0.09
+   }
+  },
+  {
+   "id": "ml_net_5m_top5|adx_hi|10m|ETHUSD",
+   "fit": {
+    "n": 671,
+    "wr": 59.76,
+    "z": 3.92,
+    "ev_per_1": 0.0757
+   },
+   "confirm": {
+    "n": 685,
+    "wr": 61.02,
+    "z": 4.49,
+    "ev_per_1": 0.0984
+   },
+   "disc": {
+    "n": 1356,
+    "wr": 60.4,
+    "z": 5.95,
+    "ev_per_1": 0.0872
+   },
+   "val": {
+    "n": 652,
+    "wr": 61.5,
+    "z": 4.78,
+    "ev_per_1": 0.1071
+   }
+  },
+  {
+   "id": "ml_logit_5m_top5|adx_hi|10m|ETHUSD",
+   "fit": {
+    "n": 559,
+    "wr": 59.21,
+    "z": 3.79,
+    "ev_per_1": 0.0658
+   },
+   "confirm": {
+    "n": 574,
+    "wr": 61.32,
+    "z": 4.15,
+    "ev_per_1": 0.1038
+   },
+   "disc": {
+    "n": 1133,
+    "wr": 60.28,
+    "z": 5.62,
+    "ev_per_1": 0.0851
+   },
+   "val": {
+    "n": 525,
+    "wr": 62.86,
+    "z": 4.46,
+    "ev_per_1": 0.1314
+   }
+  },
+  {
+   "id": "ml_logit_10m_top5|all|15m|ETHUSD",
+   "fit": {
+    "n": 741,
+    "wr": 58.7,
+    "z": 3.84,
+    "ev_per_1": 0.0567
+   },
+   "confirm": {
+    "n": 784,
+    "wr": 61.86,
+    "z": 4.63,
+    "ev_per_1": 0.1135
+   },
+   "disc": {
+    "n": 1525,
+    "wr": 60.33,
+    "z": 6.01,
+    "ev_per_1": 0.0859
+   },
+   "val": {
+    "n": 744,
+    "wr": 60.48,
+    "z": 4.43,
+    "ev_per_1": 0.0887
+   }
+  },
+  {
+   "id": "donch_break_240~inv|vol_hi|15m|ETHUSD",
+   "fit": {
+    "n": 380,
+    "wr": 59.47,
+    "z": 3.38,
+    "ev_per_1": 0.0705
+   },
+   "confirm": {
+    "n": 355,
+    "wr": 60.28,
+    "z": 3.48,
+    "ev_per_1": 0.0851
+   },
+   "disc": {
+    "n": 735,
+    "wr": 59.86,
+    "z": 4.85,
+    "ev_per_1": 0.0776
+   },
+   "val": {
+    "n": 364,
+    "wr": 61.54,
+    "z": 3.62,
+    "ev_per_1": 0.1077
+   }
+  },
+  {
+   "id": "ml_bins_5m_top5|vol_hi|5m|ETHUSD",
+   "fit": {
+    "n": 675,
+    "wr": 62.52,
+    "z": 4.54,
+    "ev_per_1": 0.1253
+   },
+   "confirm": {
+    "n": 657,
+    "wr": 57.69,
+    "z": 3.63,
+    "ev_per_1": 0.0384
+   },
+   "disc": {
+    "n": 1332,
+    "wr": 60.14,
+    "z": 5.81,
+    "ev_per_1": 0.0824
+   },
+   "val": {
+    "n": 625,
+    "wr": 60.32,
+    "z": 4.07,
+    "ev_per_1": 0.0858
+   }
+  },
+  {
+   "id": "ml_logit_10m_top5|weekday|15m|ALL",
+   "fit": {
+    "n": 1012,
+    "wr": 57.31,
+    "z": 3.73,
+    "ev_per_1": 0.0316
+   },
+   "confirm": {
+    "n": 1144,
+    "wr": 59.62,
+    "z": 4.59,
+    "ev_per_1": 0.0731
+   },
+   "disc": {
+    "n": 2156,
+    "wr": 58.53,
+    "z": 5.91,
+    "ev_per_1": 0.0536
+   },
+   "val": {
+    "n": 1159,
+    "wr": 58.76,
+    "z": 4.43,
+    "ev_per_1": 0.0576
+   }
+  },
+  {
+   "id": "z120_snap3.0|all|10m|ALL",
+   "fit": {
+    "n": 1273,
+    "wr": 58.68,
+    "z": 3.79,
+    "ev_per_1": 0.0562
+   },
+   "confirm": {
+    "n": 1273,
+    "wr": 58.29,
+    "z": 4.41,
+    "ev_per_1": 0.0492
+   },
+   "disc": {
+    "n": 2546,
+    "wr": 58.48,
+    "z": 5.73,
+    "ev_per_1": 0.0527
+   },
+   "val": {
+    "n": 1266,
+    "wr": 58.29,
+    "z": 4.67,
+    "ev_per_1": 0.0493
+   }
+  },
+  {
+   "id": "ml_logit_1m_top1|all|10m|ALL",
+   "fit": {
+    "n": 1145,
+    "wr": 57.03,
+    "z": 3.9,
+    "ev_per_1": 0.0266
+   },
+   "confirm": {
+    "n": 1472,
+    "wr": 58.7,
+    "z": 4.67,
+    "ev_per_1": 0.0565
+   },
+   "disc": {
+    "n": 2617,
+    "wr": 57.97,
+    "z": 6.08,
+    "ev_per_1": 0.0434
+   },
+   "val": {
+    "n": 1068,
+    "wr": 59.74,
+    "z": 4.62,
+    "ev_per_1": 0.0753
+   }
+  },
+  {
+   "id": "donch_break_240~inv|vol_hi|5m|ALL",
+   "fit": {
+    "n": 1451,
+    "wr": 58.03,
+    "z": 4.24,
+    "ev_per_1": 0.0445
+   },
+   "confirm": {
+    "n": 1433,
+    "wr": 58.34,
+    "z": 4.15,
+    "ev_per_1": 0.0501
+   },
+   "disc": {
+    "n": 2884,
+    "wr": 58.18,
+    "z": 5.93,
+    "ev_per_1": 0.0473
+   },
+   "val": {
+    "n": 1511,
+    "wr": 58.11,
+    "z": 4.63,
+    "ev_per_1": 0.0459
+   }
+  },
+  {
+   "id": "z120_snap3.0|vol_hi|5m|ALL",
+   "fit": {
+    "n": 1186,
+    "wr": 60.29,
+    "z": 4.22,
+    "ev_per_1": 0.0852
+   },
+   "confirm": {
+    "n": 1138,
+    "wr": 60.11,
+    "z": 4.48,
+    "ev_per_1": 0.0819
+   },
+   "disc": {
+    "n": 2324,
+    "wr": 60.2,
+    "z": 6.13,
+    "ev_per_1": 0.0836
+   },
+   "val": {
+    "n": 1101,
+    "wr": 58.04,
+    "z": 3.81,
+    "ev_per_1": 0.0447
+   }
+  },
+  {
+   "id": "ml_net_5m_top5|adx_hi|5m|Bitcoin",
+   "fit": {
+    "n": 698,
+    "wr": 58.45,
+    "z": 3.78,
+    "ev_per_1": 0.0521
+   },
+   "confirm": {
+    "n": 866,
+    "wr": 56.7,
+    "z": 3.77,
+    "ev_per_1": 0.0206
+   },
+   "disc": {
+    "n": 1564,
+    "wr": 57.48,
+    "z": 5.34,
+    "ev_per_1": 0.0347
+   },
+   "val": {
+    "n": 762,
+    "wr": 58.92,
+    "z": 3.72,
+    "ev_per_1": 0.0606
+   }
+  }
+ ],
+ "qualified": [
+  {
+   "id": "ml_net_5m_top5|adx_hi|10m|ETHUSD @asia",
+   "family": "session",
+   "parent": "ml_net_5m_top5|adx_hi|10m|ETHUSD",
+   "prod_capable": false,
+   "worst": 62.82,
+   "disc": {
+    "n": 425,
+    "wr": 62.82,
+    "z": 4.94,
+    "ev_per_1": 0.1308
+   },
+   "confirm": {
+    "n": 203,
+    "wr": 61.58,
+    "z": 3.11,
+    "ev_per_1": 0.1084
+   },
+   "val": {
+    "n": 229,
+    "wr": 64.19,
+    "z": 3.89,
+    "ev_per_1": 0.1555
+   },
+   "hold": {
+    "n": 184,
+    "wr": 66.3,
+    "z": 3.87,
+    "ev_per_1": 0.1935
+   },
+   "back": {
+    "n": 944,
+    "wr": 56.46,
+    "z": 3.97,
+    "ev_per_1": 0.0163
+   },
+   "forward": {
+    "n": 12,
+    "wr": 41.67,
+    "z": -0.58,
+    "ev_per_1": -0.25
+   }
+  },
+  {
+   "id": "ml_net_5m_top5|adx_hi|10m|ETHUSD @ny",
+   "family": "session",
+   "parent": "ml_net_5m_top5|adx_hi|10m|ETHUSD",
+   "prod_capable": false,
+   "worst": 60.66,
+   "disc": {
+    "n": 430,
+    "wr": 62.09,
+    "z": 4.68,
+    "ev_per_1": 0.1177
+   },
+   "confirm": {
+    "n": 223,
+    "wr": 64.13,
+    "z": 3.51,
+    "ev_per_1": 0.1543
+   },
+   "val": {
+    "n": 203,
+    "wr": 64.04,
+    "z": 3.57,
+    "ev_per_1": 0.1527
+   },
+   "hold": {
+    "n": 183,
+    "wr": 60.66,
+    "z": 2.88,
+    "ev_per_1": 0.0918
+   },
+   "back": {
+    "n": 914,
+    "wr": 59.19,
+    "z": 5.53,
+    "ev_per_1": 0.0654
+   },
+   "forward": {
+    "n": 3,
+    "wr": 33.33,
+    "z": -0.58,
+    "ev_per_1": -0.4
+   }
+  },
+  {
+   "id": "ml_bins_5m_top5|vol_hi|5m|ETHUSD @asia",
+   "family": "session",
+   "parent": "ml_bins_5m_top5|vol_hi|5m|ETHUSD",
+   "prod_capable": false,
+   "worst": 61.83,
+   "disc": {
+    "n": 358,
+    "wr": 64.53,
+    "z": 5.5,
+    "ev_per_1": 0.1615
+   },
+   "confirm": {
+    "n": 171,
+    "wr": 64.91,
+    "z": 3.9,
+    "ev_per_1": 0.1684
+   },
+   "val": {
+    "n": 186,
+    "wr": 61.83,
+    "z": 3.23,
+    "ev_per_1": 0.1129
+   },
+   "hold": {
+    "n": 175,
+    "wr": 62.29,
+    "z": 3.25,
+    "ev_per_1": 0.1211
+   },
+   "back": {
+    "n": 769,
+    "wr": 62.16,
+    "z": 6.74,
+    "ev_per_1": 0.1189
+   },
+   "forward": {
+    "n": 11,
+    "wr": 27.27,
+    "z": -1.51,
+    "ev_per_1": -0.5091
+   }
+  },
+  {
+   "id": "ml_logit_10m_top5|weekday|15m|ALL @ny",
+   "family": "session",
+   "parent": "ml_logit_10m_top5|weekday|15m|ALL",
+   "prod_capable": false,
+   "worst": 60.49,
+   "disc": {
+    "n": 567,
+    "wr": 60.49,
+    "z": 4.42,
+    "ev_per_1": 0.0889
+   },
+   "confirm": {
+    "n": 317,
+    "wr": 62.46,
+    "z": 3.92,
+    "ev_per_1": 0.1243
+   },
+   "val": {
+    "n": 305,
+    "wr": 60.98,
+    "z": 2.9,
+    "ev_per_1": 0.0977
+   },
+   "hold": {
+    "n": 247,
+    "wr": 64.37,
+    "z": 3.45,
+    "ev_per_1": 0.1587
+   },
+   "back": {
+    "n": 1218,
+    "wr": 55.09,
+    "z": 2.84,
+    "ev_per_1": -0.0084
+   },
+   "forward": {
+    "n": 16,
+    "wr": 56.25,
+    "z": 0.5,
+    "ev_per_1": 0.0125
+   }
+  },
+  {
+   "id": "z120_snap3.0|all|10m|ALL @asia",
+   "family": "session",
+   "parent": "z120_snap3.0|all|10m|ALL",
+   "prod_capable": true,
+   "worst": 59.92,
+   "disc": {
+    "n": 791,
+    "wr": 59.92,
+    "z": 4.61,
+    "ev_per_1": 0.0786
+   },
+   "confirm": {
+    "n": 390,
+    "wr": 59.49,
+    "z": 3.18,
+    "ev_per_1": 0.0708
+   },
+   "val": {
+    "n": 381,
+    "wr": 60.1,
+    "z": 3.29,
+    "ev_per_1": 0.0819
+   },
+   "hold": {
+    "n": 394,
+    "wr": 60.91,
+    "z": 3.35,
+    "ev_per_1": 0.0964
+   },
+   "back": {
+    "n": 1649,
+    "wr": 57.49,
+    "z": 4.69,
+    "ev_per_1": 0.0348
+   },
+   "forward": {
+    "n": 19,
+    "wr": 47.37,
+    "z": -0.23,
+    "ev_per_1": -0.1474
+   }
+  },
+  {
+   "id": "ml_logit_1m_top1|all|10m|ALL @asia",
+   "family": "session",
+   "parent": "ml_logit_1m_top1|all|10m|ALL",
+   "prod_capable": false,
+   "worst": 60.79,
+   "disc": {
+    "n": 807,
+    "wr": 63.2,
+    "z": 5.63,
+    "ev_per_1": 0.1375
+   },
+   "confirm": {
+    "n": 455,
+    "wr": 63.74,
+    "z": 4.61,
+    "ev_per_1": 0.1473
+   },
+   "val": {
+    "n": 375,
+    "wr": 61.07,
+    "z": 3.29,
+    "ev_per_1": 0.0992
+   },
+   "hold": {
+    "n": 278,
+    "wr": 60.79,
+    "z": 3.02,
+    "ev_per_1": 0.0942
+   },
+   "back": {
+    "n": 1590,
+    "wr": 56.29,
+    "z": 3.94,
+    "ev_per_1": 0.0132
+   },
+   "forward": {
+    "n": 8,
+    "wr": 50.0,
+    "z": 0.0,
+    "ev_per_1": -0.1
+   }
+  },
+  {
+   "id": "donch_break_240~inv|vol_hi|5m|ALL @asia",
+   "family": "session",
+   "parent": "donch_break_240~inv|vol_hi|5m|ALL",
+   "prod_capable": true,
+   "worst": 59.34,
+   "disc": {
+    "n": 824,
+    "wr": 59.34,
+    "z": 4.68,
+    "ev_per_1": 0.0682
+   },
+   "confirm": {
+    "n": 402,
+    "wr": 64.68,
+    "z": 4.43,
+    "ev_per_1": 0.1642
+   },
+   "val": {
+    "n": 484,
+    "wr": 60.95,
+    "z": 3.65,
+    "ev_per_1": 0.0971
+   },
+   "hold": {
+    "n": 386,
+    "wr": 60.62,
+    "z": 2.9,
+    "ev_per_1": 0.0912
+   },
+   "back": {
+    "n": 1710,
+    "wr": 58.42,
+    "z": 5.34,
+    "ev_per_1": 0.0516
+   },
+   "forward": {
+    "n": 36,
+    "wr": 41.67,
+    "z": -1.0,
+    "ev_per_1": -0.25
+   }
+  },
+  {
+   "id": "z120_snap3.0|vol_hi|5m|ALL @ny",
+   "family": "session",
+   "parent": "z120_snap3.0|vol_hi|5m|ALL",
+   "prod_capable": true,
+   "worst": 58.6,
+   "disc": {
+    "n": 558,
+    "wr": 60.75,
+    "z": 3.54,
+    "ev_per_1": 0.0935
+   },
+   "confirm": {
+    "n": 264,
+    "wr": 62.88,
+    "z": 3.08,
+    "ev_per_1": 0.1318
+   },
+   "val": {
+    "n": 215,
+    "wr": 58.6,
+    "z": 2.52,
+    "ev_per_1": 0.0549
+   },
+   "hold": {
+    "n": 246,
+    "wr": 63.82,
+    "z": 2.74,
+    "ev_per_1": 0.1488
+   },
+   "back": {
+    "n": 1028,
+    "wr": 61.67,
+    "z": 5.47,
+    "ev_per_1": 0.1101
+   },
+   "forward": {
+    "n": 8,
+    "wr": 50.0,
+    "z": 0.0,
+    "ev_per_1": -0.1
+   }
+  },
+  {
+   "id": "ml_bins_5m_top5|vol_hi|5m|ETHUSD atr<2.5",
+   "family": "vol_cap",
+   "parent": "ml_bins_5m_top5|vol_hi|5m|ETHUSD",
+   "prod_capable": true,
+   "worst": 60.51,
+   "disc": {
+    "n": 1153,
+    "wr": 60.71,
+    "z": 6.05,
+    "ev_per_1": 0.0928
+   },
+   "confirm": {
+    "n": 555,
+    "wr": 58.56,
+    "z": 3.86,
+    "ev_per_1": 0.0541
+   },
+   "val": {
+    "n": 522,
+    "wr": 60.92,
+    "z": 3.88,
+    "ev_per_1": 0.0966
+   },
+   "hold": {
+    "n": 509,
+    "wr": 60.51,
+    "z": 4.21,
+    "ev_per_1": 0.0892
+   },
+   "back": {
+    "n": 2310,
+    "wr": 58.79,
+    "z": 7.56,
+    "ev_per_1": 0.0582
+   },
+   "forward": {
+    "n": 18,
+    "wr": 50.0,
+    "z": 0.0,
+    "ev_per_1": -0.1
+   }
+  },
+  {
+   "id": "donch_break_240~inv|vol_hi|5m|ALL atr<2.5",
+   "family": "vol_cap",
+   "parent": "donch_break_240~inv|vol_hi|5m|ALL",
+   "prod_capable": false,
+   "worst": 58.01,
+   "disc": {
+    "n": 2516,
+    "wr": 58.86,
+    "z": 5.97,
+    "ev_per_1": 0.0595
+   },
+   "confirm": {
+    "n": 1199,
+    "wr": 59.72,
+    "z": 4.22,
+    "ev_per_1": 0.0749
+   },
+   "val": {
+    "n": 1303,
+    "wr": 58.63,
+    "z": 4.41,
+    "ev_per_1": 0.0554
+   },
+   "hold": {
+    "n": 1174,
+    "wr": 58.01,
+    "z": 4.11,
+    "ev_per_1": 0.0441
+   },
+   "back": {
+    "n": 5340,
+    "wr": 56.97,
+    "z": 7.97,
+    "ev_per_1": 0.0254
+   },
+   "forward": {
+    "n": 46,
+    "wr": 45.65,
+    "z": -0.59,
+    "ev_per_1": -0.1783
+   }
+  },
+  {
+   "id": "z120_snap3.0|vol_hi|5m|ALL atr<2.5",
+   "family": "vol_cap",
+   "parent": "z120_snap3.0|vol_hi|5m|ALL",
+   "prod_capable": false,
+   "worst": 58.23,
+   "disc": {
+    "n": 1851,
+    "wr": 61.05,
+    "z": 6.2,
+    "ev_per_1": 0.0989
+   },
+   "confirm": {
+    "n": 857,
+    "wr": 61.84,
+    "z": 4.72,
+    "ev_per_1": 0.1132
+   },
+   "val": {
+    "n": 886,
+    "wr": 60.27,
+    "z": 4.2,
+    "ev_per_1": 0.0849
+   },
+   "hold": {
+    "n": 936,
+    "wr": 58.23,
+    "z": 4.07,
+    "ev_per_1": 0.0481
+   },
+   "back": {
+    "n": 4013,
+    "wr": 58.36,
+    "z": 7.18,
+    "ev_per_1": 0.0505
+   },
+   "forward": {
+    "n": 50,
+    "wr": 54.0,
+    "z": 0.57,
+    "ev_per_1": -0.028
+   }
+  },
+  {
+   "id": "locked agree2|5m|Bitcoin",
+   "family": "agree",
+   "parent": null,
+   "prod_capable": true,
+   "worst": 58.21,
+   "disc": {
+    "n": 1529,
+    "wr": 59.39,
+    "z": 5.99,
+    "ev_per_1": 0.0689
+   },
+   "confirm": {
+    "n": 807,
+    "wr": 58.36,
+    "z": 4.06,
+    "ev_per_1": 0.0506
+   },
+   "val": {
+    "n": 749,
+    "wr": 58.21,
+    "z": 4.1,
+    "ev_per_1": 0.0478
+   },
+   "hold": {
+    "n": 703,
+    "wr": 59.32,
+    "z": 4.2,
+    "ev_per_1": 0.0677
+   },
+   "back": {
+    "n": 3165,
+    "wr": 57.5,
+    "z": 8.18,
+    "ev_per_1": 0.0351
+   },
+   "forward": {
+    "n": 31,
+    "wr": 54.84,
+    "z": 0.54,
+    "ev_per_1": -0.0129
+   }
+  },
+  {
+   "id": "locked agree2|10m|Bitcoin",
+   "family": "agree",
+   "parent": null,
+   "prod_capable": true,
+   "worst": 58.2,
+   "disc": {
+    "n": 1213,
+    "wr": 58.2,
+    "z": 5.36,
+    "ev_per_1": 0.0477
+   },
+   "confirm": {
+    "n": 645,
+    "wr": 59.38,
+    "z": 4.64,
+    "ev_per_1": 0.0688
+   },
+   "val": {
+    "n": 585,
+    "wr": 60.51,
+    "z": 4.99,
+    "ev_per_1": 0.0892
+   },
+   "hold": {
+    "n": 552,
+    "wr": 61.41,
+    "z": 4.52,
+    "ev_per_1": 0.1054
+   },
+   "back": {
+    "n": 2433,
+    "wr": 58.04,
+    "z": 6.93,
+    "ev_per_1": 0.0446
+   },
+   "forward": {
+    "n": 21,
+    "wr": 42.86,
+    "z": -0.65,
+    "ev_per_1": -0.2286
+   }
+  },
+  {
+   "id": "locked agree2|5m|ETHUSD",
+   "family": "agree",
+   "parent": null,
+   "prod_capable": false,
+   "worst": 57.17,
+   "disc": {
+    "n": 2765,
+    "wr": 59.82,
+    "z": 7.16,
+    "ev_per_1": 0.0767
+   },
+   "confirm": {
+    "n": 1396,
+    "wr": 59.67,
+    "z": 4.93,
+    "ev_per_1": 0.0741
+   },
+   "val": {
+    "n": 1415,
+    "wr": 57.17,
+    "z": 4.02,
+    "ev_per_1": 0.0291
+   },
+   "hold": {
+    "n": 1266,
+    "wr": 61.14,
+    "z": 5.3,
+    "ev_per_1": 0.1005
+   },
+   "back": {
+    "n": 6110,
+    "wr": 57.55,
+    "z": 9.2,
+    "ev_per_1": 0.0358
+   },
+   "forward": {
+    "n": 48,
+    "wr": 62.5,
+    "z": 1.18,
+    "ev_per_1": 0.125
+   }
+  },
+  {
+   "id": "locked agree2|10m|ETHUSD",
+   "family": "agree",
+   "parent": null,
+   "prod_capable": true,
+   "worst": 58.68,
+   "disc": {
+    "n": 2074,
+    "wr": 59.88,
+    "z": 6.73,
+    "ev_per_1": 0.0779
+   },
+   "confirm": {
+    "n": 1045,
+    "wr": 60.48,
+    "z": 4.52,
+    "ev_per_1": 0.0886
+   },
+   "val": {
+    "n": 1043,
+    "wr": 58.68,
+    "z": 4.23,
+    "ev_per_1": 0.0562
+   },
+   "hold": {
+    "n": 933,
+    "wr": 60.02,
+    "z": 4.93,
+    "ev_per_1": 0.0804
+   },
+   "back": {
+    "n": 4458,
+    "wr": 56.24,
+    "z": 7.06,
+    "ev_per_1": 0.0122
+   },
+   "forward": {
+    "n": 33,
+    "wr": 57.58,
+    "z": 0.87,
+    "ev_per_1": 0.0364
+   }
+  },
+  {
+   "id": "locked agree2|10m|LTCUSD",
+   "family": "agree",
+   "parent": null,
+   "prod_capable": false,
+   "worst": 57.47,
+   "disc": {
+    "n": 782,
+    "wr": 57.67,
+    "z": 3.72,
+    "ev_per_1": 0.0381
+   },
+   "confirm": {
+    "n": 405,
+    "wr": 61.23,
+    "z": 3.84,
+    "ev_per_1": 0.1022
+   },
+   "val": {
+    "n": 391,
+    "wr": 59.85,
+    "z": 3.39,
+    "ev_per_1": 0.0772
+   },
+   "hold": {
+    "n": 348,
+    "wr": 57.47,
+    "z": 2.79,
+    "ev_per_1": 0.0345
+   },
+   "back": {
+    "n": 1602,
+    "wr": 55.68,
+    "z": 4.26,
+    "ev_per_1": 0.0022
+   },
+   "forward": {
+    "n": 11,
+    "wr": 63.64,
+    "z": 0.73,
+    "ev_per_1": 0.1455
+   }
+  },
+  {
+   "id": "locked agree2|5m|ALL",
+   "family": "agree",
+   "parent": null,
+   "prod_capable": false,
+   "worst": 57.36,
+   "disc": {
+    "n": 5233,
+    "wr": 59.87,
+    "z": 7.69,
+    "ev_per_1": 0.0777
+   },
+   "confirm": {
+    "n": 2678,
+    "wr": 60.27,
+    "z": 5.6,
+    "ev_per_1": 0.0848
+   },
+   "val": {
+    "n": 2648,
+    "wr": 57.36,
+    "z": 5.04,
+    "ev_per_1": 0.0326
+   },
+   "hold": {
+    "n": 2408,
+    "wr": 59.84,
+    "z": 5.38,
+    "ev_per_1": 0.0772
+   },
+   "back": {
+    "n": 11324,
+    "wr": 57.44,
+    "z": 10.11,
+    "ev_per_1": 0.0338
+   },
+   "forward": {
+    "n": 94,
+    "wr": 60.64,
+    "z": 1.31,
+    "ev_per_1": 0.0915
+   }
+  },
+  {
+   "id": "locked agree2|10m|ALL",
+   "family": "agree",
+   "parent": null,
+   "prod_capable": true,
+   "worst": 58.96,
+   "disc": {
+    "n": 4069,
+    "wr": 58.96,
+    "z": 7.03,
+    "ev_per_1": 0.0612
+   },
+   "confirm": {
+    "n": 2095,
+    "wr": 60.29,
+    "z": 5.37,
+    "ev_per_1": 0.0852
+   },
+   "val": {
+    "n": 2019,
+    "wr": 59.44,
+    "z": 5.69,
+    "ev_per_1": 0.0698
+   },
+   "hold": {
+    "n": 1833,
+    "wr": 59.96,
+    "z": 5.46,
+    "ev_per_1": 0.0792
+   },
+   "back": {
+    "n": 8493,
+    "wr": 56.65,
+    "z": 8.15,
+    "ev_per_1": 0.0196
+   },
+   "forward": {
+    "n": 65,
+    "wr": 53.85,
+    "z": 0.4,
+    "ev_per_1": -0.0308
+   }
+  },
+  {
+   "id": "locked agree3|5m|Bitcoin",
+   "family": "agree",
+   "parent": null,
+   "prod_capable": true,
+   "worst": 57.6,
+   "disc": {
+    "n": 837,
+    "wr": 58.66,
+    "z": 4.46,
+    "ev_per_1": 0.0559
+   },
+   "confirm": {
+    "n": 434,
+    "wr": 58.76,
+    "z": 3.51,
+    "ev_per_1": 0.0576
+   },
+   "val": {
+    "n": 429,
+    "wr": 59.67,
+    "z": 3.72,
+    "ev_per_1": 0.0741
+   },
+   "hold": {
+    "n": 408,
+    "wr": 57.6,
+    "z": 2.81,
+    "ev_per_1": 0.0368
+   },
+   "back": {
+    "n": 1829,
+    "wr": 58.17,
+    "z": 6.21,
+    "ev_per_1": 0.0471
+   },
+   "forward": {
+    "n": 21,
+    "wr": 57.14,
+    "z": 0.65,
+    "ev_per_1": 0.0286
+   }
+  },
+  {
+   "id": "locked agree3|10m|Bitcoin",
+   "family": "agree",
+   "parent": null,
+   "prod_capable": true,
+   "worst": 59.03,
+   "disc": {
+    "n": 681,
+    "wr": 59.03,
+    "z": 4.12,
+    "ev_per_1": 0.0626
+   },
+   "confirm": {
+    "n": 357,
+    "wr": 59.1,
+    "z": 3.44,
+    "ev_per_1": 0.0639
+   },
+   "val": {
+    "n": 345,
+    "wr": 61.45,
+    "z": 4.09,
+    "ev_per_1": 0.1061
+   },
+   "hold": {
+    "n": 321,
+    "wr": 60.75,
+    "z": 3.12,
+    "ev_per_1": 0.0935
+   },
+   "back": {
+    "n": 1462,
+    "wr": 58.0,
+    "z": 5.37,
+    "ev_per_1": 0.044
+   },
+   "forward": {
+    "n": 15,
+    "wr": 40.0,
+    "z": -0.77,
+    "ev_per_1": -0.28
+   }
+  },
+  {
+   "id": "locked agree3|5m|ETHUSD",
+   "family": "agree",
+   "parent": null,
+   "prod_capable": true,
+   "worst": 58.67,
+   "disc": {
+    "n": 1925,
+    "wr": 60.99,
+    "z": 6.78,
+    "ev_per_1": 0.0978
+   },
+   "confirm": {
+    "n": 952,
+    "wr": 59.77,
+    "z": 4.48,
+    "ev_per_1": 0.0758
+   },
+   "val": {
+    "n": 934,
+    "wr": 58.67,
+    "z": 4.08,
+    "ev_per_1": 0.0561
+   },
+   "hold": {
+    "n": 878,
+    "wr": 61.05,
+    "z": 4.77,
+    "ev_per_1": 0.0989
+   },
+   "back": {
+    "n": 4302,
+    "wr": 58.65,
+    "z": 8.98,
+    "ev_per_1": 0.0556
+   },
+   "forward": {
+    "n": 33,
+    "wr": 60.61,
+    "z": 0.87,
+    "ev_per_1": 0.0909
+   }
+  },
+  {
+   "id": "locked agree3|10m|ETHUSD",
+   "family": "agree",
+   "parent": null,
+   "prod_capable": true,
+   "worst": 60.31,
+   "disc": {
+    "n": 1504,
+    "wr": 60.31,
+    "z": 6.0,
+    "ev_per_1": 0.0855
+   },
+   "confirm": {
+    "n": 746,
+    "wr": 59.92,
+    "z": 4.14,
+    "ev_per_1": 0.0786
+   },
+   "val": {
+    "n": 719,
+    "wr": 62.87,
+    "z": 4.74,
+    "ev_per_1": 0.1316
+   },
+   "hold": {
+    "n": 672,
+    "wr": 61.46,
+    "z": 4.52,
+    "ev_per_1": 0.1063
+   },
+   "back": {
+    "n": 3310,
+    "wr": 57.43,
+    "z": 7.4,
+    "ev_per_1": 0.0338
+   },
+   "forward": {
+    "n": 23,
+    "wr": 52.17,
+    "z": 0.2,
+    "ev_per_1": -0.0609
+   }
+  },
+  {
+   "id": "locked agree3|10m|LTCUSD",
+   "family": "agree",
+   "parent": null,
+   "prod_capable": false,
+   "worst": 56.74,
+   "disc": {
+    "n": 456,
+    "wr": 57.46,
+    "z": 2.72,
+    "ev_per_1": 0.0342
+   },
+   "confirm": {
+    "n": 220,
+    "wr": 60.91,
+    "z": 2.81,
+    "ev_per_1": 0.0964
+   },
+   "val": {
+    "n": 210,
+    "wr": 59.05,
+    "z": 2.62,
+    "ev_per_1": 0.0629
+   },
+   "hold": {
+    "n": 215,
+    "wr": 56.74,
+    "z": 1.85,
+    "ev_per_1": 0.0214
+   },
+   "back": {
+    "n": 930,
+    "wr": 56.02,
+    "z": 3.61,
+    "ev_per_1": 0.0084
+   },
+   "forward": {
+    "n": 9,
+    "wr": 66.67,
+    "z": 1.0,
+    "ev_per_1": 0.2
+   }
+  },
+  {
+   "id": "locked agree3|5m|ALL",
+   "family": "agree",
+   "parent": null,
+   "prod_capable": true,
+   "worst": 58.05,
+   "disc": {
+    "n": 3298,
+    "wr": 60.4,
+    "z": 7.04,
+    "ev_per_1": 0.0872
+   },
+   "confirm": {
+    "n": 1647,
+    "wr": 59.99,
+    "z": 5.04,
+    "ev_per_1": 0.0798
+   },
+   "val": {
+    "n": 1614,
+    "wr": 58.05,
+    "z": 4.13,
+    "ev_per_1": 0.045
+   },
+   "hold": {
+    "n": 1546,
+    "wr": 59.83,
+    "z": 4.7,
+    "ev_per_1": 0.077
+   },
+   "back": {
+    "n": 7262,
+    "wr": 58.26,
+    "z": 9.21,
+    "ev_per_1": 0.0487
+   },
+   "forward": {
+    "n": 65,
+    "wr": 60.0,
+    "z": 1.25,
+    "ev_per_1": 0.08
+   }
+  },
+  {
+   "id": "locked agree3|10m|ALL",
+   "family": "agree",
+   "parent": null,
+   "prod_capable": true,
+   "worst": 59.49,
+   "disc": {
+    "n": 2641,
+    "wr": 59.49,
+    "z": 6.24,
+    "ev_per_1": 0.0707
+   },
+   "confirm": {
+    "n": 1323,
+    "wr": 59.86,
+    "z": 4.89,
+    "ev_per_1": 0.0776
+   },
+   "val": {
+    "n": 1274,
+    "wr": 61.85,
+    "z": 5.4,
+    "ev_per_1": 0.1133
+   },
+   "hold": {
+    "n": 1208,
+    "wr": 60.43,
+    "z": 4.45,
+    "ev_per_1": 0.0877
+   },
+   "back": {
+    "n": 5702,
+    "wr": 57.35,
+    "z": 7.66,
+    "ev_per_1": 0.0323
+   },
+   "forward": {
+    "n": 47,
+    "wr": 51.06,
+    "z": 0.08,
+    "ev_per_1": -0.0809
+   }
+  }
+ ],
+ "prod_capable": [
+  "z120_snap3.0|all|10m|ALL @asia",
+  "donch_break_240~inv|vol_hi|5m|ALL @asia",
+  "z120_snap3.0|vol_hi|5m|ALL @ny",
+  "ml_bins_5m_top5|vol_hi|5m|ETHUSD atr<2.5",
+  "locked agree2|5m|Bitcoin",
+  "locked agree2|10m|Bitcoin",
+  "locked agree2|10m|ETHUSD",
+  "locked agree2|10m|ALL",
+  "locked agree3|5m|Bitcoin",
+  "locked agree3|10m|Bitcoin",
+  "locked agree3|5m|ETHUSD",
+  "locked agree3|10m|ETHUSD",
+  "locked agree3|5m|ALL",
+  "locked agree3|10m|ALL"
+ ],
+ "prod_files_unchanged": {
+  "ft_forward_rules_crypto_60s.json": true,
+  "ft_forward_rules_crypto_60s.v1.json": true,
+  ".ot_lab_data/frozen_crypto_60s.pkl": true,
+  "ft_rule_runner.py": true,
+  "ot_demo_trader.py": true,
+  "ft_forward_test.py": true
+ },
+ "runtime_s": 46.4
+}

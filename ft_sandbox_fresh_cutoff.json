@@ -1,0 +1,9 @@
+{
+ "note": "First stored bar before the fresh-history fetch. Trades on bars before this have never been scored.",
+ "written_utc": "2026-12-05 05:11:03",
+ "first_ts": {
+  "Bitcoin": 1759915740,
+  "ETHUSD": 1759915260,
+  "LTCUSD": 1759914840
+ }
+}

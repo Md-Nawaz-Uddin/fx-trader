@@ -1,0 +1,191 @@
+{
+ "generated_utc": "2026-12-04 01:41:16",
+ "market": "macro",
+ "bar_seconds": 60,
+ "payout_pct": 80.0,
+ "breakeven_pct": 55.56,
+ "frozen_at_utc": "2026-12-02 15:11",
+ "data_to_utc": "2026-12-04 01:34",
+ "window": "forward (after the freeze)",
+ "data_from_utc": "2025-10-07 00:00",
+ "lab_data_from_utc": "2026-05-14 00:00",
+ "forward_blocks": 2,
+ "all_rules_by_month": {
+  "2026-12": {
+   "trades": 216,
+   "wr": 52.78
+  }
+ },
+ "all_rules_by_day": {
+  "days": 1,
+  "tickets_per_day_median": 216,
+  "wr_p10_median_p90": [
+   52.8,
+   52.8,
+   52.8
+  ],
+  "share_days_below_50": 0.0,
+  "share_days_below_breakeven": 1.0,
+  "each_day": {
+   "2026-12-03": "52.8%/216"
+  }
+ },
+ "rules": [
+  {
+   "id": "big_bar_1.5~inv|vol_lo|1m|QID",
+   "lab": "62.2 / 62.0 / 61.7",
+   "forward_n": 3,
+   "forward_wins": 1,
+   "forward_wr": 33.33,
+   "forward_wr_tie_is_loss": 33.33,
+   "forward_lower_adj": 3.89,
+   "forward_z": -0.58,
+   "forward_days": 1,
+   "ev_per_1": -0.4,
+   "status": "collecting"
+  },
+  {
+   "id": "inside_break~inv|vol_lo|1m|QID",
+   "lab": "61.9 / 64.7 / 61.0",
+   "forward_n": 4,
+   "forward_wins": 2,
+   "forward_wr": 50.0,
+   "forward_wr_tie_is_loss": 50.0,
+   "forward_lower_adj": 10.15,
+   "forward_z": 0.0,
+   "forward_days": 1,
+   "ev_per_1": -0.1,
+   "status": "collecting"
+  },
+  {
+   "id": "rsi14_ext30|all|30m|XAGUSD",
+   "lab": "59.3 / 58.1 / 58.1",
+   "forward_n": 7,
+   "forward_wins": 5,
+   "forward_wr": 71.43,
+   "forward_wr_tie_is_loss": 71.43,
+   "forward_lower_adj": 23.49,
+   "forward_z": 1.0,
+   "forward_days": 1,
+   "ev_per_1": 0.2857,
+   "status": "collecting"
+  },
+  {
+   "id": "ml_net_1m_top5|all|3m|XAGUSD",
+   "lab": "59.1 / 58.3 / 57.7",
+   "forward_n": 8,
+   "forward_wins": 5,
+   "forward_wr": 62.5,
+   "forward_wr_tie_is_loss": 62.5,
+   "forward_lower_adj": 23.15,
+   "forward_z": 0.71,
+   "forward_days": 1,
+   "ev_per_1": 0.125,
+   "status": "collecting"
+  },
+  {
+   "id": "close_at_edge~inv|vol_lo|2m|UVXY",
+   "lab": "59.8 / 61.1 / 57.5",
+   "forward_n": 11,
+   "forward_wins": 7,
+   "forward_wr": 63.64,
+   "forward_wr_tie_is_loss": 50.0,
+   "forward_lower_adj": 27.94,
+   "forward_z": 0.9,
+   "forward_days": 1,
+   "ev_per_1": 0.1455,
+   "status": "collecting"
+  },
+  {
+   "id": "mom_2~inv|adx_hi|3m|QID",
+   "lab": "57.8 / 58.5 / 56.7",
+   "forward_n": 3,
+   "forward_wins": 3,
+   "forward_wr": 100.0,
+   "forward_wr_tie_is_loss": 100.0,
+   "forward_lower_adj": 12.56,
+   "forward_z": 1.0,
+   "forward_days": 1,
+   "ev_per_1": 0.8,
+   "status": "collecting"
+  },
+  {
+   "id": "rsi14_x50~inv|all|3m|QID",
+   "lab": "60.4 / 68.0 / 56.5",
+   "forward_n": 17,
+   "forward_wins": 8,
+   "forward_wr": 47.06,
+   "forward_wr_tie_is_loss": 47.06,
+   "forward_lower_adj": 21.0,
+   "forward_z": -0.24,
+   "forward_days": 1,
+   "ev_per_1": -0.1529,
+   "status": "collecting"
+  },
+  {
+   "id": "ml_logit_1m_top20|vol_lo|1m|FESX",
+   "lab": "58.1 / 60.3 / 56.2",
+   "forward_n": 45,
+   "forward_wins": 21,
+   "forward_wr": 46.67,
+   "forward_wr_tie_is_loss": 23.08,
+   "forward_lower_adj": 28.85,
+   "forward_z": -0.45,
+   "forward_days": 1,
+   "ev_per_1": -0.16,
+   "status": "collecting"
+  },
+  {
+   "id": "close_at_edge~inv|vol_lo|1m|UVXY",
+   "lab": "57.4 / 60.1 / 56.2",
+   "forward_n": 15,
+   "forward_wins": 11,
+   "forward_wr": 73.33,
+   "forward_wr_tie_is_loss": 55.0,
+   "forward_lower_adj": 22.18,
+   "forward_z": 1.0,
+   "forward_days": 1,
+   "ev_per_1": 0.32,
+   "status": "collecting"
+  },
+  {
+   "id": "ml_net_1m_top20|vol_lo|2m|FESX",
+   "lab": "57.0 / 56.8 / 56.1",
+   "forward_n": 47,
+   "forward_wins": 26,
+   "forward_wr": 55.32,
+   "forward_wr_tie_is_loss": 36.11,
+   "forward_lower_adj": 36.76,
+   "forward_z": 0.73,
+   "forward_days": 1,
+   "ev_per_1": -0.0043,
+   "status": "collecting"
+  },
+  {
+   "id": "ml_logit_1m_top1|vol_lo|3m|ALL",
+   "lab": "55.8 / 59.0 / 57.1",
+   "forward_n": 7,
+   "forward_wins": 3,
+   "forward_wr": 42.86,
+   "forward_wr_tie_is_loss": 37.5,
+   "forward_lower_adj": 11.29,
+   "forward_z": -0.38,
+   "forward_days": 1,
+   "ev_per_1": -0.2286,
+   "status": "collecting"
+  },
+  {
+   "id": "ml_logit_1m_top20|vol_lo|2m|FESX",
+   "lab": "56.4 / 56.9 / 55.7",
+   "forward_n": 49,
+   "forward_wins": 22,
+   "forward_wr": 44.9,
+   "forward_wr_tie_is_loss": 29.73,
+   "forward_lower_adj": 27.98,
+   "forward_z": -0.71,
+   "forward_days": 1,
+   "ev_per_1": -0.1918,
+   "status": "collecting"
+  }
+ ]
+}

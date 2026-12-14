@@ -1,0 +1,130 @@
+{
+ "market": "macro",
+ "bar_seconds": 60,
+ "registered_utc": "2026-12-02 16:07:47",
+ "freeze_ts": 1796224260,
+ "criterion": "pooled survivor, win rate >= breakeven on discovery, validation and holdout, holdout z >= 2",
+ "payout_pct": 80.0,
+ "rules": [
+  {
+   "id": "big_bar_1.5~inv|vol_lo|1m|QID",
+   "disc_wr": 62.21,
+   "disc_n": 389,
+   "val_wr": 62.04,
+   "val_n": 216,
+   "hold_wr": 61.74,
+   "hold_n": 149,
+   "hold_z": 2.63
+  },
+  {
+   "id": "inside_break~inv|vol_lo|1m|QID",
+   "disc_wr": 61.9,
+   "disc_n": 315,
+   "val_wr": 64.71,
+   "val_n": 136,
+   "hold_wr": 60.95,
+   "hold_n": 169,
+   "hold_z": 2.1
+  },
+  {
+   "id": "rsi14_ext30|all|30m|XAGUSD",
+   "disc_wr": 59.34,
+   "disc_n": 391,
+   "val_wr": 58.15,
+   "val_n": 184,
+   "hold_wr": 58.14,
+   "hold_n": 215,
+   "hold_z": 2.38
+  },
+  {
+   "id": "ml_net_1m_top5|all|3m|XAGUSD",
+   "disc_wr": 59.08,
+   "disc_n": 672,
+   "val_wr": 58.26,
+   "val_n": 357,
+   "hold_wr": 57.73,
+   "hold_n": 343,
+   "hold_z": 2.56
+  },
+  {
+   "id": "close_at_edge~inv|vol_lo|2m|UVXY",
+   "disc_wr": 59.77,
+   "disc_n": 880,
+   "val_wr": 61.07,
+   "val_n": 506,
+   "hold_wr": 57.52,
+   "hold_n": 339,
+   "hold_z": 2.06
+  },
+  {
+   "id": "mom_2~inv|adx_hi|3m|QID",
+   "disc_wr": 57.84,
+   "disc_n": 555,
+   "val_wr": 58.45,
+   "val_n": 219,
+   "hold_wr": 56.72,
+   "hold_n": 335,
+   "hold_z": 2.46
+  },
+  {
+   "id": "rsi14_x50~inv|all|3m|QID",
+   "disc_wr": 60.4,
+   "disc_n": 495,
+   "val_wr": 68.04,
+   "val_n": 194,
+   "hold_wr": 56.45,
+   "hold_n": 287,
+   "hold_z": 2.08
+  },
+  {
+   "id": "ml_logit_1m_top20|vol_lo|1m|FESX",
+   "disc_wr": 58.06,
+   "disc_n": 3767,
+   "val_wr": 60.29,
+   "val_n": 1841,
+   "hold_wr": 56.22,
+   "hold_n": 1649,
+   "hold_z": 3.82
+  },
+  {
+   "id": "close_at_edge~inv|vol_lo|1m|UVXY",
+   "disc_wr": 57.38,
+   "disc_n": 1105,
+   "val_wr": 60.06,
+   "val_n": 616,
+   "hold_wr": 56.17,
+   "hold_n": 413,
+   "hold_z": 2.2
+  },
+  {
+   "id": "ml_net_1m_top20|vol_lo|2m|FESX",
+   "disc_wr": 57.02,
+   "disc_n": 2855,
+   "val_wr": 56.81,
+   "val_n": 1373,
+   "hold_wr": 56.07,
+   "hold_n": 1286,
+   "hold_z": 4.28
+  },
+  {
+   "id": "ml_logit_1m_top1|vol_lo|3m|ALL",
+   "disc_wr": 55.8,
+   "disc_n": 1371,
+   "val_wr": 58.98,
+   "val_n": 841,
+   "hold_wr": 57.14,
+   "hold_n": 427,
+   "hold_z": 2.27
+  },
+  {
+   "id": "ml_logit_1m_top20|vol_lo|2m|FESX",
+   "disc_wr": 56.38,
+   "disc_n": 3418,
+   "val_wr": 56.9,
+   "val_n": 1731,
+   "hold_wr": 55.71,
+   "hold_n": 1470,
+   "hold_z": 3.51
+  }
+ ]
+}

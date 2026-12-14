@@ -1,0 +1,341 @@
+{
+ "generated_utc": "2026-12-13 08:18:12",
+ "bars_to_utc": "2026-12-13 08:15",
+ "paper_from_utc": "2026-12-03 00:00",
+ "payout_log_from_utc": "2026-12-06 02:36",
+ "books": {
+  "Bitcoin (new list)": {
+   "tickets": 118,
+   "wins": 62,
+   "losses": 56,
+   "wr": 52.5,
+   "dollars": -6.4,
+   "dropped_for_payout": 5,
+   "minutes_without_payout_log": 40
+  },
+  "ETH (live list)": {
+   "tickets": 162,
+   "wins": 96,
+   "losses": 66,
+   "wr": 59.3,
+   "dollars": 10.8,
+   "dropped_for_payout": 0,
+   "minutes_without_payout_log": 54
+  },
+  "ETH + Bitcoin": {
+   "tickets": 280,
+   "wins": 158,
+   "losses": 122,
+   "wr": 56.4,
+   "dollars": 4.4,
+   "dropped_for_payout": 5,
+   "minutes_without_payout_log": 94
+  }
+ },
+ "paper_vs_account": {
+  "ETH": {
+   "account": [
+    98,
+    65,
+    32
+   ],
+   "paper": [
+    140,
+    84,
+    56
+   ],
+   "same_rule_same_minute": 70,
+   "paper_only_reasons": {
+    "journal: refused": 54,
+    "runner off or reconnecting": 14,
+    "journal: unknown": 2
+   },
+   "missed": {
+    "down": [
+     14,
+     -3.2
+    ],
+    "refused": [
+     54,
+     5.4
+    ]
+   }
+  },
+  "Bitcoin": {
+   "account": [
+    40,
+    22,
+    17
+   ],
+   "paper": [
+    51,
+    31,
+    20
+   ],
+   "same_rule_same_minute": 40,
+   "paper_only_reasons": {
+    "runner off or reconnecting": 9,
+    "journal: refused": 2
+   },
+   "missed": {
+    "down": [
+     9,
+     -1.7999999999999996
+    ],
+    "refused": [
+     2,
+     1.6
+    ]
+   }
+  }
+ },
+ "by_day_ist": {
+  "03 Dec": {
+   "Bitcoin (new list)": [
+    4,
+    4,
+    3.2
+   ],
+   "ETH (live list)": [
+    6,
+    2,
+    -2.4
+   ],
+   "ETH + Bitcoin": [
+    10,
+    6,
+    0.8
+   ]
+  },
+  "04 Dec": {
+   "Bitcoin (new list)": [
+    4,
+    2,
+    -0.4
+   ],
+   "ETH (live list)": [
+    10,
+    6,
+    0.8
+   ],
+   "ETH + Bitcoin": [
+    14,
+    8,
+    0.4
+   ]
+  },
+  "05 Dec": {
+   "Bitcoin (new list)": [
+    4,
+    2,
+    -0.4
+   ],
+   "ETH (live list)": [
+    6,
+    4,
+    1.2
+   ],
+   "ETH + Bitcoin": [
+    10,
+    6,
+    0.8
+   ]
+  },
+  "06 Dec": {
+   "Bitcoin (new list)": [
+    24,
+    7,
+    -11.4
+   ],
+   "ETH (live list)": [
+    26,
+    16,
+    2.8
+   ],
+   "ETH + Bitcoin": [
+    50,
+    23,
+    -8.6
+   ],
+   "ETH (account)": [
+    21,
+    13,
+    2.4
+   ]
+  },
+  "07 Dec": {
+   "Bitcoin (new list)": [
+    17,
+    10,
+    1.0
+   ],
+   "ETH (live list)": [
+    16,
+    12,
+    5.6
+   ],
+   "ETH + Bitcoin": [
+    33,
+    22,
+    6.6
+   ],
+   "ETH (account)": [
+    15,
+    13,
+    8.4
+   ]
+  },
+  "08 Dec": {
+   "Bitcoin (new list)": [
+    6,
+    2,
+    -2.4
+   ],
+   "ETH (live list)": [
+    6,
+    2,
+    -2.4
+   ],
+   "ETH + Bitcoin": [
+    12,
+    4,
+    -4.8
+   ],
+   "ETH (account)": [
+    6,
+    2,
+    -2.4
+   ]
+  },
+  "09 Dec": {
+   "Bitcoin (new list)": [
+    8,
+    4,
+    -0.8
+   ],
+   "ETH (live list)": [
+    17,
+    11,
+    2.8
+   ],
+   "ETH + Bitcoin": [
+    25,
+    15,
+    2.0
+   ],
+   "ETH (account)": [
+    15,
+    9,
+    1.2
+   ]
+  },
+  "10 Dec": {
+   "Bitcoin (new list)": [
+    2,
+    2,
+    1.6
+   ],
+   "ETH (live list)": [
+    8,
+    4,
+    -0.8
+   ],
+   "ETH + Bitcoin": [
+    10,
+    6,
+    0.8
+   ],
+   "ETH (account)": [
+    6,
+    1,
+    -4.2
+   ],
+   "Bitcoin (account)": [
+    2,
+    2,
+    1.6
+   ]
+  },
+  "11 Dec": {
+   "Bitcoin (new list)": [
+    10,
+    5,
+    -1.0
+   ],
+   "ETH (live list)": [
+    14,
+    7,
+    -1.4
+   ],
+   "ETH + Bitcoin": [
+    24,
+    12,
+    -2.4
+   ],
+   "ETH (account)": [
+    10,
+    8,
+    4.4
+   ],
+   "Bitcoin (account)": [
+    6,
+    4,
+    1.2
+   ]
+  },
+  "12 Dec": {
+   "Bitcoin (new list)": [
+    19,
+    15,
+    8.0
+   ],
+   "ETH (live list)": [
+    29,
+    18,
+    3.4
+   ],
+   "ETH + Bitcoin": [
+    48,
+    33,
+    11.4
+   ],
+   "ETH (account)": [
+    17,
+    15,
+    11.0
+   ],
+   "Bitcoin (account)": [
+    19,
+    13,
+    5.4
+   ]
+  },
+  "13 Dec": {
+   "Bitcoin (new list)": [
+    20,
+    9,
+    -3.8
+   ],
+   "ETH (live list)": [
+    24,
+    14,
+    1.2
+   ],
+   "ETH + Bitcoin": [
+    44,
+    23,
+    -2.6
+   ],
+   "ETH (account)": [
+    8,
+    4,
+    -0.8
+   ],
+   "Bitcoin (account)": [
+    13,
+    3,
+    -7.6
+   ]
+  }
+ }
+}

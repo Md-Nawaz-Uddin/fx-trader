@@ -1,0 +1,495 @@
+{
+ "generated_utc": "2026-12-09 07:27:50",
+ "pairs": [
+  "EURUSD",
+  "EURGBP"
+ ],
+ "data": {
+  "EURUSD": {
+   "2019": {
+    "bars": 185712,
+    "days": 258,
+    "bars_per_day": 720,
+    "stored_bars": 368045
+   },
+   "2020": {
+    "bars": 186414,
+    "days": 259,
+    "bars_per_day": 720,
+    "stored_bars": 369355
+   },
+   "2021": {
+    "bars": 187197,
+    "days": 260,
+    "bars_per_day": 720,
+    "stored_bars": 370560
+   },
+   "2022": {
+    "bars": 186480,
+    "days": 259,
+    "bars_per_day": 720,
+    "stored_bars": 371154
+   },
+   "2023": {
+    "bars": 186074,
+    "days": 259,
+    "bars_per_day": 718,
+    "stored_bars": 301952
+   },
+   "2024": {
+    "bars": 187186,
+    "days": 260,
+    "bars_per_day": 720,
+    "stored_bars": 201466
+   },
+   "2025": {
+    "bars": 184974,
+    "days": 258,
+    "bars_per_day": 717,
+    "stored_bars": 184974
+   },
+   "2026": {
+    "bars": 174994,
+    "days": 244,
+    "bars_per_day": 717,
+    "stored_bars": 174994
+   }
+  },
+  "EURGBP": {
+   "2019": {
+    "bars": 185732,
+    "days": 258,
+    "bars_per_day": 720,
+    "stored_bars": 367864
+   },
+   "2020": {
+    "bars": 186414,
+    "days": 259,
+    "bars_per_day": 720,
+    "stored_bars": 369355
+   },
+   "2021": {
+    "bars": 187200,
+    "days": 260,
+    "bars_per_day": 720,
+    "stored_bars": 370564
+   },
+   "2022": {
+    "bars": 186480,
+    "days": 259,
+    "bars_per_day": 720,
+    "stored_bars": 371081
+   },
+   "2023": {
+    "bars": 186074,
+    "days": 259,
+    "bars_per_day": 718,
+    "stored_bars": 371775
+   },
+   "2024": {
+    "bars": 187185,
+    "days": 260,
+    "bars_per_day": 720,
+    "stored_bars": 221010
+   },
+   "2025": {
+    "bars": 184975,
+    "days": 258,
+    "bars_per_day": 717,
+    "stored_bars": 184975
+   },
+   "2026": {
+    "bars": 174994,
+    "days": 244,
+    "bars_per_day": 717,
+    "stored_bars": 174994
+   }
+  }
+ },
+ "replica_matches_recorded": true,
+ "prod": {
+  "2019": {
+   "n": 1302,
+   "wr": 62.44,
+   "per_day": 5.05,
+   "usd_day": 0.626,
+   "days": 258,
+   "wins": 813,
+   "lo": 59.26,
+   "hi": 65.63,
+   "worst_day": -5.4,
+   "drawdown": 20.0
+  },
+  "2020": {
+   "n": 973,
+   "wr": 59.2,
+   "per_day": 3.76,
+   "usd_day": 0.246,
+   "days": 259,
+   "wins": 576,
+   "lo": 55.39,
+   "hi": 63.0,
+   "worst_day": -6.8,
+   "drawdown": 24.4
+  },
+  "2021": {
+   "n": 865,
+   "wr": 57.8,
+   "per_day": 3.33,
+   "usd_day": 0.135,
+   "days": 260,
+   "wins": 500,
+   "lo": 53.35,
+   "hi": 62.26,
+   "worst_day": -7.4,
+   "drawdown": 16.8
+  },
+  "2022": {
+   "n": 863,
+   "wr": 50.98,
+   "per_day": 3.33,
+   "usd_day": -0.274,
+   "days": 259,
+   "wins": 440,
+   "lo": 46.83,
+   "hi": 55.14,
+   "worst_day": -8.2,
+   "drawdown": 81.8
+  },
+  "2023": {
+   "n": 819,
+   "wr": 59.46,
+   "per_day": 3.16,
+   "usd_day": 0.222,
+   "days": 259,
+   "wins": 487,
+   "lo": 55.02,
+   "hi": 63.91,
+   "worst_day": -8.0,
+   "drawdown": 22.0
+  },
+  "2024 to 18 Jun": {
+   "n": 382,
+   "wr": 53.4,
+   "per_day": 3.16,
+   "usd_day": -0.122,
+   "days": 121,
+   "wins": 204,
+   "lo": 47.9,
+   "hi": 58.9,
+   "worst_day": -4.6,
+   "drawdown": 24.2
+  },
+  "ALL UNSEEN YEARS": {
+   "n": 5204,
+   "wr": 58.03,
+   "per_day": 3.68,
+   "usd_day": 0.164,
+   "days": 1416,
+   "wins": 3020,
+   "lo": 56.33,
+   "hi": 59.73,
+   "worst_day": -8.2,
+   "drawdown": 83.4
+  },
+  "19 Jun 2024\u201321 Jun 2026 (build)": {
+   "n": 1844,
+   "wr": 59.27,
+   "per_day": 3.56,
+   "usd_day": 0.238,
+   "days": 518,
+   "wins": 1093,
+   "lo": 56.33,
+   "hi": 62.22,
+   "worst_day": -10.4,
+   "drawdown": 24.8
+  },
+  "22 Jun\u20138 Dec 2026 (later)": {
+   "n": 413,
+   "wr": 60.29,
+   "per_day": 3.39,
+   "usd_day": 0.289,
+   "days": 122,
+   "wins": 249,
+   "lo": 54.58,
+   "hi": 66.0,
+   "worst_day": -5.4,
+   "drawdown": 22.6
+  },
+  "from 8 Dec 2026 (forward)": {
+   "n": 2,
+   "wr": 100.0,
+   "per_day": 1.0,
+   "usd_day": 0.8,
+   "days": 2,
+   "wins": 2,
+   "lo": 100.0,
+   "hi": 100.0,
+   "worst_day": 1.6,
+   "drawdown": 0.0
+  },
+  "unseen years, EURUSD": {
+   "n": 3157,
+   "wr": 56.6,
+   "per_day": 2.23,
+   "usd_day": 0.042,
+   "days": 1416,
+   "wins": 1787,
+   "lo": 54.41,
+   "hi": 58.8,
+   "worst_day": -8.4,
+   "drawdown": 80.6
+  },
+  "unseen years, EURGBP": {
+   "n": 2047,
+   "wr": 60.23,
+   "per_day": 1.45,
+   "usd_day": 0.122,
+   "days": 1416,
+   "wins": 1233,
+   "lo": 57.58,
+   "hi": 62.89,
+   "worst_day": -5.0,
+   "drawdown": 20.6
+  }
+ },
+ "start180": {
+  "2019": {
+   "n": 1510,
+   "wr": 62.45,
+   "per_day": 5.85,
+   "usd_day": 0.726,
+   "days": 258,
+   "wins": 943,
+   "lo": 59.45,
+   "hi": 65.45,
+   "worst_day": -6.6,
+   "drawdown": 23.2
+  },
+  "2020": {
+   "n": 1264,
+   "wr": 58.07,
+   "per_day": 4.88,
+   "usd_day": 0.221,
+   "days": 259,
+   "wins": 734,
+   "lo": 54.88,
+   "hi": 61.26,
+   "worst_day": -6.4,
+   "drawdown": 31.2
+  },
+  "2021": {
+   "n": 1096,
+   "wr": 56.66,
+   "per_day": 4.22,
+   "usd_day": 0.084,
+   "days": 260,
+   "wins": 621,
+   "lo": 52.68,
+   "hi": 60.64,
+   "worst_day": -8.0,
+   "drawdown": 25.4
+  },
+  "2022": {
+   "n": 1070,
+   "wr": 52.43,
+   "per_day": 4.13,
+   "usd_day": -0.232,
+   "days": 259,
+   "wins": 561,
+   "lo": 48.78,
+   "hi": 56.08,
+   "worst_day": -8.2,
+   "drawdown": 73.8
+  },
+  "2023": {
+   "n": 991,
+   "wr": 58.22,
+   "per_day": 3.83,
+   "usd_day": 0.184,
+   "days": 259,
+   "wins": 577,
+   "lo": 54.09,
+   "hi": 62.35,
+   "worst_day": -8.0,
+   "drawdown": 23.0
+  },
+  "2024 to 18 Jun": {
+   "n": 489,
+   "wr": 51.53,
+   "per_day": 4.04,
+   "usd_day": -0.293,
+   "days": 121,
+   "wins": 252,
+   "lo": 46.44,
+   "hi": 56.62,
+   "worst_day": -6.4,
+   "drawdown": 42.0
+  },
+  "ALL UNSEEN YEARS": {
+   "n": 6420,
+   "wr": 57.45,
+   "per_day": 4.53,
+   "usd_day": 0.154,
+   "days": 1416,
+   "wins": 3688,
+   "lo": 55.92,
+   "hi": 58.97,
+   "worst_day": -8.2,
+   "drawdown": 81.2
+  },
+  "19 Jun 2024\u201321 Jun 2026 (build)": {
+   "n": 2141,
+   "wr": 58.99,
+   "per_day": 4.13,
+   "usd_day": 0.256,
+   "days": 518,
+   "wins": 1263,
+   "lo": 56.18,
+   "hi": 61.81,
+   "worst_day": -12.4,
+   "drawdown": 28.4
+  },
+  "22 Jun\u20138 Dec 2026 (later)": {
+   "n": 520,
+   "wr": 60.77,
+   "per_day": 4.26,
+   "usd_day": 0.4,
+   "days": 122,
+   "wins": 316,
+   "lo": 55.44,
+   "hi": 66.1,
+   "worst_day": -5.4,
+   "drawdown": 15.8
+  },
+  "from 8 Dec 2026 (forward)": {
+   "n": 2,
+   "wr": 100.0,
+   "per_day": 1.0,
+   "usd_day": 0.8,
+   "days": 2,
+   "wins": 2,
+   "lo": 100.0,
+   "hi": 100.0,
+   "worst_day": 1.6,
+   "drawdown": 0.0
+  }
+ },
+ "start180_early": {
+  "2019": {
+   "n": 208,
+   "wr": 62.5,
+   "per_day": 0.81,
+   "usd_day": 0.101,
+   "days": 258,
+   "wins": 130,
+   "lo": 54.08,
+   "hi": 70.92,
+   "worst_day": -4.2,
+   "drawdown": 10.0
+  },
+  "2020": {
+   "n": 293,
+   "wr": 54.27,
+   "per_day": 1.13,
+   "usd_day": -0.026,
+   "days": 259,
+   "wins": 159,
+   "lo": 47.21,
+   "hi": 61.32,
+   "worst_day": -5.4,
+   "drawdown": 26.4
+  },
+  "2021": {
+   "n": 231,
+   "wr": 52.38,
+   "per_day": 0.89,
+   "usd_day": -0.051,
+   "days": 260,
+   "wins": 121,
+   "lo": 44.49,
+   "hi": 60.27,
+   "worst_day": -5.2,
+   "drawdown": 18.2
+  },
+  "2022": {
+   "n": 207,
+   "wr": 58.45,
+   "per_day": 0.8,
+   "usd_day": 0.042,
+   "days": 259,
+   "wins": 121,
+   "lo": 49.5,
+   "hi": 67.41,
+   "worst_day": -4.6,
+   "drawdown": 15.4
+  },
+  "2023": {
+   "n": 175,
+   "wr": 52.0,
+   "per_day": 0.68,
+   "usd_day": -0.043,
+   "days": 259,
+   "wins": 91,
+   "lo": 42.41,
+   "hi": 61.59,
+   "worst_day": -4.0,
+   "drawdown": 17.2
+  },
+  "2024 to 18 Jun": {
+   "n": 109,
+   "wr": 45.87,
+   "per_day": 0.9,
+   "usd_day": -0.157,
+   "days": 121,
+   "wins": 50,
+   "lo": 34.18,
+   "hi": 57.56,
+   "worst_day": -4.0,
+   "drawdown": 23.8
+  },
+  "ALL UNSEEN YEARS": {
+   "n": 1223,
+   "wr": 54.95,
+   "per_day": 0.86,
+   "usd_day": -0.009,
+   "days": 1416,
+   "wins": 672,
+   "lo": 51.41,
+   "hi": 58.48,
+   "worst_day": -5.4,
+   "drawdown": 50.4
+  },
+  "19 Jun 2024\u201321 Jun 2026 (build)": {
+   "n": 305,
+   "wr": 58.03,
+   "per_day": 0.59,
+   "usd_day": 0.026,
+   "days": 518,
+   "wins": 177,
+   "lo": 49.9,
+   "hi": 66.17,
+   "worst_day": -5.4,
+   "drawdown": 21.4
+  },
+  "22 Jun\u20138 Dec 2026 (later)": {
+   "n": 112,
+   "wr": 61.61,
+   "per_day": 0.92,
+   "usd_day": 0.1,
+   "days": 122,
+   "wins": 69,
+   "lo": 48.81,
+   "hi": 74.4,
+   "worst_day": -4.0,
+   "drawdown": 10.0
+  },
+  "from 8 Dec 2026 (forward)": {
+   "n": 0,
+   "wr": null,
+   "per_day": 0.0,
+   "usd_day": 0.0,
+   "days": 2
+  }
+ }
+}

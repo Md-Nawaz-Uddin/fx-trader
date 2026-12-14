@@ -1,0 +1,192 @@
+{
+ "generated_utc": "2026-12-04 17:20:25",
+ "market": "crypto",
+ "bar_seconds": 60,
+ "payout_pct": 80.0,
+ "breakeven_pct": 55.56,
+ "frozen_at_utc": "2026-12-02 15:11",
+ "data_to_utc": "2026-12-04 17:16",
+ "window": "forward (after the freeze)",
+ "data_from_utc": "2025-10-08 00:00",
+ "lab_data_from_utc": "2026-05-16 00:00",
+ "forward_blocks": 2,
+ "all_rules_by_month": {
+  "2026-12": {
+   "trades": 374,
+   "wr": 53.21
+  }
+ },
+ "all_rules_by_day": {
+  "days": 2,
+  "tickets_per_day_median": 187,
+  "wr_p10_median_p90": [
+   50.0,
+   57.2,
+   64.5
+  ],
+  "share_days_below_50": 0.5,
+  "share_days_below_breakeven": 0.5,
+  "each_day": {
+   "2026-12-03": "48.1%/270",
+   "2026-12-04": "66.3%/104"
+  }
+ },
+ "rules": [
+  {
+   "id": "ml_bins_1m_top1|all|5m|ETHUSD",
+   "lab": "60.8 / 60.5 / 64.5",
+   "forward_n": 10,
+   "forward_wins": 6,
+   "forward_wr": 60.0,
+   "forward_wr_tie_is_loss": 60.0,
+   "forward_lower_adj": 24.25,
+   "forward_z": 0.63,
+   "forward_days": 2,
+   "ev_per_1": 0.08,
+   "status": "collecting"
+  },
+  {
+   "id": "ml_net_5m_top5|adx_hi|10m|ETHUSD",
+   "lab": "60.5 / 61.5 / 60.5",
+   "forward_n": 24,
+   "forward_wins": 12,
+   "forward_wr": 50.0,
+   "forward_wr_tie_is_loss": 50.0,
+   "forward_lower_adj": 26.29,
+   "forward_z": 0.0,
+   "forward_days": 2,
+   "ev_per_1": -0.1,
+   "status": "collecting"
+  },
+  {
+   "id": "ml_logit_5m_top5|adx_hi|10m|ETHUSD",
+   "lab": "60.5 / 62.9 / 60.9",
+   "forward_n": 19,
+   "forward_wins": 12,
+   "forward_wr": 63.16,
+   "forward_wr_tie_is_loss": 63.16,
+   "forward_lower_adj": 34.4,
+   "forward_z": 1.15,
+   "forward_days": 2,
+   "ev_per_1": 0.1368,
+   "status": "collecting"
+  },
+  {
+   "id": "ml_logit_10m_top5|all|15m|ETHUSD",
+   "lab": "60.4 / 60.5 / 61.0",
+   "forward_n": 20,
+   "forward_wins": 12,
+   "forward_wr": 60.0,
+   "forward_wr_tie_is_loss": 60.0,
+   "forward_lower_adj": 32.39,
+   "forward_z": 0.89,
+   "forward_days": 2,
+   "ev_per_1": 0.08,
+   "status": "collecting"
+  },
+  {
+   "id": "donch_break_240~inv|vol_hi|15m|ETHUSD",
+   "lab": "60.0 / 61.5 / 63.8",
+   "forward_n": 13,
+   "forward_wins": 6,
+   "forward_wr": 46.15,
+   "forward_wr_tie_is_loss": 46.15,
+   "forward_lower_adj": 18.03,
+   "forward_z": -0.28,
+   "forward_days": 2,
+   "ev_per_1": -0.1692,
+   "status": "collecting"
+  },
+  {
+   "id": "ml_bins_5m_top5|vol_hi|5m|ETHUSD",
+   "lab": "60.1 / 60.3 / 59.9",
+   "forward_n": 22,
+   "forward_wins": 10,
+   "forward_wr": 45.45,
+   "forward_wr_tie_is_loss": 45.45,
+   "forward_lower_adj": 22.11,
+   "forward_z": -0.43,
+   "forward_days": 2,
+   "ev_per_1": -0.1818,
+   "status": "collecting"
+  },
+  {
+   "id": "ml_logit_10m_top5|weekday|15m|ALL",
+   "lab": "58.5 / 58.8 / 59.9",
+   "forward_n": 52,
+   "forward_wins": 31,
+   "forward_wr": 59.62,
+   "forward_wr_tie_is_loss": 59.62,
+   "forward_lower_adj": 40.64,
+   "forward_z": 1.31,
+   "forward_days": 2,
+   "ev_per_1": 0.0731,
+   "status": "collecting"
+  },
+  {
+   "id": "z120_snap3.0|all|10m|ALL",
+   "lab": "58.4 / 58.3 / 59.2",
+   "forward_n": 46,
+   "forward_wins": 23,
+   "forward_wr": 50.0,
+   "forward_wr_tie_is_loss": 50.0,
+   "forward_lower_adj": 31.87,
+   "forward_z": 0.0,
+   "forward_days": 2,
+   "ev_per_1": -0.1,
+   "status": "collecting"
+  },
+  {
+   "id": "ml_logit_1m_top1|all|10m|ALL",
+   "lab": "58.1 / 59.7 / 60.7",
+   "forward_n": 34,
+   "forward_wins": 18,
+   "forward_wr": 52.94,
+   "forward_wr_tie_is_loss": 52.94,
+   "forward_lower_adj": 31.86,
+   "forward_z": 0.34,
+   "forward_days": 2,
+   "ev_per_1": -0.0471,
+   "status": "collecting"
+  },
+  {
+   "id": "donch_break_240~inv|vol_hi|5m|ALL",
+   "lab": "58.2 / 58.1 / 58.0",
+   "forward_n": 61,
+   "forward_wins": 28,
+   "forward_wr": 45.9,
+   "forward_wr_tie_is_loss": 45.9,
+   "forward_lower_adj": 30.37,
+   "forward_z": -0.64,
+   "forward_days": 2,
+   "ev_per_1": -0.1738,
+   "status": "collecting"
+  },
+  {
+   "id": "z120_snap3.0|vol_hi|5m|ALL",
+   "lab": "60.2 / 58.0 / 58.4",
+   "forward_n": 54,
+   "forward_wins": 29,
+   "forward_wr": 53.7,
+   "forward_wr_tie_is_loss": 53.7,
+   "forward_lower_adj": 36.43,
+   "forward_z": 0.54,
+   "forward_days": 2,
+   "ev_per_1": -0.0333,
+   "status": "collecting"
+  },
+  {
+   "id": "ml_net_5m_top5|adx_hi|5m|Bitcoin",
+   "lab": "57.5 / 58.9 / 58.6",
+   "forward_n": 19,
+   "forward_wins": 12,
+   "forward_wr": 63.16,
+   "forward_wr_tie_is_loss": 63.16,
+   "forward_lower_adj": 34.4,
+   "forward_z": 1.15,
+   "forward_days": 2,
+   "ev_per_1": 0.1368,
+   "status": "collecting"
+  }
+ ]
+}

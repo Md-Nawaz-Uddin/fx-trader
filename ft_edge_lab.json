@@ -1,0 +1,715 @@
+{
+  "generated_at": "2026-08-15 02:01:03",
+  "setup_id": "ft_flow",
+  "pair_hours": 726.03,
+  "rate_per_pair_hour": 1.432,
+  "hunter_hint_per_clock_hour": 5.73,
+  "note": "rate_per_pair_hour is all-pair scan density. Live hunter sits on one pair and hops to near-ready, so clock-hour pace is higher; ft_session_sim is the live-traffic number. 70% WR is not claimed \u2014 see overall vs breakeven 54.1%.",
+  "overall": {
+    "n": 1040,
+    "wins": 514,
+    "losses": 526,
+    "wr_pct": 49.42,
+    "wilson90_lower_pct": 46.88,
+    "expectancy_per_1": -0.0857,
+    "above_breakeven": false
+  },
+  "by_side": {
+    "DOWN": {
+      "n": 546,
+      "wins": 270,
+      "losses": 276,
+      "wr_pct": 49.45,
+      "wilson90_lower_pct": 45.94,
+      "expectancy_per_1": -0.0852,
+      "above_breakeven": false
+    },
+    "UP": {
+      "n": 494,
+      "wins": 244,
+      "losses": 250,
+      "wr_pct": 49.39,
+      "wilson90_lower_pct": 45.71,
+      "expectancy_per_1": -0.0862,
+      "above_breakeven": false
+    }
+  },
+  "by_pair": {
+    "CADCHF": {
+      "n": 58,
+      "wins": 27,
+      "losses": 31,
+      "wr_pct": 46.55,
+      "wilson90_lower_pct": 36.17,
+      "expectancy_per_1": -0.1388,
+      "above_breakeven": false
+    },
+    "EURCAD": {
+      "n": 57,
+      "wins": 29,
+      "losses": 28,
+      "wr_pct": 50.88,
+      "wilson90_lower_pct": 40.19,
+      "expectancy_per_1": -0.0588,
+      "above_breakeven": false
+    },
+    "EURAUD": {
+      "n": 48,
+      "wins": 22,
+      "losses": 26,
+      "wr_pct": 45.83,
+      "wilson90_lower_pct": 34.54,
+      "expectancy_per_1": -0.1521,
+      "above_breakeven": false
+    },
+    "GBPCHF": {
+      "n": 48,
+      "wins": 15,
+      "losses": 33,
+      "wr_pct": 31.25,
+      "wilson90_lower_pct": 21.5,
+      "expectancy_per_1": -0.4219,
+      "above_breakeven": false
+    },
+    "GBPAUD": {
+      "n": 45,
+      "wins": 19,
+      "losses": 26,
+      "wr_pct": 42.22,
+      "wilson90_lower_pct": 30.89,
+      "expectancy_per_1": -0.2189,
+      "above_breakeven": false
+    },
+    "AUDCHF": {
+      "n": 44,
+      "wins": 23,
+      "losses": 21,
+      "wr_pct": 52.27,
+      "wilson90_lower_pct": 40.12,
+      "expectancy_per_1": -0.033,
+      "above_breakeven": false
+    },
+    "EURNZD": {
+      "n": 44,
+      "wins": 25,
+      "losses": 19,
+      "wr_pct": 56.82,
+      "wilson90_lower_pct": 44.49,
+      "expectancy_per_1": 0.0511,
+      "above_breakeven": true
+    },
+    "NZDUSD": {
+      "n": 44,
+      "wins": 15,
+      "losses": 29,
+      "wr_pct": 34.09,
+      "wilson90_lower_pct": 23.57,
+      "expectancy_per_1": -0.3693,
+      "above_breakeven": false
+    },
+    "EURGBP": {
+      "n": 43,
+      "wins": 21,
+      "losses": 22,
+      "wr_pct": 48.84,
+      "wilson90_lower_pct": 36.74,
+      "expectancy_per_1": -0.0965,
+      "above_breakeven": false
+    },
+    "AUDUSD": {
+      "n": 42,
+      "wins": 18,
+      "losses": 24,
+      "wr_pct": 42.86,
+      "wilson90_lower_pct": 31.11,
+      "expectancy_per_1": -0.2071,
+      "above_breakeven": false
+    },
+    "CHFJPY": {
+      "n": 41,
+      "wins": 29,
+      "losses": 12,
+      "wr_pct": 70.73,
+      "wilson90_lower_pct": 58.05,
+      "expectancy_per_1": 0.3085,
+      "above_breakeven": true
+    },
+    "GBPNZD": {
+      "n": 40,
+      "wins": 19,
+      "losses": 21,
+      "wr_pct": 47.5,
+      "wilson90_lower_pct": 35.09,
+      "expectancy_per_1": -0.1213,
+      "above_breakeven": false
+    },
+    "CADJPY": {
+      "n": 39,
+      "wins": 22,
+      "losses": 17,
+      "wr_pct": 56.41,
+      "wilson90_lower_pct": 43.36,
+      "expectancy_per_1": 0.0436,
+      "above_breakeven": true
+    },
+    "NZDCHF": {
+      "n": 39,
+      "wins": 20,
+      "losses": 19,
+      "wr_pct": 51.28,
+      "wilson90_lower_pct": 38.47,
+      "expectancy_per_1": -0.0513,
+      "above_breakeven": false
+    },
+    "NZDJPY": {
+      "n": 39,
+      "wins": 19,
+      "losses": 20,
+      "wr_pct": 48.72,
+      "wilson90_lower_pct": 36.07,
+      "expectancy_per_1": -0.0987,
+      "above_breakeven": false
+    },
+    "AUDJPY": {
+      "n": 37,
+      "wins": 19,
+      "losses": 18,
+      "wr_pct": 51.35,
+      "wilson90_lower_pct": 38.21,
+      "expectancy_per_1": -0.05,
+      "above_breakeven": false
+    },
+    "EURCHF": {
+      "n": 37,
+      "wins": 21,
+      "losses": 16,
+      "wr_pct": 56.76,
+      "wilson90_lower_pct": 43.35,
+      "expectancy_per_1": 0.05,
+      "above_breakeven": true
+    },
+    "GBPCAD": {
+      "n": 37,
+      "wins": 16,
+      "losses": 21,
+      "wr_pct": 43.24,
+      "wilson90_lower_pct": 30.76,
+      "expectancy_per_1": -0.2,
+      "above_breakeven": false
+    },
+    "USDJPY": {
+      "n": 36,
+      "wins": 16,
+      "losses": 20,
+      "wr_pct": 44.44,
+      "wilson90_lower_pct": 31.69,
+      "expectancy_per_1": -0.1778,
+      "above_breakeven": false
+    },
+    "AUDCAD": {
+      "n": 35,
+      "wins": 14,
+      "losses": 21,
+      "wr_pct": 40.0,
+      "wilson90_lower_pct": 27.57,
+      "expectancy_per_1": -0.26,
+      "above_breakeven": false
+    },
+    "USDCAD": {
+      "n": 35,
+      "wins": 15,
+      "losses": 20,
+      "wr_pct": 42.86,
+      "wilson90_lower_pct": 30.1,
+      "expectancy_per_1": -0.2071,
+      "above_breakeven": false
+    },
+    "EURJPY": {
+      "n": 34,
+      "wins": 20,
+      "losses": 14,
+      "wr_pct": 58.82,
+      "wilson90_lower_pct": 44.79,
+      "expectancy_per_1": 0.0882,
+      "above_breakeven": true
+    },
+    "GBPJPY": {
+      "n": 33,
+      "wins": 19,
+      "losses": 14,
+      "wr_pct": 57.58,
+      "wilson90_lower_pct": 43.38,
+      "expectancy_per_1": 0.0652,
+      "above_breakeven": true
+    },
+    "USDCHF": {
+      "n": 32,
+      "wins": 17,
+      "losses": 15,
+      "wr_pct": 53.12,
+      "wilson90_lower_pct": 38.94,
+      "expectancy_per_1": -0.0172,
+      "above_breakeven": false
+    },
+    "GBPUSD": {
+      "n": 29,
+      "wins": 19,
+      "losses": 10,
+      "wr_pct": 65.52,
+      "wilson90_lower_pct": 50.24,
+      "expectancy_per_1": 0.2121,
+      "above_breakeven": true
+    },
+    "EURUSD": {
+      "n": 24,
+      "wins": 15,
+      "losses": 9,
+      "wr_pct": 62.5,
+      "wilson90_lower_pct": 45.77,
+      "expectancy_per_1": 0.1562,
+      "above_breakeven": true
+    }
+  },
+  "phases": {
+    "train": {
+      "n": 407,
+      "wins": 189,
+      "losses": 218,
+      "wr_pct": 46.44,
+      "wilson90_lower_pct": 42.41,
+      "expectancy_per_1": -0.1409,
+      "above_breakeven": false
+    },
+    "test": {
+      "n": 141,
+      "wins": 73,
+      "losses": 68,
+      "wr_pct": 51.77,
+      "wilson90_lower_pct": 44.88,
+      "expectancy_per_1": -0.0422,
+      "above_breakeven": false
+    },
+    "validation": {
+      "n": 50,
+      "wins": 30,
+      "losses": 20,
+      "wr_pct": 60.0,
+      "wilson90_lower_pct": 48.37,
+      "expectancy_per_1": 0.11,
+      "above_breakeven": true
+    }
+  },
+  "split": {
+    "train_end": "2026-08-10 10:44:00+00:00",
+    "validation_end": "2026-08-10 17:48:00+00:00"
+  },
+  "target_min_per_hour": 1.5,
+  "target_max_per_hour": 6.0,
+  "breakeven_wr_pct": 54.05,
+  "toxic_pairs_skipped": [
+    "AUDNZD",
+    "NZDCAD"
+  ],
+  "taps_sample": [
+    {
+      "ticker": "AUDCAD",
+      "ts": "2026-08-08 22:14:00+00:00",
+      "action": "DOWN",
+      "result": "win",
+      "adx": 46.26,
+      "change_pct": -0.001,
+      "htf5": "down",
+      "htf15": "down"
+    },
+    {
+      "ticker": "AUDCAD",
+      "ts": "2026-08-08 23:12:00+00:00",
+      "action": "DOWN",
+      "result": "loss",
+      "adx": 33.14,
+      "change_pct": -0.0038,
+      "htf5": "down",
+      "htf15": "down"
+    },
+    {
+      "ticker": "AUDCAD",
+      "ts": "2026-08-09 00:24:00+00:00",
+      "action": "UP",
+      "result": "loss",
+      "adx": 31.18,
+      "change_pct": 0.0086,
+      "htf5": "up",
+      "htf15": "down"
+    },
+    {
+      "ticker": "AUDCAD",
+      "ts": "2026-08-09 00:32:00+00:00",
+      "action": "UP",
+      "result": "win",
+      "adx": 35.85,
+      "change_pct": 0.0077,
+      "htf5": "up",
+      "htf15": "down"
+    },
+    {
+      "ticker": "AUDCAD",
+      "ts": "2026-08-09 01:12:00+00:00",
+      "action": "DOWN",
+      "result": "loss",
+      "adx": 41.31,
+      "change_pct": -0.0048,
+      "htf5": "down",
+      "htf15": "down"
+    },
+    {
+      "ticker": "AUDCAD",
+      "ts": "2026-08-09 02:39:00+00:00",
+      "action": "DOWN",
+      "result": "loss",
+      "adx": 39.02,
+      "change_pct": -0.0038,
+      "htf5": "down",
+      "htf15": "down"
+    },
+    {
+      "ticker": "AUDCAD",
+      "ts": "2026-08-09 03:19:00+00:00",
+      "action": "DOWN",
+      "result": "loss",
+      "adx": 42.9,
+      "change_pct": -0.0096,
+      "htf5": "down",
+      "htf15": "down"
+    },
+    {
+      "ticker": "AUDCAD",
+      "ts": "2026-08-09 03:25:00+00:00",
+      "action": "DOWN",
+      "result": "loss",
+      "adx": 43.14,
+      "change_pct": -0.0077,
+      "htf5": "down",
+      "htf15": "down"
+    },
+    {
+      "ticker": "AUDCAD",
+      "ts": "2026-08-09 05:32:00+00:00",
+      "action": "UP",
+      "result": "loss",
+      "adx": 41.73,
+      "change_pct": 0.0172,
+      "htf5": "up",
+      "htf15": "up"
+    },
+    {
+      "ticker": "AUDCAD",
+      "ts": "2026-08-09 06:10:00+00:00",
+      "action": "UP",
+      "result": "loss",
+      "adx": 36.58,
+      "change_pct": 0.0057,
+      "htf5": "up",
+      "htf15": "up"
+    },
+    {
+      "ticker": "AUDCAD",
+      "ts": "2026-08-10 07:54:00+00:00",
+      "action": "DOWN",
+      "result": "loss",
+      "adx": 47.57,
+      "change_pct": -0.0116,
+      "htf5": "down",
+      "htf15": "down"
+    },
+    {
+      "ticker": "AUDCAD",
+      "ts": "2026-08-10 08:17:00+00:00",
+      "action": "DOWN",
+      "result": "loss",
+      "adx": 34.01,
+      "change_pct": -0.0154,
+      "htf5": "down",
+      "htf15": "down"
+    },
+    {
+      "ticker": "AUDCAD",
+      "ts": "2026-08-10 09:20:00+00:00",
+      "action": "DOWN",
+      "result": "win",
+      "adx": 39.16,
+      "change_pct": -0.0029,
+      "htf5": "down",
+      "htf15": "down"
+    },
+    {
+      "ticker": "AUDCAD",
+      "ts": "2026-08-10 09:53:00+00:00",
+      "action": "DOWN",
+      "result": "loss",
+      "adx": 43.84,
+      "change_pct": -0.0087,
+      "htf5": "down",
+      "htf15": "down"
+    },
+    {
+      "ticker": "AUDCAD",
+      "ts": "2026-08-10 11:20:00+00:00",
+      "action": "UP",
+      "result": "win",
+      "adx": 38.08,
+      "change_pct": 0.0368,
+      "htf5": "up",
+      "htf15": "down"
+    },
+    {
+      "ticker": "AUDCAD",
+      "ts": "2026-08-10 11:40:00+00:00",
+      "action": "UP",
+      "result": "win",
+      "adx": 35.15,
+      "change_pct": 0.0039,
+      "htf5": "up",
+      "htf15": "down"
+    },
+    {
+      "ticker": "AUDCAD",
+      "ts": "2026-08-10 12:07:00+00:00",
+      "action": "UP",
+      "result": "win",
+      "adx": 30.11,
+      "change_pct": 0.0106,
+      "htf5": "up",
+      "htf15": "down"
+    },
+    {
+      "ticker": "AUDCAD",
+      "ts": "2026-08-10 12:46:00+00:00",
+      "action": "UP",
+      "result": "win",
+      "adx": 45.0,
+      "change_pct": 0.0184,
+      "htf5": "up",
+      "htf15": "up"
+    },
+    {
+      "ticker": "AUDCAD",
+      "ts": "2026-08-10 16:27:00+00:00",
+      "action": "DOWN",
+      "result": "win",
+      "adx": 45.55,
+      "change_pct": -0.0048,
+      "htf5": "down",
+      "htf15": "down"
+    },
+    {
+      "ticker": "AUDCAD",
+      "ts": "2026-08-10 16:49:00+00:00",
+      "action": "DOWN",
+      "result": "loss",
+      "adx": 43.75,
+      "change_pct": -0.0213,
+      "htf5": "down",
+      "htf15": "down"
+    },
+    {
+      "ticker": "AUDCAD",
+      "ts": "2026-08-10 16:55:00+00:00",
+      "action": "DOWN",
+      "result": "loss",
+      "adx": 38.96,
+      "change_pct": -0.0203,
+      "htf5": "down",
+      "htf15": "down"
+    },
+    {
+      "ticker": "AUDCAD",
+      "ts": "2026-08-10 17:04:00+00:00",
+      "action": "DOWN",
+      "result": "win",
+      "adx": 36.29,
+      "change_pct": -0.0019,
+      "htf5": "down",
+      "htf15": "down"
+    },
+    {
+      "ticker": "AUDCAD",
+      "ts": "2026-08-10 17:50:00+00:00",
+      "action": "DOWN",
+      "result": "win",
+      "adx": 41.17,
+      "change_pct": -0.0049,
+      "htf5": "down",
+      "htf15": "down"
+    },
+    {
+      "ticker": "AUDCAD",
+      "ts": "2026-08-10 18:00:00+00:00",
+      "action": "DOWN",
+      "result": "win",
+      "adx": 35.95,
+      "change_pct": -0.001,
+      "htf5": "down",
+      "htf15": "down"
+    },
+    {
+      "ticker": "AUDCAD",
+      "ts": "2026-08-10 18:15:00+00:00",
+      "action": "DOWN",
+      "result": "loss",
+      "adx": 32.92,
+      "change_pct": -0.0039,
+      "htf5": "down",
+      "htf15": "down"
+    },
+    {
+      "ticker": "AUDCAD",
+      "ts": "2026-08-10 19:06:00+00:00",
+      "action": "DOWN",
+      "result": "loss",
+      "adx": 46.25,
+      "change_pct": -0.0282,
+      "htf5": "down",
+      "htf15": "down"
+    },
+    {
+      "ticker": "AUDCAD",
+      "ts": "2026-08-10 19:11:00+00:00",
+      "action": "DOWN",
+      "result": "loss",
+      "adx": 32.48,
+      "change_pct": -0.0185,
+      "htf5": "down",
+      "htf15": "down"
+    },
+    {
+      "ticker": "AUDCAD",
+      "ts": "2026-08-10 19:34:00+00:00",
+      "action": "DOWN",
+      "result": "loss",
+      "adx": 30.87,
+      "change_pct": 0.001,
+      "htf5": "down",
+      "htf15": "down"
+    },
+    {
+      "ticker": "AUDCAD",
+      "ts": "2026-08-10 20:40:00+00:00",
+      "action": "DOWN",
+      "result": "win",
+      "adx": 44.59,
+      "change_pct": -0.0302,
+      "htf5": "down",
+      "htf15": "down"
+    },
+    {
+      "ticker": "AUDCAD",
+      "ts": "2026-08-10 21:47:00+00:00",
+      "action": "UP",
+      "result": "loss",
+      "adx": 31.84,
+      "change_pct": 0.0175,
+      "htf5": "up",
+      "htf15": "down"
+    },
+    {
+      "ticker": "AUDCAD",
+      "ts": "2026-08-10 22:08:00+00:00",
+      "action": "UP",
+      "result": "win",
+      "adx": 30.44,
+      "change_pct": 0.0029,
+      "htf5": "up",
+      "htf15": "up"
+    },
+    {
+      "ticker": "AUDCAD",
+      "ts": "2026-08-10 22:32:00+00:00",
+      "action": "UP",
+      "result": "loss",
+      "adx": 45.59,
+      "change_pct": 0.0088,
+      "htf5": "up",
+      "htf15": "up"
+    },
+    {
+      "ticker": "AUDCAD",
+      "ts": "2026-08-10 23:46:00+00:00",
+      "action": "DOWN",
+      "result": "loss",
+      "adx": 30.31,
+      "change_pct": -0.0088,
+      "htf5": "down",
+      "htf15": "up"
+    },
+    {
+      "ticker": "AUDCAD",
+      "ts": "2026-08-11 00:24:00+00:00",
+      "action": "UP",
+      "result": "win",
+      "adx": 35.84,
+      "change_pct": 0.0049,
+      "htf5": "up",
+      "htf15": "up"
+    },
+    {
+      "ticker": "AUDCAD",
+      "ts": "2026-08-11 00:43:00+00:00",
+      "action": "UP",
+      "result": "loss",
+      "adx": 30.31,
+      "change_pct": 0.0078,
+      "htf5": "up",
+      "htf15": "up"
+    },
+    {
+      "ticker": "AUDCHF",
+      "ts": "2026-08-08 20:54:00+00:00",
+      "action": "UP",
+      "result": "loss",
+      "adx": 30.78,
+      "change_pct": 0.0243,
+      "htf5": "up",
+      "htf15": "up"
+    },
+    {
+      "ticker": "AUDCHF",
+      "ts": "2026-08-08 22:12:00+00:00",
+      "action": "DOWN",
+      "result": "loss",
+      "adx": 41.47,
+      "change_pct": -0.0261,
+      "htf5": "down",
+      "htf15": "up"
+    },
+    {
+      "ticker": "AUDCHF",
+      "ts": "2026-08-08 22:59:00+00:00",
+      "action": "DOWN",
+      "result": "win",
+      "adx": 43.54,
+      "change_pct": -0.0104,
+      "htf5": "down",
+      "htf15": "down"
+    },
+    {
+      "ticker": "AUDCHF",
+      "ts": "2026-08-09 01:15:00+00:00",
+      "action": "DOWN",
+      "result": "loss",
+      "adx": 46.91,
+      "change_pct": -0.0087,
+      "htf5": "down",
+      "htf15": "down"
+    },
+    {
+      "ticker": "AUDCHF",
+      "ts": "2026-08-09 01:41:00+00:00",
+      "action": "UP",
+      "result": "win",
+      "adx": 36.58,
+      "change_pct": 0.0157,
+      "htf5": "up",
+      "htf15": "down"
+    }
+  ]
+}

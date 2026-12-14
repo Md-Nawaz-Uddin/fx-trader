@@ -1,0 +1,644 @@
+{
+ "generated_utc": "2026-12-05 07:32:03",
+ "rule": "Promote only if both windows show a higher win rate and a money gap whose lower range is above zero.",
+ "windows": {
+  "early": "before 21 Aug 2025, not used to accept the sandbox edits",
+  "olymp": "21 Aug 2025 to 16 May 2026, Olymp's own feed, before the lab window"
+ },
+ "replacements": [
+  {
+   "id": "z120_snap3.0|all|10m|ALL [00\u201308 UTC]",
+   "parent": "z120_snap3.0|all|10m|ALL",
+   "windows": {
+    "early": {
+     "parent": {
+      "n": 9982,
+      "wins": 5591,
+      "wr": 56.01,
+      "lo": 54.84,
+      "hi": 57.18,
+      "lo_naive": 55.04,
+      "hi_naive": 56.98,
+      "days": 429,
+      "ev_per_1": 0.0082
+     },
+     "child": {
+      "n": 3084,
+      "wins": 1690,
+      "wr": 54.8,
+      "lo": 52.73,
+      "hi": 56.87,
+      "lo_naive": 53.04,
+      "hi_naive": 56.56,
+      "days": 428,
+      "ev_per_1": -0.0136
+     },
+     "gap": {
+      "dollars": -123.8,
+      "lo": -289.31,
+      "hi": 41.71,
+      "days": 429
+     }
+    },
+    "olymp": {
+     "parent": {
+      "n": 6444,
+      "wins": 3714,
+      "wr": 57.64,
+      "lo": 56.19,
+      "hi": 59.08,
+      "lo_naive": 56.43,
+      "hi_naive": 58.84,
+      "days": 267,
+      "ev_per_1": 0.0374
+     },
+     "child": {
+      "n": 1953,
+      "wins": 1113,
+      "wr": 56.99,
+      "lo": 54.2,
+      "hi": 59.78,
+      "lo_naive": 54.79,
+      "hi_naive": 59.19,
+      "days": 265,
+      "ev_per_1": 0.0258
+     },
+     "gap": {
+      "dollars": -190.8,
+      "lo": -333.02,
+      "hi": -48.58,
+      "days": 267
+     }
+    }
+   },
+   "promotable": false,
+   "failed_on": [
+    "early",
+    "olymp"
+   ]
+  },
+  {
+   "id": "donch_break_240~inv|vol_hi|5m|ALL [00\u201308 UTC]",
+   "parent": "donch_break_240~inv|vol_hi|5m|ALL",
+   "windows": {
+    "early": {
+     "parent": {
+      "n": 13837,
+      "wins": 7531,
+      "wr": 54.43,
+      "lo": 53.49,
+      "hi": 55.36,
+      "lo_naive": 53.6,
+      "hi_naive": 55.26,
+      "days": 429,
+      "ev_per_1": -0.0203
+     },
+     "child": {
+      "n": 3933,
+      "wins": 2127,
+      "wr": 54.08,
+      "lo": 52.27,
+      "hi": 55.89,
+      "lo_naive": 52.52,
+      "hi_naive": 55.64,
+      "days": 421,
+      "ev_per_1": -0.0265
+     },
+     "gap": {
+      "dollars": 176.8,
+      "lo": -16.84,
+      "hi": 370.44,
+      "days": 429
+     }
+    },
+    "olymp": {
+     "parent": {
+      "n": 7664,
+      "wins": 4326,
+      "wr": 56.45,
+      "lo": 55.21,
+      "hi": 57.68,
+      "lo_naive": 55.34,
+      "hi_naive": 57.56,
+      "days": 267,
+      "ev_per_1": 0.016
+     },
+     "child": {
+      "n": 2213,
+      "wins": 1268,
+      "wr": 57.3,
+      "lo": 54.52,
+      "hi": 60.07,
+      "lo_naive": 55.24,
+      "hi_naive": 59.36,
+      "days": 259,
+      "ev_per_1": 0.0314
+     },
+     "gap": {
+      "dollars": -53.4,
+      "lo": -198.9,
+      "hi": 92.1,
+      "days": 267
+     }
+    }
+   },
+   "promotable": false,
+   "failed_on": [
+    "early",
+    "olymp"
+   ]
+  },
+  {
+   "id": "z120_snap3.0|vol_hi|5m|ALL [16\u201324 UTC]",
+   "parent": "z120_snap3.0|vol_hi|5m|ALL",
+   "windows": {
+    "early": {
+     "parent": {
+      "n": 8727,
+      "wins": 4847,
+      "wr": 55.54,
+      "lo": 54.37,
+      "hi": 56.71,
+      "lo_naive": 54.5,
+      "hi_naive": 56.58,
+      "days": 429,
+      "ev_per_1": -0.0003
+     },
+     "child": {
+      "n": 2032,
+      "wins": 1175,
+      "wr": 57.82,
+      "lo": 55.04,
+      "hi": 60.61,
+      "lo_naive": 55.68,
+      "hi_naive": 59.97,
+      "days": 357,
+      "ev_per_1": 0.0408
+     },
+     "gap": {
+      "dollars": 85.4,
+      "lo": -69.27,
+      "hi": 240.07,
+      "days": 429
+     }
+    },
+    "olymp": {
+     "parent": {
+      "n": 5906,
+      "wins": 3397,
+      "wr": 57.52,
+      "lo": 55.79,
+      "hi": 59.25,
+      "lo_naive": 56.26,
+      "hi_naive": 58.78,
+      "days": 267,
+      "ev_per_1": 0.0353
+     },
+     "child": {
+      "n": 1187,
+      "wins": 738,
+      "wr": 62.17,
+      "lo": 58.5,
+      "hi": 65.85,
+      "lo_naive": 59.41,
+      "hi_naive": 64.93,
+      "days": 209,
+      "ev_per_1": 0.1191
+     },
+     "gap": {
+      "dollars": -67.2,
+      "lo": -230.27,
+      "hi": 95.87,
+      "days": 267
+     }
+    }
+   },
+   "promotable": false,
+   "failed_on": [
+    "early",
+    "olymp"
+   ]
+  },
+  {
+   "id": "ml_bins_5m_top5|vol_hi|5m|ETHUSD [atr below 2.5\u00d7 normal]",
+   "parent": "ml_bins_5m_top5|vol_hi|5m|ETHUSD",
+   "windows": {
+    "early": {
+     "parent": {
+      "n": 5770,
+      "wins": 3256,
+      "wr": 56.43,
+      "lo": 55.11,
+      "hi": 57.75,
+      "lo_naive": 55.15,
+      "hi_naive": 57.71,
+      "days": 429,
+      "ev_per_1": 0.0157
+     },
+     "child": {
+      "n": 5217,
+      "wins": 2924,
+      "wr": 56.05,
+      "lo": 54.63,
+      "hi": 57.47,
+      "lo_naive": 54.7,
+      "hi_naive": 57.39,
+      "days": 429,
+      "ev_per_1": 0.0089
+     },
+     "gap": {
+      "dollars": -44.6,
+      "lo": -77.27,
+      "hi": -11.93,
+      "days": 429
+     }
+    },
+    "olymp": {
+     "parent": {
+      "n": 3259,
+      "wins": 1885,
+      "wr": 57.84,
+      "lo": 56.27,
+      "hi": 59.41,
+      "lo_naive": 56.14,
+      "hi_naive": 59.54,
+      "days": 267,
+      "ev_per_1": 0.0411
+     },
+     "child": {
+      "n": 2822,
+      "wins": 1645,
+      "wr": 58.29,
+      "lo": 56.54,
+      "hi": 60.04,
+      "lo_naive": 56.47,
+      "hi_naive": 60.11,
+      "days": 267,
+      "ev_per_1": 0.0493
+     },
+     "gap": {
+      "dollars": 5.0,
+      "lo": -32.66,
+      "hi": 42.66,
+      "days": 267
+     }
+    }
+   },
+   "promotable": false,
+   "failed_on": [
+    "early",
+    "olymp"
+   ]
+  }
+ ],
+ "promotable": [],
+ "book": {
+  "early": {
+   "live": {
+    "n": 85887,
+    "wins": 47941,
+    "wr": 55.82,
+    "lo": 55.12,
+    "hi": 56.52,
+    "lo_naive": 55.49,
+    "hi_naive": 56.15,
+    "days": 429,
+    "ev_per_1": 0.0047
+   },
+   "swapped": {
+    "n": 61837,
+    "wins": 34632,
+    "wr": 56.01,
+    "lo": 55.26,
+    "hi": 56.75,
+    "lo_naive": 55.61,
+    "hi_naive": 56.4,
+    "days": 429,
+    "ev_per_1": 0.0081
+   },
+   "gap": {
+    "dollars": 93.8,
+    "lo": -276.6,
+    "hi": 464.2,
+    "days": 429
+   },
+   "live_dollars": 406.8,
+   "copy_dollars": 500.6
+  },
+  "olymp": {
+   "live": {
+    "n": 53099,
+    "wins": 30262,
+    "wr": 56.99,
+    "lo": 56.02,
+    "hi": 57.96,
+    "lo_naive": 56.57,
+    "hi_naive": 57.41,
+    "days": 267,
+    "ev_per_1": 0.0258
+   },
+   "swapped": {
+    "n": 38001,
+    "wins": 21704,
+    "wr": 57.11,
+    "lo": 56.13,
+    "hi": 58.1,
+    "lo_naive": 56.62,
+    "hi_naive": 57.61,
+    "days": 267,
+    "ev_per_1": 0.0281
+   },
+   "gap": {
+    "dollars": -306.4,
+    "lo": -665.45,
+    "hi": 52.65,
+    "days": 267
+   },
+   "live_dollars": 1372.6,
+   "copy_dollars": 1066.2
+  }
+ },
+ "agreements": [
+  {
+   "id": "locked agree2|5m|Bitcoin",
+   "windows": {
+    "early": {
+     "n": 5939,
+     "wins": 3241,
+     "wr": 54.57,
+     "lo": 53.38,
+     "hi": 55.76,
+     "lo_naive": 53.31,
+     "hi_naive": 55.84,
+     "days": 429,
+     "ev_per_1": -0.0177
+    },
+    "olymp": {
+     "n": 3821,
+     "wins": 2179,
+     "wr": 57.03,
+     "lo": 55.62,
+     "hi": 58.43,
+     "lo_naive": 55.46,
+     "hi_naive": 58.6,
+     "days": 267,
+     "ev_per_1": 0.0265
+    }
+   },
+   "add": false
+  },
+  {
+   "id": "locked agree2|10m|Bitcoin",
+   "windows": {
+    "early": {
+     "n": 4618,
+     "wins": 2598,
+     "wr": 56.26,
+     "lo": 54.8,
+     "hi": 57.71,
+     "lo_naive": 54.83,
+     "hi_naive": 57.69,
+     "days": 429,
+     "ev_per_1": 0.0126
+    },
+    "olymp": {
+     "n": 2944,
+     "wins": 1699,
+     "wr": 57.71,
+     "lo": 55.94,
+     "hi": 59.48,
+     "lo_naive": 55.93,
+     "hi_naive": 59.5,
+     "days": 267,
+     "ev_per_1": 0.0388
+    }
+   },
+   "add": false
+  },
+  {
+   "id": "locked agree2|10m|ETHUSD",
+   "windows": {
+    "early": {
+     "n": 9059,
+     "wins": 5142,
+     "wr": 56.76,
+     "lo": 55.67,
+     "hi": 57.85,
+     "lo_naive": 55.74,
+     "hi_naive": 57.78,
+     "days": 429,
+     "ev_per_1": 0.0217
+    },
+    "olymp": {
+     "n": 5423,
+     "wins": 3049,
+     "wr": 56.22,
+     "lo": 54.91,
+     "hi": 57.54,
+     "lo_naive": 54.9,
+     "hi_naive": 57.54,
+     "days": 267,
+     "ev_per_1": 0.012
+    }
+   },
+   "add": false
+  },
+  {
+   "id": "locked agree2|10m|ALL",
+   "windows": {
+    "early": {
+     "n": 16412,
+     "wins": 9253,
+     "wr": 56.38,
+     "lo": 55.47,
+     "hi": 57.29,
+     "lo_naive": 55.62,
+     "hi_naive": 57.14,
+     "days": 429,
+     "ev_per_1": 0.0148
+    },
+    "olymp": {
+     "n": 10260,
+     "wins": 5817,
+     "wr": 56.7,
+     "lo": 55.52,
+     "hi": 57.87,
+     "lo_naive": 55.74,
+     "hi_naive": 57.65,
+     "days": 267,
+     "ev_per_1": 0.0205
+    }
+   },
+   "add": false
+  },
+  {
+   "id": "locked agree3|5m|Bitcoin",
+   "windows": {
+    "early": {
+     "n": 3235,
+     "wins": 1806,
+     "wr": 55.83,
+     "lo": 54.16,
+     "hi": 57.5,
+     "lo_naive": 54.12,
+     "hi_naive": 57.54,
+     "days": 429,
+     "ev_per_1": 0.0049
+    },
+    "olymp": {
+     "n": 2183,
+     "wins": 1272,
+     "wr": 58.27,
+     "lo": 56.11,
+     "hi": 60.43,
+     "lo_naive": 56.2,
+     "hi_naive": 60.34,
+     "days": 267,
+     "ev_per_1": 0.0488
+    }
+   },
+   "add": false
+  },
+  {
+   "id": "locked agree3|10m|Bitcoin",
+   "windows": {
+    "early": {
+     "n": 2591,
+     "wins": 1480,
+     "wr": 57.12,
+     "lo": 55.21,
+     "hi": 59.03,
+     "lo_naive": 55.22,
+     "hi_naive": 59.03,
+     "days": 429,
+     "ev_per_1": 0.0282
+    },
+    "olymp": {
+     "n": 1738,
+     "wins": 1010,
+     "wr": 58.11,
+     "lo": 55.7,
+     "hi": 60.52,
+     "lo_naive": 55.79,
+     "hi_naive": 60.43,
+     "days": 267,
+     "ev_per_1": 0.046
+    }
+   },
+   "add": false
+  },
+  {
+   "id": "locked agree3|5m|ETHUSD",
+   "windows": {
+    "early": {
+     "n": 8428,
+     "wins": 4706,
+     "wr": 55.84,
+     "lo": 54.73,
+     "hi": 56.95,
+     "lo_naive": 54.78,
+     "hi_naive": 56.9,
+     "days": 429,
+     "ev_per_1": 0.0051
+    },
+    "olymp": {
+     "n": 5152,
+     "wins": 3004,
+     "wr": 58.31,
+     "lo": 56.97,
+     "hi": 59.65,
+     "lo_naive": 56.96,
+     "hi_naive": 59.65,
+     "days": 267,
+     "ev_per_1": 0.0495
+    }
+   },
+   "add": false
+  },
+  {
+   "id": "locked agree3|10m|ETHUSD",
+   "windows": {
+    "early": {
+     "n": 6462,
+     "wins": 3731,
+     "wr": 57.74,
+     "lo": 56.42,
+     "hi": 59.05,
+     "lo_naive": 56.53,
+     "hi_naive": 58.94,
+     "days": 429,
+     "ev_per_1": 0.0393
+    },
+    "olymp": {
+     "n": 3972,
+     "wins": 2287,
+     "wr": 57.58,
+     "lo": 56.07,
+     "hi": 59.09,
+     "lo_naive": 56.04,
+     "hi_naive": 59.12,
+     "days": 267,
+     "ev_per_1": 0.0364
+    }
+   },
+   "add": true
+  },
+  {
+   "id": "locked agree3|5m|ALL",
+   "windows": {
+    "early": {
+     "n": 13549,
+     "wins": 7523,
+     "wr": 55.52,
+     "lo": 54.6,
+     "hi": 56.45,
+     "lo_naive": 54.69,
+     "hi_naive": 56.36,
+     "days": 429,
+     "ev_per_1": -0.0006
+    },
+    "olymp": {
+     "n": 8648,
+     "wins": 5031,
+     "wr": 58.18,
+     "lo": 56.92,
+     "hi": 59.43,
+     "lo_naive": 57.14,
+     "hi_naive": 59.21,
+     "days": 267,
+     "ev_per_1": 0.0472
+    }
+   },
+   "add": false
+  },
+  {
+   "id": "locked agree3|10m|ALL",
+   "windows": {
+    "early": {
+     "n": 10572,
+     "wins": 6053,
+     "wr": 57.26,
+     "lo": 56.1,
+     "hi": 58.41,
+     "lo_naive": 56.31,
+     "hi_naive": 58.2,
+     "days": 429,
+     "ev_per_1": 0.0306
+    },
+    "olymp": {
+     "n": 6788,
+     "wins": 3900,
+     "wr": 57.45,
+     "lo": 56.02,
+     "hi": 58.89,
+     "lo_naive": 56.28,
+     "hi_naive": 58.63,
+     "days": 267,
+     "ev_per_1": 0.0342
+    }
+   },
+   "add": true
+  }
+ ],
+ "production_changed": false
+}

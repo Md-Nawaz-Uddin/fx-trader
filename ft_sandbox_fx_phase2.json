@@ -1,0 +1,562 @@
+{
+ "generated_utc": "2026-12-09 06:29:10",
+ "bars_to_utc": "2026-12-08 06:01",
+ "days": {
+  "build": 518,
+  "later": 122,
+  "first": 259,
+  "second": 259,
+  "forward": 0
+ },
+ "replica_matches_recorded": true,
+ "prod": {
+  "build": {
+   "n": 1844,
+   "wins": 1093,
+   "wr": 59.27,
+   "lo": 56.33,
+   "hi": 62.22,
+   "per_day": 3.56,
+   "usd_day": 0.238,
+   "worst_day": -10.4,
+   "drawdown": 24.8
+  },
+  "later": {
+   "n": 413,
+   "wins": 249,
+   "wr": 60.29,
+   "lo": 54.58,
+   "hi": 66.0,
+   "per_day": 3.39,
+   "usd_day": 0.289,
+   "worst_day": -5.4,
+   "drawdown": 22.6
+  },
+  "first": {
+   "n": 901,
+   "wins": 539,
+   "wr": 59.82,
+   "lo": 55.34,
+   "hi": 64.3,
+   "per_day": 3.48,
+   "usd_day": 0.267,
+   "worst_day": -10.4,
+   "drawdown": 24.8
+  },
+  "second": {
+   "n": 943,
+   "wins": 554,
+   "wr": 58.75,
+   "lo": 54.88,
+   "hi": 62.62,
+   "per_day": 3.64,
+   "usd_day": 0.209,
+   "worst_day": -6.4,
+   "drawdown": 23.8
+  }
+ },
+ "stack": {
+  "2 (live)": {
+   "build": {
+    "n": 1844,
+    "wins": 1093,
+    "wr": 59.27,
+    "lo": 56.33,
+    "hi": 62.22,
+    "per_day": 3.56,
+    "usd_day": 0.238,
+    "worst_day": -10.4,
+    "drawdown": 24.8
+   },
+   "later": {
+    "n": 413,
+    "wins": 249,
+    "wr": 60.29,
+    "lo": 54.58,
+    "hi": 66.0,
+    "per_day": 3.39,
+    "usd_day": 0.289,
+    "worst_day": -5.4,
+    "drawdown": 22.6
+   }
+  },
+  "3": {
+   "build": {
+    "n": 2555,
+    "wins": 1501,
+    "wr": 58.75,
+    "lo": 55.76,
+    "hi": 61.74,
+    "per_day": 4.93,
+    "usd_day": 0.283,
+    "worst_day": -10.6,
+    "drawdown": 39.0
+   },
+   "later": {
+    "n": 573,
+    "wins": 344,
+    "wr": 60.03,
+    "lo": 54.23,
+    "hi": 65.84,
+    "per_day": 4.7,
+    "usd_day": 0.379,
+    "worst_day": -6.0,
+    "drawdown": 33.8
+   }
+  },
+  "4": {
+   "build": {
+    "n": 3295,
+    "wins": 1930,
+    "wr": 58.57,
+    "lo": 55.56,
+    "hi": 61.59,
+    "per_day": 6.36,
+    "usd_day": 0.346,
+    "worst_day": -12.4,
+    "drawdown": 48.4
+   },
+   "later": {
+    "n": 743,
+    "wins": 449,
+    "wr": 60.43,
+    "lo": 54.42,
+    "hi": 66.44,
+    "per_day": 6.09,
+    "usd_day": 0.534,
+    "worst_day": -8.0,
+    "drawdown": 47.2
+   }
+  },
+  "no limit, no runner limit": {
+   "build": {
+    "n": 5992,
+    "wins": 3615,
+    "wr": 60.33,
+    "lo": 57.51,
+    "hi": 63.15,
+    "per_day": 11.57,
+    "usd_day": 0.994,
+    "worst_day": -35.0,
+    "drawdown": 69.2
+   },
+   "later": {
+    "n": 1369,
+    "wins": 816,
+    "wr": 59.61,
+    "lo": 53.93,
+    "hi": 65.28,
+    "per_day": 11.22,
+    "usd_day": 0.818,
+    "worst_day": -17.0,
+    "drawdown": 85.0
+   }
+  }
+ },
+ "carry_check_250": {
+  "n": 1844,
+  "wins": 1093,
+  "wr": 59.27,
+  "lo": 56.33,
+  "hi": 62.22,
+  "per_day": 3.56,
+  "usd_day": 0.238,
+  "worst_day": -10.4,
+  "drawdown": 24.8
+ },
+ "carry": {
+  "0": {
+   "build": {
+    "n": 3455,
+    "wins": 1909,
+    "wr": 55.25,
+    "lo": 53.07,
+    "hi": 57.44,
+    "per_day": 6.67,
+    "usd_day": -0.036,
+    "worst_day": -12.4,
+    "drawdown": 76.0
+   },
+   "early_build": {
+    "n": 1619,
+    "wins": 823,
+    "wr": 50.83,
+    "lo": 47.53,
+    "hi": 54.14,
+    "per_day": 3.13,
+    "usd_day": -0.266,
+    "worst_day": -9.4,
+    "drawdown": 146.6
+   },
+   "early_first": {
+    "n": 811,
+    "wins": 429,
+    "wr": 52.9,
+    "lo": 48.38,
+    "hi": 57.42,
+    "per_day": 3.13,
+    "usd_day": -0.15,
+    "worst_day": -7.8,
+    "drawdown": 60.8
+   },
+   "early_second": {
+    "n": 808,
+    "wins": 394,
+    "wr": 48.76,
+    "lo": 43.97,
+    "hi": 53.56,
+    "per_day": 3.12,
+    "usd_day": -0.381,
+    "worst_day": -9.4,
+    "drawdown": 108.6
+   },
+   "late_build": {
+    "n": 1836,
+    "wins": 1086,
+    "wr": 59.15,
+    "lo": 56.19,
+    "hi": 62.11,
+    "per_day": 3.54,
+    "usd_day": 0.229,
+    "worst_day": -10.4,
+    "drawdown": 24.8
+   },
+   "gate": false
+  },
+  "15": {
+   "build": {
+    "n": 2823,
+    "wins": 1627,
+    "wr": 57.63,
+    "lo": 55.22,
+    "hi": 60.05,
+    "per_day": 5.45,
+    "usd_day": 0.204,
+    "worst_day": -12.4,
+    "drawdown": 44.0
+   },
+   "early_build": {
+    "n": 987,
+    "wins": 541,
+    "wr": 54.81,
+    "lo": 50.66,
+    "hi": 58.96,
+    "per_day": 1.91,
+    "usd_day": -0.025,
+    "worst_day": -6.4,
+    "drawdown": 44.6
+   },
+   "early_first": {
+    "n": 527,
+    "wins": 294,
+    "wr": 55.79,
+    "lo": 50.24,
+    "hi": 61.34,
+    "per_day": 2.03,
+    "usd_day": 0.008,
+    "worst_day": -6.4,
+    "drawdown": 38.8
+   },
+   "early_second": {
+    "n": 460,
+    "wins": 247,
+    "wr": 53.7,
+    "lo": 47.45,
+    "hi": 59.94,
+    "per_day": 1.78,
+    "usd_day": -0.059,
+    "worst_day": -6.4,
+    "drawdown": 44.6
+   },
+   "late_build": {
+    "n": 1836,
+    "wins": 1086,
+    "wr": 59.15,
+    "lo": 56.19,
+    "hi": 62.11,
+    "per_day": 3.54,
+    "usd_day": 0.229,
+    "worst_day": -10.4,
+    "drawdown": 24.8
+   },
+   "gate": false
+  },
+  "30": {
+   "build": {
+    "n": 2813,
+    "wins": 1625,
+    "wr": 57.77,
+    "lo": 55.34,
+    "hi": 60.19,
+    "per_day": 5.43,
+    "usd_day": 0.216,
+    "worst_day": -12.4,
+    "drawdown": 44.0
+   },
+   "early_build": {
+    "n": 977,
+    "wins": 539,
+    "wr": 55.17,
+    "lo": 50.99,
+    "hi": 59.35,
+    "per_day": 1.89,
+    "usd_day": -0.013,
+    "worst_day": -6.4,
+    "drawdown": 44.6
+   },
+   "early_first": {
+    "n": 523,
+    "wins": 294,
+    "wr": 56.21,
+    "lo": 50.65,
+    "hi": 61.77,
+    "per_day": 2.02,
+    "usd_day": 0.024,
+    "worst_day": -6.4,
+    "drawdown": 37.2
+   },
+   "early_second": {
+    "n": 454,
+    "wins": 245,
+    "wr": 53.96,
+    "lo": 47.65,
+    "hi": 60.28,
+    "per_day": 1.75,
+    "usd_day": -0.05,
+    "worst_day": -6.4,
+    "drawdown": 44.6
+   },
+   "late_build": {
+    "n": 1836,
+    "wins": 1086,
+    "wr": 59.15,
+    "lo": 56.19,
+    "hi": 62.11,
+    "per_day": 3.54,
+    "usd_day": 0.229,
+    "worst_day": -10.4,
+    "drawdown": 24.8
+   },
+   "gate": false
+  },
+  "60": {
+   "build": {
+    "n": 2809,
+    "wins": 1625,
+    "wr": 57.85,
+    "lo": 55.43,
+    "hi": 60.27,
+    "per_day": 5.42,
+    "usd_day": 0.224,
+    "worst_day": -12.4,
+    "drawdown": 40.4
+   },
+   "early_build": {
+    "n": 973,
+    "wins": 539,
+    "wr": 55.4,
+    "lo": 51.2,
+    "hi": 59.59,
+    "per_day": 1.88,
+    "usd_day": -0.005,
+    "worst_day": -6.4,
+    "drawdown": 44.6
+   },
+   "early_first": {
+    "n": 519,
+    "wins": 294,
+    "wr": 56.65,
+    "lo": 51.05,
+    "hi": 62.24,
+    "per_day": 2.0,
+    "usd_day": 0.039,
+    "worst_day": -6.4,
+    "drawdown": 34.8
+   },
+   "early_second": {
+    "n": 454,
+    "wins": 245,
+    "wr": 53.96,
+    "lo": 47.65,
+    "hi": 60.28,
+    "per_day": 1.75,
+    "usd_day": -0.05,
+    "worst_day": -6.4,
+    "drawdown": 44.6
+   },
+   "late_build": {
+    "n": 1836,
+    "wins": 1086,
+    "wr": 59.15,
+    "lo": 56.19,
+    "hi": 62.11,
+    "per_day": 3.54,
+    "usd_day": 0.229,
+    "worst_day": -10.4,
+    "drawdown": 24.8
+   },
+   "gate": false
+  },
+  "120": {
+   "build": {
+    "n": 2562,
+    "wins": 1499,
+    "wr": 58.51,
+    "lo": 55.9,
+    "hi": 61.11,
+    "per_day": 4.95,
+    "usd_day": 0.263,
+    "worst_day": -12.4,
+    "drawdown": 38.8
+   },
+   "early_build": {
+    "n": 726,
+    "wins": 413,
+    "wr": 56.89,
+    "lo": 51.66,
+    "hi": 62.12,
+    "per_day": 1.4,
+    "usd_day": 0.034,
+    "worst_day": -8.0,
+    "drawdown": 29.0
+   },
+   "early_first": {
+    "n": 393,
+    "wins": 228,
+    "wr": 58.02,
+    "lo": 51.22,
+    "hi": 64.81,
+    "per_day": 1.52,
+    "usd_day": 0.067,
+    "worst_day": -6.4,
+    "drawdown": 29.0
+   },
+   "early_second": {
+    "n": 333,
+    "wins": 185,
+    "wr": 55.56,
+    "lo": 47.43,
+    "hi": 63.69,
+    "per_day": 1.29,
+    "usd_day": 0.0,
+    "worst_day": -8.0,
+    "drawdown": 28.2
+   },
+   "late_build": {
+    "n": 1836,
+    "wins": 1086,
+    "wr": 59.15,
+    "lo": 56.19,
+    "hi": 62.11,
+    "per_day": 3.54,
+    "usd_day": 0.229,
+    "worst_day": -10.4,
+    "drawdown": 24.8
+   },
+   "gate": false
+  },
+  "180": {
+   "build": {
+    "n": 2141,
+    "wins": 1263,
+    "wr": 58.99,
+    "lo": 56.18,
+    "hi": 61.81,
+    "per_day": 4.13,
+    "usd_day": 0.256,
+    "worst_day": -12.4,
+    "drawdown": 28.4
+   },
+   "early_build": {
+    "n": 305,
+    "wins": 177,
+    "wr": 58.03,
+    "lo": 49.9,
+    "hi": 66.17,
+    "per_day": 0.59,
+    "usd_day": 0.026,
+    "worst_day": -5.4,
+    "drawdown": 21.4
+   },
+   "early_first": {
+    "n": 169,
+    "wins": 99,
+    "wr": 58.58,
+    "lo": 47.19,
+    "hi": 69.97,
+    "per_day": 0.65,
+    "usd_day": 0.036,
+    "worst_day": -5.4,
+    "drawdown": 21.4
+   },
+   "early_second": {
+    "n": 136,
+    "wins": 78,
+    "wr": 57.35,
+    "lo": 45.7,
+    "hi": 69.01,
+    "per_day": 0.53,
+    "usd_day": 0.017,
+    "worst_day": -4.2,
+    "drawdown": 16.8
+   },
+   "late_build": {
+    "n": 1836,
+    "wins": 1086,
+    "wr": 59.15,
+    "lo": 56.19,
+    "hi": 62.11,
+    "per_day": 3.54,
+    "usd_day": 0.229,
+    "worst_day": -10.4,
+    "drawdown": 24.8
+   },
+   "gate": true
+  }
+ },
+ "carry_chosen": {
+  "start_after_min": 180,
+  "later": {
+   "n": 520,
+   "wins": 316,
+   "wr": 60.77,
+   "lo": 55.44,
+   "hi": 66.1,
+   "per_day": 4.26,
+   "usd_day": 0.4,
+   "worst_day": -5.4,
+   "drawdown": 15.8
+  },
+  "early_later": {
+   "n": 112,
+   "wins": 69,
+   "wr": 61.61,
+   "lo": 48.81,
+   "hi": 74.4,
+   "per_day": 0.92,
+   "usd_day": 0.1,
+   "worst_day": -4.0,
+   "drawdown": 10.0
+  },
+  "beats_prod_later": true
+ },
+ "forward": {
+  "from_utc": "2026-12-08 06:02",
+  "days": 0,
+  "challenger": {
+   "n": 0,
+   "wr": null,
+   "per_day": 0.0
+  },
+  "prod": {
+   "n": 0,
+   "wr": null,
+   "per_day": 0.0
+  },
+  "challenger_early": {
+   "n": 0,
+   "wr": null,
+   "per_day": 0.0
+  }
+ }
+}

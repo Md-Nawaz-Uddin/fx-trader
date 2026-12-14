@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+# AI-Generated Code - 2026-08-28 - Cursor Grok 4.6
+# User-level `python` (python-is-python3). Inside ~/ps-docs, use the project venv
+# so `python -m forex.test` works from ps-docs or ps-docs/forex.
+set -euo pipefail
+VENV="${HOME}/ps-docs/.venv/bin/python"
+ROOT="${HOME}/ps-docs"
+here="$(pwd -P)"
+if [ -x "$VENV" ] && { [ "$here" = "$ROOT" ] || [ "${here#"$ROOT"/}" != "$here" ]; }; then
+  export PYTHONPATH="${ROOT}${PYTHONPATH:+:$PYTHONPATH}"
+  cd "$ROOT"
+  exec "$VENV" "$@"
+fi
+exec /usr/bin/python3 "$@"

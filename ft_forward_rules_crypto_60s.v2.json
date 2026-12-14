@@ -1,0 +1,139 @@
+{
+ "market": "crypto",
+ "bar_seconds": 60,
+ "registered_utc": "2026-12-02 15:35:35",
+ "freeze_ts": 1796224260,
+ "criterion": "pooled survivor, win rate >= breakeven on discovery, validation and holdout, holdout z >= 2",
+ "payout_pct": 80.0,
+ "rules": [
+  {
+   "id": "ml_bins_1m_top1|all|5m|ETHUSD",
+   "disc_wr": 60.84,
+   "disc_n": 853,
+   "val_wr": 60.55,
+   "val_n": 469,
+   "hold_wr": 64.53,
+   "hold_n": 375,
+   "hold_z": 4.82
+  },
+  {
+   "id": "ml_net_5m_top5|adx_hi|10m|ETHUSD",
+   "disc_wr": 60.51,
+   "disc_n": 1337,
+   "val_wr": 61.5,
+   "val_n": 652,
+   "hold_wr": 60.52,
+   "hold_n": 580,
+   "hold_z": 4.6
+  },
+  {
+   "id": "ml_logit_5m_top5|adx_hi|10m|ETHUSD",
+   "disc_wr": 60.47,
+   "disc_n": 1113,
+   "val_wr": 62.86,
+   "val_n": 525,
+   "hold_wr": 60.94,
+   "hold_n": 489,
+   "hold_z": 4.38
+  },
+  {
+   "id": "ml_logit_10m_top5|all|15m|ETHUSD",
+   "disc_wr": 60.35,
+   "disc_n": 1503,
+   "val_wr": 60.48,
+   "val_n": 744,
+   "hold_wr": 61.04,
+   "hold_n": 693,
+   "hold_z": 5.28
+  },
+  {
+   "id": "donch_break_240~inv|vol_hi|15m|ETHUSD",
+   "disc_wr": 60.0,
+   "disc_n": 730,
+   "val_wr": 61.54,
+   "val_n": 364,
+   "hold_wr": 63.84,
+   "hold_n": 354,
+   "hold_z": 4.35
+  },
+  {
+   "id": "ml_bins_5m_top5|vol_hi|5m|ETHUSD",
+   "disc_wr": 60.14,
+   "disc_n": 1312,
+   "val_wr": 60.32,
+   "val_n": 625,
+   "hold_wr": 59.87,
+   "hold_n": 618,
+   "hold_z": 4.27
+  },
+  {
+   "id": "ml_logit_10m_top5|weekday|15m|ALL",
+   "disc_wr": 58.53,
+   "disc_n": 2156,
+   "val_wr": 58.76,
+   "val_n": 1159,
+   "hold_wr": 59.89,
+   "hold_n": 910,
+   "hold_z": 4.22
+  },
+  {
+   "id": "z120_snap3.0|all|10m|ALL",
+   "disc_wr": 58.44,
+   "disc_n": 2524,
+   "val_wr": 58.29,
+   "val_n": 1266,
+   "hold_wr": 59.17,
+   "hold_n": 1276,
+   "hold_z": 4.36
+  },
+  {
+   "id": "ml_logit_1m_top1|all|10m|ALL",
+   "disc_wr": 58.09,
+   "disc_n": 2591,
+   "val_wr": 59.74,
+   "val_n": 1068,
+   "hold_wr": 60.68,
+   "hold_n": 1002,
+   "hold_z": 4.12
+  },
+  {
+   "id": "donch_break_240~inv|vol_hi|5m|ALL",
+   "disc_wr": 58.25,
+   "disc_n": 2862,
+   "val_wr": 58.11,
+   "val_n": 1511,
+   "hold_wr": 58.05,
+   "hold_n": 1373,
+   "hold_z": 4.3
+  },
+  {
+   "id": "z120_snap3.0|vol_hi|5m|ALL",
+   "disc_wr": 60.17,
+   "disc_n": 2297,
+   "val_wr": 58.04,
+   "val_n": 1101,
+   "hold_wr": 58.35,
+   "hold_n": 1167,
+   "hold_z": 4.26
+  },
+  {
+   "id": "ml_net_5m_top5|adx_hi|5m|Bitcoin",
+   "disc_wr": 57.55,
+   "disc_n": 1536,
+   "val_wr": 58.92,
+   "val_n": 762,
+   "hold_wr": 58.59,
+   "hold_n": 722,
+   "hold_z": 4.18
+  }
+ ],
+ "amended": [
+  {
+   "utc": "2026-12-04 17:18:05",
+   "removed": "ml_bins_1m_top5|vol_hi|3m|ETHUSD",
+   "added": "ml_net_5m_top5|adx_hi|5m|Bitcoin",
+   "why": "The platform's shortest expiry on ETH is 5 minutes, so the 3-minute rule could never be placed (7 signals, none taken). The replacement is what the same selection gives once that limit is applied (ft_forward_test.EXPIRY_FLOOR_S): the next survivor by its worst lab period. It was picked from the 2 Dec lab report, without looking at any bar after the freeze.",
+   "original_list": "ft_forward_rules_crypto_60s.v1.json"
+  }
+ ]
+}

@@ -1,0 +1,191 @@
+{
+ "generated_utc": "2026-12-05 14:06:40",
+ "full": {
+  "live now": {
+   "n": 77216,
+   "wins": 44574,
+   "losses": 32070,
+   "wr": 57.73,
+   "dollars": 3589.2,
+   "loss_days": -2323.4,
+   "worst_day": -57.4,
+   "days_stopped": 0,
+   "skipped": {
+    "direction": 0,
+    "day": 0,
+    "full": 10712
+   }
+  },
+  "3 open in one direction": {
+   "n": 43839,
+   "wins": 25121,
+   "losses": 18354,
+   "wr": 57.3,
+   "dollars": 1742.8,
+   "loss_days": -1329.0,
+   "worst_day": -25.6,
+   "days_stopped": 0,
+   "skipped": {
+    "direction": 105784,
+    "day": 0,
+    "full": 0
+   }
+  },
+  "stop after -$8 on the day": {
+   "n": 50473,
+   "wins": 29149,
+   "losses": 20938,
+   "wr": 57.75,
+   "dollars": 2381.2,
+   "loss_days": -2420.2,
+   "worst_day": -18.4,
+   "days_stopped": 236,
+   "skipped": {
+    "direction": 0,
+    "day": 76495,
+    "full": 7168
+   }
+  },
+  "both": {
+   "n": 34696,
+   "wins": 19803,
+   "losses": 14596,
+   "wr": 57.08,
+   "dollars": 1246.4,
+   "loss_days": -1595.4,
+   "worst_day": -11.8,
+   "days_stopped": 167,
+   "skipped": {
+    "direction": 84831,
+    "day": 44990,
+    "full": 0
+   }
+  }
+ },
+ "parts": {
+  "earlier": {
+   "live now": {
+    "n": 42868,
+    "wins": 24365,
+    "losses": 18260,
+    "wr": 56.84,
+    "dollars": 1232.0,
+    "loss_days": -1661.0,
+    "worst_day": -57.4,
+    "days_stopped": 0,
+    "skipped": {
+     "direction": 0,
+     "day": 0,
+     "full": 5937
+    }
+   },
+   "3 open in one direction": {
+    "n": 24304,
+    "wins": 13784,
+    "losses": 10378,
+    "wr": 56.71,
+    "dollars": 649.2,
+    "loss_days": -892.4,
+    "worst_day": -25.6,
+    "days_stopped": 0,
+    "skipped": {
+     "direction": 58938,
+     "day": 0,
+     "full": 0
+    }
+   },
+   "stop after -$8 on the day": {
+    "n": 27157,
+    "wins": 15524,
+    "losses": 11472,
+    "wr": 57.16,
+    "dollars": 947.2,
+    "loss_days": -1514.0,
+    "worst_day": -18.4,
+    "days_stopped": 141,
+    "skipped": {
+     "direction": 0,
+     "day": 45503,
+     "full": 3810
+    }
+   },
+   "both": {
+    "n": 18601,
+    "wins": 10504,
+    "losses": 7980,
+    "wr": 56.47,
+    "dollars": 423.2,
+    "loss_days": -1024.4,
+    "worst_day": -11.8,
+    "days_stopped": 108,
+    "skipped": {
+     "direction": 45786,
+     "day": 28048,
+     "full": 0
+    }
+   }
+  },
+  "later": {
+   "live now": {
+    "n": 34348,
+    "wins": 20209,
+    "losses": 13810,
+    "wr": 58.84,
+    "dollars": 2357.2,
+    "loss_days": -662.4,
+    "worst_day": -39.6,
+    "days_stopped": 0,
+    "skipped": {
+     "direction": 0,
+     "day": 0,
+     "full": 4775
+    }
+   },
+   "3 open in one direction": {
+    "n": 19535,
+    "wins": 11337,
+    "losses": 7976,
+    "wr": 58.03,
+    "dollars": 1093.6,
+    "loss_days": -436.6,
+    "worst_day": -20.6,
+    "days_stopped": 0,
+    "skipped": {
+     "direction": 46846,
+     "day": 0,
+     "full": 0
+    }
+   },
+   "stop after -$8 on the day": {
+    "n": 23316,
+    "wins": 13625,
+    "losses": 9466,
+    "wr": 58.44,
+    "dollars": 1434.0,
+    "loss_days": -906.2,
+    "worst_day": -16.8,
+    "days_stopped": 95,
+    "skipped": {
+     "direction": 0,
+     "day": 30992,
+     "full": 3358
+    }
+   },
+   "both": {
+    "n": 16095,
+    "wins": 9299,
+    "losses": 6616,
+    "wr": 57.78,
+    "dollars": 823.2,
+    "loss_days": -571.0,
+    "worst_day": -10.6,
+    "days_stopped": 59,
+    "skipped": {
+     "direction": 39045,
+     "day": 16942,
+     "full": 0
+    }
+   }
+  }
+ }
+}

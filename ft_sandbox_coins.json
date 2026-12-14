@@ -1,0 +1,486 @@
+{
+ "generated_utc": "2026-12-09 21:32:04",
+ "limits": {
+  "min_agree": 3,
+  "max_stack": 2
+ },
+ "coins": {
+  "Bitcoin": {
+   "candidates": 82,
+   "list": [
+    {
+     "id": "z120_snap3.0|weekend|10m|Bitcoin",
+     "pick_wr": 59.74,
+     "pick_n": 1304,
+     "rank": 0.5624628784546654,
+     "z": 3.0403788208434013
+    },
+    {
+     "id": "ml_bins_10m_top1|adx_hi|15m|Bitcoin",
+     "pick_wr": 59.83,
+     "pick_n": 1429,
+     "rank": 0.5610506957538838,
+     "z": 3.253355913912464
+    },
+    {
+     "id": "rsi28_ext30|weekend|10m|Bitcoin",
+     "pick_wr": 59.28,
+     "pick_n": 1201,
+     "rank": 0.5579611027031024,
+     "z": 2.541739552719073
+    },
+    {
+     "id": "ml_net_10m_top1|adx_hi|15m|Bitcoin",
+     "pick_wr": 59.89,
+     "pick_n": 1436,
+     "rank": 0.5572719932680784,
+     "z": 3.1552425509864586
+    },
+    {
+     "id": "ml_bins_1m_top5|adx_hi|10m|Bitcoin",
+     "pick_wr": 57.22,
+     "pick_n": 7262,
+     "rank": 0.556849440398347,
+     "z": 2.7542950721778796
+    },
+    {
+     "id": "ml_bins_5m_top5|adx_hi|15m|Bitcoin",
+     "pick_wr": 56.87,
+     "pick_n": 6958,
+     "rank": 0.55633982883256,
+     "z": 2.1878782448329983
+    },
+    {
+     "id": "ml_bins_1m_top1|adx_hi|10m|Bitcoin",
+     "pick_wr": 58.5,
+     "pick_n": 2453,
+     "rank": 0.5562038125164618,
+     "z": 2.890402285794238
+    },
+    {
+     "id": "ml_bins_1m_top5|adx_hi|15m|Bitcoin",
+     "pick_wr": 56.91,
+     "pick_n": 6259,
+     "rank": 0.5561050873870819,
+     "z": 2.156537747575568
+    },
+    {
+     "id": "donch_break_60~inv|adx_hi|15m|Bitcoin",
+     "pick_wr": 56.69,
+     "pick_n": 9466,
+     "rank": 0.5559826767171812,
+     "z": 2.151721390030233
+    },
+    {
+     "id": "ml_bins_5m_top1|adx_hi|10m|Bitcoin",
+     "pick_wr": 57.84,
+     "pick_n": 1760,
+     "rank": 0.555857612757317,
+     "z": 1.9294664830182708
+    },
+    {
+     "id": "ml_bins_10m_top1|adx_hi|10m|Bitcoin",
+     "pick_wr": 57.97,
+     "pick_n": 1649,
+     "rank": 0.5556137049465646,
+     "z": 1.9768290883105009
+    },
+    {
+     "id": "ml_logit_10m_top1|adx_hi|15m|Bitcoin",
+     "pick_wr": 58.89,
+     "pick_n": 1518,
+     "rank": 0.5554223280392883,
+     "z": 2.5671508899329494
+    }
+   ],
+   "book": {
+    "picking days": {
+     "n": 12566,
+     "wins": 7188,
+     "wr": 57.2,
+     "wr_lo": 56.1,
+     "wr_hi": 58.31,
+     "dollars": 372.4,
+     "per_ticket": 0.0296,
+     "tickets_per_day": 22.3,
+     "per_day": 0.66,
+     "day_sd": 5.36,
+     "sharpe_day": 0.123,
+     "worst_day": -16.6,
+     "max_drawdown": 59.2,
+     "losing_days_pct": 44.3,
+     "days_below_minus_15": 1,
+     "days": 564
+    },
+    "B2": {
+     "n": 2607,
+     "wins": 1557,
+     "wr": 59.72,
+     "wr_lo": 57.55,
+     "wr_hi": 61.9,
+     "dollars": 195.6,
+     "per_ticket": 0.075,
+     "tickets_per_day": 19.5,
+     "per_day": 1.46,
+     "day_sd": 4.58,
+     "sharpe_day": 0.319,
+     "worst_day": -11.0,
+     "max_drawdown": 18.6,
+     "losing_days_pct": 36.6,
+     "days_below_minus_15": 0,
+     "days": 134
+    },
+    "late lab window": {
+     "n": 2038,
+     "wins": 1161,
+     "wr": 56.97,
+     "wr_lo": 54.21,
+     "wr_hi": 59.73,
+     "dollars": 51.8,
+     "per_ticket": 0.0254,
+     "tickets_per_day": 20.2,
+     "per_day": 0.513,
+     "day_sd": 5.15,
+     "sharpe_day": 0.1,
+     "worst_day": -10.6,
+     "max_drawdown": 41.4,
+     "losing_days_pct": 44.6,
+     "days_below_minus_15": 0,
+     "days": 101
+    },
+    "both test windows": {
+     "n": 4645,
+     "wins": 2718,
+     "wr": 58.51,
+     "wr_lo": 56.78,
+     "wr_hi": 60.24,
+     "dollars": 247.4,
+     "per_ticket": 0.0533,
+     "tickets_per_day": 19.8,
+     "per_day": 1.053,
+     "day_sd": 4.85,
+     "sharpe_day": 0.217,
+     "worst_day": -11.0,
+     "max_drawdown": 41.4,
+     "losing_days_pct": 40.0,
+     "days_below_minus_15": 0,
+     "days": 235
+    },
+    "down_20_within_30_days_pct": {
+     "B2": 0.0,
+     "late lab window": 29.2
+    },
+    "passed": true
+   }
+  },
+  "LTCUSD": {
+   "candidates": 17,
+   "list": [
+    {
+     "id": "rsi28_ext30|vol_hi|15m|LTCUSD",
+     "pick_wr": 58.25,
+     "pick_n": 1679,
+     "rank": 0.5555468806834957,
+     "z": 2.2210281518298958
+    },
+    {
+     "id": "rsi14_ext20|vol_hi|5m|LTCUSD",
+     "pick_wr": 56.84,
+     "pick_n": 1404,
+     "rank": 0.5451810931947274,
+     "z": 0.9325140776257377
+    },
+    {
+     "id": "ml_net_5m_top1|vol_hi|10m|LTCUSD",
+     "pick_wr": 57.54,
+     "pick_n": 1785,
+     "rank": 0.5448045974871174,
+     "z": 1.6734987915692827
+    },
+    {
+     "id": "ml_logit_1m_top1|vol_hi|5m|LTCUSD",
+     "pick_wr": 57.08,
+     "pick_n": 1335,
+     "rank": 0.544281240570708,
+     "z": 1.0464320853313898
+    },
+    {
+     "id": "z120_snap3.0|weekday|15m|LTCUSD",
+     "pick_wr": 56.86,
+     "pick_n": 2406,
+     "rank": 0.5398522118453665,
+     "z": 1.273270709216249
+    },
+    {
+     "id": "ml_net_1m_top1|vol_hi|5m|LTCUSD",
+     "pick_wr": 56.31,
+     "pick_n": 1966,
+     "rank": 0.5398305656762317,
+     "z": 0.6620357507461266
+    },
+    {
+     "id": "ml_net_10m_top1|adx_hi|15m|LTCUSD",
+     "pick_wr": 56.64,
+     "pick_n": 1801,
+     "rank": 0.5391699881156594,
+     "z": 0.886112865589529
+    },
+    {
+     "id": "z60_snap3.0|vol_hi|15m|LTCUSD",
+     "pick_wr": 56.79,
+     "pick_n": 1775,
+     "rank": 0.5390625,
+     "z": 1.0310180235262945
+    },
+    {
+     "id": "ml_logit_1m_top1|weekend|10m|LTCUSD",
+     "pick_wr": 57.8,
+     "pick_n": 1225,
+     "rank": 0.5388694446794323,
+     "z": 1.424560161194437
+    },
+    {
+     "id": "z60_snap3.0|vol_hi|5m|LTCUSD",
+     "pick_wr": 56.02,
+     "pick_n": 2119,
+     "rank": 0.5386311406609012,
+     "z": 0.41710377264312437
+    },
+    {
+     "id": "ml_net_5m_top1|vol_hi|5m|LTCUSD",
+     "pick_wr": 57.19,
+     "pick_n": 1981,
+     "rank": 0.5383684561108458,
+     "z": 1.3740910213315969
+    },
+    {
+     "id": "rsi28_ext30|vol_hi|10m|LTCUSD",
+     "pick_wr": 56.88,
+     "pick_n": 1890,
+     "rank": 0.5380635878314319,
+     "z": 1.1508537386482989
+    }
+   ],
+   "book": {
+    "picking days": {
+     "n": 3858,
+     "wins": 2262,
+     "wr": 58.63,
+     "wr_lo": 56.66,
+     "wr_hi": 60.6,
+     "dollars": 213.6,
+     "per_ticket": 0.0554,
+     "tickets_per_day": 6.8,
+     "per_day": 0.379,
+     "day_sd": 2.93,
+     "sharpe_day": 0.129,
+     "worst_day": -9.6,
+     "max_drawdown": 21.4,
+     "losing_days_pct": 40.1,
+     "days_below_minus_15": 0,
+     "days": 564
+    },
+    "B2": {
+     "n": 1591,
+     "wins": 900,
+     "wr": 56.57,
+     "wr_lo": 53.75,
+     "wr_hi": 59.39,
+     "dollars": 29.0,
+     "per_ticket": 0.0182,
+     "tickets_per_day": 11.9,
+     "per_day": 0.216,
+     "day_sd": 3.55,
+     "sharpe_day": 0.061,
+     "worst_day": -11.2,
+     "max_drawdown": 47.0,
+     "losing_days_pct": 50.0,
+     "days_below_minus_15": 0,
+     "days": 134
+    },
+    "late lab window": {
+     "n": 931,
+     "wins": 525,
+     "wr": 56.39,
+     "wr_lo": 51.38,
+     "wr_hi": 61.4,
+     "dollars": 14.0,
+     "per_ticket": 0.015,
+     "tickets_per_day": 9.2,
+     "per_day": 0.139,
+     "day_sd": 4.24,
+     "sharpe_day": 0.033,
+     "worst_day": -18.6,
+     "max_drawdown": 36.6,
+     "losing_days_pct": 47.5,
+     "days_below_minus_15": 1,
+     "days": 101
+    },
+    "both test windows": {
+     "n": 2522,
+     "wins": 1425,
+     "wr": 56.5,
+     "wr_lo": 53.94,
+     "wr_hi": 59.06,
+     "dollars": 43.0,
+     "per_ticket": 0.017,
+     "tickets_per_day": 10.7,
+     "per_day": 0.183,
+     "day_sd": 3.85,
+     "sharpe_day": 0.047,
+     "worst_day": -18.6,
+     "max_drawdown": 47.0,
+     "losing_days_pct": 48.9,
+     "days_below_minus_15": 1,
+     "days": 235
+    },
+    "down_20_within_30_days_pct": {
+     "B2": 28.6,
+     "late lab window": 36.1
+    },
+    "passed": false
+   }
+  }
+ },
+ "eth_live_list": {
+  "picking days": {
+   "n": 10309,
+   "wins": 6129,
+   "wr": 59.45,
+   "wr_lo": 58.06,
+   "wr_hi": 60.85,
+   "dollars": 723.2,
+   "per_ticket": 0.0702,
+   "tickets_per_day": 18.3,
+   "per_day": 1.282,
+   "day_sd": 5.6,
+   "sharpe_day": 0.229,
+   "worst_day": -28.8,
+   "max_drawdown": 47.8,
+   "losing_days_pct": 39.7,
+   "days_below_minus_15": 4,
+   "days": 564
+  },
+  "B2": {
+   "n": 2628,
+   "wins": 1587,
+   "wr": 60.39,
+   "wr_lo": 57.56,
+   "wr_hi": 63.21,
+   "dollars": 228.6,
+   "per_ticket": 0.087,
+   "tickets_per_day": 19.6,
+   "per_day": 1.706,
+   "day_sd": 5.86,
+   "sharpe_day": 0.291,
+   "worst_day": -19.6,
+   "max_drawdown": 35.4,
+   "losing_days_pct": 37.3,
+   "days_below_minus_15": 1,
+   "days": 134
+  },
+  "late lab window": {
+   "n": 1858,
+   "wins": 1130,
+   "wr": 60.82,
+   "wr_lo": 57.5,
+   "wr_hi": 64.13,
+   "dollars": 176.0,
+   "per_ticket": 0.0947,
+   "tickets_per_day": 18.4,
+   "per_day": 1.743,
+   "day_sd": 5.62,
+   "sharpe_day": 0.31,
+   "worst_day": -12.8,
+   "max_drawdown": 27.6,
+   "losing_days_pct": 36.6,
+   "days_below_minus_15": 0,
+   "days": 101
+  },
+  "both test windows": {
+   "n": 4486,
+   "wins": 2717,
+   "wr": 60.57,
+   "wr_lo": 58.42,
+   "wr_hi": 62.71,
+   "dollars": 404.6,
+   "per_ticket": 0.0902,
+   "tickets_per_day": 19.1,
+   "per_day": 1.722,
+   "day_sd": 5.75,
+   "sharpe_day": 0.3,
+   "worst_day": -19.6,
+   "max_drawdown": 35.4,
+   "losing_days_pct": 37.0,
+   "days_below_minus_15": 1,
+   "days": 235
+  },
+  "down_20_within_30_days_pct": {
+   "B2": 4.8,
+   "late lab window": 11.1
+  }
+ },
+ "combined": {
+  "B2": {
+   "n": 5235,
+   "wins": 3144,
+   "wr": 60.06,
+   "wr_lo": 58.03,
+   "wr_hi": 62.09,
+   "dollars": 424.2,
+   "per_ticket": 0.081,
+   "tickets_per_day": 39.1,
+   "per_day": 3.166,
+   "day_sd": 8.39,
+   "sharpe_day": 0.377,
+   "worst_day": -22.8,
+   "max_drawdown": 35.8,
+   "losing_days_pct": 34.3,
+   "days_below_minus_15": 3,
+   "days": 134
+  },
+  "late lab window": {
+   "n": 3896,
+   "wins": 2291,
+   "wr": 58.8,
+   "wr_lo": 56.34,
+   "wr_hi": 61.27,
+   "dollars": 227.8,
+   "per_ticket": 0.0585,
+   "tickets_per_day": 38.6,
+   "per_day": 2.255,
+   "day_sd": 8.74,
+   "sharpe_day": 0.258,
+   "worst_day": -18.0,
+   "max_drawdown": 42.0,
+   "losing_days_pct": 39.6,
+   "days_below_minus_15": 2,
+   "days": 101
+  },
+  "both test windows": {
+   "n": 9131,
+   "wins": 5435,
+   "wr": 59.52,
+   "wr_lo": 57.96,
+   "wr_hi": 61.09,
+   "dollars": 652.0,
+   "per_ticket": 0.0714,
+   "tickets_per_day": 38.9,
+   "per_day": 2.774,
+   "day_sd": 8.54,
+   "sharpe_day": 0.325,
+   "worst_day": -22.8,
+   "max_drawdown": 42.0,
+   "losing_days_pct": 36.6,
+   "days_below_minus_15": 5,
+   "days": 235
+  },
+  "down_20_within_30_days_pct": {
+   "B2": 9.5,
+   "late lab window": 12.5
+  }
+ },
+ "passed": [
+  "Bitcoin"
+ ]
+}

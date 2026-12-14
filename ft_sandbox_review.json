@@ -1,0 +1,1717 @@
+{
+ "generated_utc": "2026-12-05 06:24:35",
+ "breakeven_pct": 55.56,
+ "periods": {
+  "fresh": "18 Jun 2024 - 8 Oct 2025, fetched today",
+  "back": "8 Oct 2025 - 16 May 2026, older than the lab data",
+  "disc": "lab discovery (models were fitted here)",
+  "val": "lab validation (rules were chosen with it)",
+  "hold": "lab holdout (rules were chosen with it)",
+  "fwd": "after the 2 Dec freeze"
+ },
+ "z_rule_recomputed": {
+  "identical_bars": 3893250,
+  "bars": 3893250,
+  "fresh_all_day": {
+   "n": 9587,
+   "wins": 5349,
+   "wr": 55.79,
+   "lo": 54.67,
+   "hi": 56.92,
+   "lo_naive": 54.8,
+   "hi_naive": 56.79,
+   "days": 478,
+   "ev_per_1": 0.0043
+  },
+  "fresh_new_york": {
+   "n": 2191,
+   "wins": 1279,
+   "wr": 58.38,
+   "lo": 55.7,
+   "hi": 61.05,
+   "lo_naive": 56.31,
+   "hi_naive": 60.44,
+   "days": 395,
+   "ev_per_1": 0.0508
+  }
+ },
+ "book": {
+  "rules": [
+   {
+    "id": "ml_bins_1m_top1|all|5m|ETHUSD",
+    "fresh": {
+     "n": 4556,
+     "wins": 2579,
+     "wr": 56.61,
+     "lo": 55.1,
+     "hi": 58.12,
+     "lo_naive": 55.17,
+     "hi_naive": 58.05,
+     "days": 472,
+     "ev_per_1": 0.0189
+    },
+    "back": {
+     "n": 1767,
+     "wins": 1060,
+     "wr": 59.99,
+     "lo": 57.61,
+     "hi": 62.36,
+     "lo_naive": 57.7,
+     "hi_naive": 62.27,
+     "days": 215,
+     "ev_per_1": 0.0798
+    },
+    "disc": {
+     "n": 863,
+     "wins": 526,
+     "wr": 60.95,
+     "lo": 57.53,
+     "hi": 64.37,
+     "lo_naive": 57.7,
+     "hi_naive": 64.21,
+     "days": 98,
+     "ev_per_1": 0.0971
+    },
+    "val": {
+     "n": 469,
+     "wins": 284,
+     "wr": 60.55,
+     "lo": 56.68,
+     "hi": 64.43,
+     "lo_naive": 56.13,
+     "hi_naive": 64.98,
+     "days": 51,
+     "ev_per_1": 0.09
+    },
+    "hold": {
+     "n": 375,
+     "wins": 242,
+     "wr": 64.53,
+     "lo": 60.66,
+     "hi": 68.4,
+     "lo_naive": 59.69,
+     "hi_naive": 69.38,
+     "days": 49,
+     "ev_per_1": 0.1616
+    },
+    "fwd": {
+     "n": 11,
+     "wins": 7,
+     "wr": 63.64,
+     "lo": 39.18,
+     "hi": 88.1,
+     "lo_naive": 35.21,
+     "hi_naive": 92.06,
+     "days": 3,
+     "ev_per_1": 0.1455
+    }
+   },
+   {
+    "id": "ml_net_5m_top5|adx_hi|10m|ETHUSD",
+    "fresh": {
+     "n": 6328,
+     "wins": 3678,
+     "wr": 58.12,
+     "lo": 56.83,
+     "hi": 59.41,
+     "lo_naive": 56.91,
+     "hi_naive": 59.34,
+     "days": 478,
+     "ev_per_1": 0.0462
+    },
+    "back": {
+     "n": 2886,
+     "wins": 1664,
+     "wr": 57.66,
+     "lo": 55.79,
+     "hi": 59.53,
+     "lo_naive": 55.85,
+     "hi_naive": 59.46,
+     "days": 219,
+     "ev_per_1": 0.0378
+    },
+    "disc": {
+     "n": 1356,
+     "wins": 819,
+     "wr": 60.4,
+     "lo": 57.77,
+     "hi": 63.03,
+     "lo_naive": 57.8,
+     "hi_naive": 63.0,
+     "days": 100,
+     "ev_per_1": 0.0872
+    },
+    "val": {
+     "n": 652,
+     "wins": 401,
+     "wr": 61.5,
+     "lo": 58.28,
+     "hi": 64.73,
+     "lo_naive": 57.77,
+     "hi_naive": 65.24,
+     "days": 51,
+     "ev_per_1": 0.1071
+    },
+    "hold": {
+     "n": 580,
+     "wins": 351,
+     "wr": 60.52,
+     "lo": 57.21,
+     "hi": 63.83,
+     "lo_naive": 56.54,
+     "hi_naive": 64.5,
+     "days": 50,
+     "ev_per_1": 0.0893
+    },
+    "fwd": {
+     "n": 42,
+     "wins": 21,
+     "wr": 50.0,
+     "lo": 39.22,
+     "hi": 60.78,
+     "lo_naive": 34.88,
+     "hi_naive": 65.12,
+     "days": 4,
+     "ev_per_1": -0.1
+    }
+   },
+   {
+    "id": "ml_logit_5m_top5|adx_hi|10m|ETHUSD",
+    "fresh": {
+     "n": 5053,
+     "wins": 2906,
+     "wr": 57.51,
+     "lo": 56.02,
+     "hi": 59.0,
+     "lo_naive": 56.15,
+     "hi_naive": 58.87,
+     "days": 477,
+     "ev_per_1": 0.0352
+    },
+    "back": {
+     "n": 2460,
+     "wins": 1430,
+     "wr": 58.13,
+     "lo": 56.11,
+     "hi": 60.15,
+     "lo_naive": 56.18,
+     "hi_naive": 60.08,
+     "days": 219,
+     "ev_per_1": 0.0463
+    },
+    "disc": {
+     "n": 1133,
+     "wins": 683,
+     "wr": 60.28,
+     "lo": 57.46,
+     "hi": 63.1,
+     "lo_naive": 57.43,
+     "hi_naive": 63.13,
+     "days": 100,
+     "ev_per_1": 0.0851
+    },
+    "val": {
+     "n": 525,
+     "wins": 330,
+     "wr": 62.86,
+     "lo": 58.84,
+     "hi": 66.88,
+     "lo_naive": 58.72,
+     "hi_naive": 66.99,
+     "days": 51,
+     "ev_per_1": 0.1314
+    },
+    "hold": {
+     "n": 489,
+     "wins": 298,
+     "wr": 60.94,
+     "lo": 57.22,
+     "hi": 64.66,
+     "lo_naive": 56.62,
+     "hi_naive": 65.27,
+     "days": 50,
+     "ev_per_1": 0.0969
+    },
+    "fwd": {
+     "n": 31,
+     "wins": 18,
+     "wr": 58.06,
+     "lo": 48.42,
+     "hi": 67.71,
+     "lo_naive": 40.69,
+     "hi_naive": 75.44,
+     "days": 4,
+     "ev_per_1": 0.0452
+    }
+   },
+   {
+    "id": "ml_logit_10m_top5|all|15m|ETHUSD",
+    "fresh": {
+     "n": 7324,
+     "wins": 4142,
+     "wr": 56.55,
+     "lo": 55.42,
+     "hi": 57.68,
+     "lo_naive": 55.42,
+     "hi_naive": 57.69,
+     "days": 478,
+     "ev_per_1": 0.018
+    },
+    "back": {
+     "n": 3347,
+     "wins": 1888,
+     "wr": 56.41,
+     "lo": 54.74,
+     "hi": 58.08,
+     "lo_naive": 54.73,
+     "hi_naive": 58.09,
+     "days": 219,
+     "ev_per_1": 0.0154
+    },
+    "disc": {
+     "n": 1525,
+     "wins": 920,
+     "wr": 60.33,
+     "lo": 58.0,
+     "hi": 62.65,
+     "lo_naive": 57.87,
+     "hi_naive": 62.78,
+     "days": 100,
+     "ev_per_1": 0.0859
+    },
+    "val": {
+     "n": 744,
+     "wins": 450,
+     "wr": 60.48,
+     "lo": 56.97,
+     "hi": 63.99,
+     "lo_naive": 56.97,
+     "hi_naive": 64.0,
+     "days": 51,
+     "ev_per_1": 0.0887
+    },
+    "hold": {
+     "n": 693,
+     "wins": 423,
+     "wr": 61.04,
+     "lo": 58.37,
+     "hi": 63.71,
+     "lo_naive": 57.41,
+     "hi_naive": 64.67,
+     "days": 50,
+     "ev_per_1": 0.0987
+    },
+    "fwd": {
+     "n": 37,
+     "wins": 22,
+     "wr": 59.46,
+     "lo": 54.07,
+     "hi": 64.85,
+     "lo_naive": 43.64,
+     "hi_naive": 75.28,
+     "days": 4,
+     "ev_per_1": 0.0703
+    }
+   },
+   {
+    "id": "donch_break_240~inv|vol_hi|15m|ETHUSD",
+    "fresh": {
+     "n": 3658,
+     "wins": 2082,
+     "wr": 56.92,
+     "lo": 55.27,
+     "hi": 58.56,
+     "lo_naive": 55.31,
+     "hi_naive": 58.52,
+     "days": 477,
+     "ev_per_1": 0.0245
+    },
+    "back": {
+     "n": 1578,
+     "wins": 870,
+     "wr": 55.13,
+     "lo": 52.81,
+     "hi": 57.46,
+     "lo_naive": 52.68,
+     "hi_naive": 57.59,
+     "days": 219,
+     "ev_per_1": -0.0076
+    },
+    "disc": {
+     "n": 735,
+     "wins": 440,
+     "wr": 59.86,
+     "lo": 56.36,
+     "hi": 63.37,
+     "lo_naive": 56.32,
+     "hi_naive": 63.41,
+     "days": 100,
+     "ev_per_1": 0.0776
+    },
+    "val": {
+     "n": 364,
+     "wins": 224,
+     "wr": 61.54,
+     "lo": 56.09,
+     "hi": 66.99,
+     "lo_naive": 56.54,
+     "hi_naive": 66.54,
+     "days": 51,
+     "ev_per_1": 0.1077
+    },
+    "hold": {
+     "n": 354,
+     "wins": 226,
+     "wr": 63.84,
+     "lo": 58.9,
+     "hi": 68.79,
+     "lo_naive": 58.84,
+     "hi_naive": 68.85,
+     "days": 50,
+     "ev_per_1": 0.1492
+    },
+    "fwd": {
+     "n": 18,
+     "wins": 8,
+     "wr": 44.44,
+     "lo": -13.97,
+     "hi": 102.86,
+     "lo_naive": 21.49,
+     "hi_naive": 67.4,
+     "days": 3,
+     "ev_per_1": -0.2
+    }
+   },
+   {
+    "id": "ml_bins_5m_top5|vol_hi|5m|ETHUSD",
+    "fresh": {
+     "n": 6340,
+     "wins": 3577,
+     "wr": 56.42,
+     "lo": 55.16,
+     "hi": 57.68,
+     "lo_naive": 55.2,
+     "hi_naive": 57.64,
+     "days": 478,
+     "ev_per_1": 0.0156
+    },
+    "back": {
+     "n": 2689,
+     "wins": 1564,
+     "wr": 58.16,
+     "lo": 56.5,
+     "hi": 59.83,
+     "lo_naive": 56.3,
+     "hi_naive": 60.03,
+     "days": 219,
+     "ev_per_1": 0.0469
+    },
+    "disc": {
+     "n": 1332,
+     "wins": 801,
+     "wr": 60.14,
+     "lo": 57.69,
+     "hi": 62.58,
+     "lo_naive": 57.51,
+     "hi_naive": 62.76,
+     "days": 100,
+     "ev_per_1": 0.0824
+    },
+    "val": {
+     "n": 625,
+     "wins": 377,
+     "wr": 60.32,
+     "lo": 56.27,
+     "hi": 64.37,
+     "lo_naive": 56.48,
+     "hi_naive": 64.16,
+     "days": 51,
+     "ev_per_1": 0.0858
+    },
+    "hold": {
+     "n": 618,
+     "wins": 370,
+     "wr": 59.87,
+     "lo": 56.38,
+     "hi": 63.36,
+     "lo_naive": 56.01,
+     "hi_naive": 63.74,
+     "days": 50,
+     "ev_per_1": 0.0777
+    },
+    "fwd": {
+     "n": 29,
+     "wins": 14,
+     "wr": 48.28,
+     "lo": 40.17,
+     "hi": 56.38,
+     "lo_naive": 30.09,
+     "hi_naive": 66.46,
+     "days": 3,
+     "ev_per_1": -0.131
+    }
+   },
+   {
+    "id": "ml_logit_10m_top5|weekday|15m|ALL",
+    "fresh": {
+     "n": 10004,
+     "wins": 5542,
+     "wr": 55.4,
+     "lo": 54.3,
+     "hi": 56.49,
+     "lo_naive": 54.42,
+     "hi_naive": 56.37,
+     "days": 342,
+     "ev_per_1": -0.0028
+    },
+    "back": {
+     "n": 4678,
+     "wins": 2567,
+     "wr": 54.87,
+     "lo": 52.96,
+     "hi": 56.79,
+     "lo_naive": 53.45,
+     "hi_naive": 56.3,
+     "days": 157,
+     "ev_per_1": -0.0123
+    },
+    "disc": {
+     "n": 2156,
+     "wins": 1262,
+     "wr": 58.53,
+     "lo": 56.47,
+     "hi": 60.6,
+     "lo_naive": 56.45,
+     "hi_naive": 60.61,
+     "days": 70,
+     "ev_per_1": 0.0536
+    },
+    "val": {
+     "n": 1159,
+     "wins": 681,
+     "wr": 58.76,
+     "lo": 55.58,
+     "hi": 61.93,
+     "lo_naive": 55.92,
+     "hi_naive": 61.59,
+     "days": 37,
+     "ev_per_1": 0.0576
+    },
+    "hold": {
+     "n": 910,
+     "wins": 545,
+     "wr": 59.89,
+     "lo": 56.16,
+     "hi": 63.62,
+     "lo_naive": 56.71,
+     "hi_naive": 63.07,
+     "days": 36,
+     "ev_per_1": 0.078
+    },
+    "fwd": {
+     "n": 81,
+     "wins": 44,
+     "wr": 54.32,
+     "lo": 49.21,
+     "hi": 59.44,
+     "lo_naive": 43.47,
+     "hi_naive": 65.17,
+     "days": 3,
+     "ev_per_1": -0.0222
+    }
+   },
+   {
+    "id": "z120_snap3.0|all|10m|ALL",
+    "fresh": {
+     "n": 10970,
+     "wins": 6175,
+     "wr": 56.29,
+     "lo": 55.18,
+     "hi": 57.4,
+     "lo_naive": 55.36,
+     "hi_naive": 57.22,
+     "days": 478,
+     "ev_per_1": 0.0132
+    },
+    "back": {
+     "n": 5456,
+     "wins": 3130,
+     "wr": 57.37,
+     "lo": 55.78,
+     "hi": 58.95,
+     "lo_naive": 56.06,
+     "hi_naive": 58.68,
+     "days": 219,
+     "ev_per_1": 0.0326
+    },
+    "disc": {
+     "n": 2546,
+     "wins": 1489,
+     "wr": 58.48,
+     "lo": 56.06,
+     "hi": 60.91,
+     "lo_naive": 56.57,
+     "hi_naive": 60.4,
+     "days": 100,
+     "ev_per_1": 0.0527
+    },
+    "val": {
+     "n": 1266,
+     "wins": 738,
+     "wr": 58.29,
+     "lo": 55.51,
+     "hi": 61.08,
+     "lo_naive": 55.58,
+     "hi_naive": 61.01,
+     "days": 51,
+     "ev_per_1": 0.0493
+    },
+    "hold": {
+     "n": 1276,
+     "wins": 755,
+     "wr": 59.17,
+     "lo": 55.8,
+     "hi": 62.54,
+     "lo_naive": 56.47,
+     "hi_naive": 61.87,
+     "days": 50,
+     "ev_per_1": 0.065
+    },
+    "fwd": {
+     "n": 80,
+     "wins": 48,
+     "wr": 60.0,
+     "lo": 30.3,
+     "hi": 89.7,
+     "lo_naive": 49.26,
+     "hi_naive": 70.74,
+     "days": 3,
+     "ev_per_1": 0.08
+    }
+   },
+   {
+    "id": "ml_logit_1m_top1|all|10m|ALL",
+    "fresh": {
+     "n": 8232,
+     "wins": 4602,
+     "wr": 55.9,
+     "lo": 54.64,
+     "hi": 57.17,
+     "lo_naive": 54.83,
+     "hi_naive": 56.98,
+     "days": 478,
+     "ev_per_1": 0.0063
+    },
+    "back": {
+     "n": 4903,
+     "wins": 2775,
+     "wr": 56.6,
+     "lo": 54.88,
+     "hi": 58.32,
+     "lo_naive": 55.21,
+     "hi_naive": 57.99,
+     "days": 219,
+     "ev_per_1": 0.0188
+    },
+    "disc": {
+     "n": 2617,
+     "wins": 1517,
+     "wr": 57.97,
+     "lo": 56.11,
+     "hi": 59.82,
+     "lo_naive": 56.08,
+     "hi_naive": 59.86,
+     "days": 100,
+     "ev_per_1": 0.0434
+    },
+    "val": {
+     "n": 1068,
+     "wins": 638,
+     "wr": 59.74,
+     "lo": 56.77,
+     "hi": 62.71,
+     "lo_naive": 56.8,
+     "hi_naive": 62.68,
+     "days": 51,
+     "ev_per_1": 0.0753
+    },
+    "hold": {
+     "n": 1002,
+     "wins": 608,
+     "wr": 60.68,
+     "lo": 57.18,
+     "hi": 64.18,
+     "lo_naive": 57.65,
+     "hi_naive": 63.7,
+     "days": 50,
+     "ev_per_1": 0.0922
+    },
+    "fwd": {
+     "n": 46,
+     "wins": 27,
+     "wr": 58.7,
+     "lo": 47.47,
+     "hi": 69.92,
+     "lo_naive": 44.47,
+     "hi_naive": 72.92,
+     "days": 4,
+     "ev_per_1": 0.0565
+    }
+   },
+   {
+    "id": "donch_break_240~inv|vol_hi|5m|ALL",
+    "fresh": {
+     "n": 15259,
+     "wins": 8308,
+     "wr": 54.45,
+     "lo": 53.55,
+     "hi": 55.35,
+     "lo_naive": 53.66,
+     "hi_naive": 55.24,
+     "days": 478,
+     "ev_per_1": -0.02
+    },
+    "back": {
+     "n": 6242,
+     "wins": 3549,
+     "wr": 56.86,
+     "lo": 55.53,
+     "hi": 58.18,
+     "lo_naive": 55.63,
+     "hi_naive": 58.09,
+     "days": 219,
+     "ev_per_1": 0.0234
+    },
+    "disc": {
+     "n": 2884,
+     "wins": 1678,
+     "wr": 58.18,
+     "lo": 55.84,
+     "hi": 60.53,
+     "lo_naive": 56.38,
+     "hi_naive": 59.98,
+     "days": 100,
+     "ev_per_1": 0.0473
+    },
+    "val": {
+     "n": 1511,
+     "wins": 878,
+     "wr": 58.11,
+     "lo": 55.32,
+     "hi": 60.89,
+     "lo_naive": 55.62,
+     "hi_naive": 60.59,
+     "days": 51,
+     "ev_per_1": 0.0459
+    },
+    "hold": {
+     "n": 1373,
+     "wins": 797,
+     "wr": 58.05,
+     "lo": 54.88,
+     "hi": 61.21,
+     "lo_naive": 55.44,
+     "hi_naive": 60.66,
+     "days": 50,
+     "ev_per_1": 0.0449
+    },
+    "fwd": {
+     "n": 90,
+     "wins": 45,
+     "wr": 50.0,
+     "lo": 38.22,
+     "hi": 61.78,
+     "lo_naive": 39.67,
+     "hi_naive": 60.33,
+     "days": 3,
+     "ev_per_1": -0.1
+    }
+   },
+   {
+    "id": "z120_snap3.0|vol_hi|5m|ALL",
+    "fresh": {
+     "n": 9587,
+     "wins": 5349,
+     "wr": 55.79,
+     "lo": 54.67,
+     "hi": 56.92,
+     "lo_naive": 54.8,
+     "hi_naive": 56.79,
+     "days": 478,
+     "ev_per_1": 0.0043
+    },
+    "back": {
+     "n": 5046,
+     "wins": 2895,
+     "wr": 57.37,
+     "lo": 55.46,
+     "hi": 59.29,
+     "lo_naive": 56.01,
+     "hi_naive": 58.74,
+     "days": 219,
+     "ev_per_1": 0.0327
+    },
+    "disc": {
+     "n": 2324,
+     "wins": 1399,
+     "wr": 60.2,
+     "lo": 57.52,
+     "hi": 62.88,
+     "lo_naive": 58.21,
+     "hi_naive": 62.19,
+     "days": 100,
+     "ev_per_1": 0.0836
+    },
+    "val": {
+     "n": 1101,
+     "wins": 639,
+     "wr": 58.04,
+     "lo": 54.42,
+     "hi": 61.66,
+     "lo_naive": 55.12,
+     "hi_naive": 60.95,
+     "days": 51,
+     "ev_per_1": 0.0447
+    },
+    "hold": {
+     "n": 1167,
+     "wins": 681,
+     "wr": 58.35,
+     "lo": 54.98,
+     "hi": 61.73,
+     "lo_naive": 55.53,
+     "hi_naive": 61.18,
+     "days": 50,
+     "ev_per_1": 0.0504
+    },
+    "fwd": {
+     "n": 84,
+     "wins": 47,
+     "wr": 55.95,
+     "lo": 43.21,
+     "hi": 68.7,
+     "lo_naive": 45.34,
+     "hi_naive": 66.57,
+     "days": 3,
+     "ev_per_1": 0.0071
+    }
+   },
+   {
+    "id": "ml_net_5m_top5|adx_hi|5m|Bitcoin",
+    "fresh": {
+     "n": 7592,
+     "wins": 4116,
+     "wr": 54.21,
+     "lo": 53.03,
+     "hi": 55.4,
+     "lo_naive": 53.09,
+     "hi_naive": 55.34,
+     "days": 478,
+     "ev_per_1": -0.0241
+    },
+    "back": {
+     "n": 3031,
+     "wins": 1755,
+     "wr": 57.9,
+     "lo": 56.17,
+     "hi": 59.63,
+     "lo_naive": 56.14,
+     "hi_naive": 59.66,
+     "days": 219,
+     "ev_per_1": 0.0422
+    },
+    "disc": {
+     "n": 1564,
+     "wins": 899,
+     "wr": 57.48,
+     "lo": 55.09,
+     "hi": 59.87,
+     "lo_naive": 55.03,
+     "hi_naive": 59.93,
+     "days": 100,
+     "ev_per_1": 0.0347
+    },
+    "val": {
+     "n": 762,
+     "wins": 449,
+     "wr": 58.92,
+     "lo": 55.58,
+     "hi": 62.27,
+     "lo_naive": 55.43,
+     "hi_naive": 62.42,
+     "days": 51,
+     "ev_per_1": 0.0606
+    },
+    "hold": {
+     "n": 722,
+     "wins": 423,
+     "wr": 58.59,
+     "lo": 54.85,
+     "hi": 62.33,
+     "lo_naive": 54.99,
+     "hi_naive": 62.18,
+     "days": 50,
+     "ev_per_1": 0.0546
+    },
+    "fwd": {
+     "n": 31,
+     "wins": 20,
+     "wr": 64.52,
+     "lo": 56.46,
+     "hi": 72.57,
+     "lo_naive": 47.67,
+     "hi_naive": 81.36,
+     "days": 4,
+     "ev_per_1": 0.1613
+    }
+   }
+  ],
+  "pooled": {
+   "fresh": {
+    "n": 94903,
+    "wins": 53056,
+    "wr": 55.91,
+    "lo": 55.24,
+    "hi": 56.57,
+    "lo_naive": 55.59,
+    "hi_naive": 56.22,
+    "days": 478,
+    "ev_per_1": 0.0063
+   },
+   "back": {
+    "n": 44083,
+    "wins": 25147,
+    "wr": 57.04,
+    "lo": 55.95,
+    "hi": 58.14,
+    "lo_naive": 56.58,
+    "hi_naive": 57.51,
+    "days": 219,
+    "ev_per_1": 0.0268
+   },
+   "disc": {
+    "n": 21035,
+    "wins": 12433,
+    "wr": 59.11,
+    "lo": 57.68,
+    "hi": 60.54,
+    "lo_naive": 58.44,
+    "hi_naive": 59.77,
+    "days": 100,
+    "ev_per_1": 0.0639
+   },
+   "val": {
+    "n": 10246,
+    "wins": 6089,
+    "wr": 59.43,
+    "lo": 57.56,
+    "hi": 61.29,
+    "lo_naive": 58.48,
+    "hi_naive": 60.38,
+    "days": 51,
+    "ev_per_1": 0.0697
+   },
+   "hold": {
+    "n": 9559,
+    "wins": 5719,
+    "wr": 59.83,
+    "lo": 57.85,
+    "hi": 61.81,
+    "lo_naive": 58.85,
+    "hi_naive": 60.81,
+    "days": 50,
+    "ev_per_1": 0.0769
+   },
+   "fwd": {
+    "n": 580,
+    "wins": 321,
+    "wr": 55.34,
+    "lo": 46.21,
+    "hi": 64.48,
+    "lo_naive": 51.3,
+    "hi_naive": 59.39,
+    "days": 4,
+    "ev_per_1": -0.0038
+   }
+  },
+  "unseen_fresh_plus_back": {
+   "n": 138986,
+   "wins": 78203,
+   "wr": 56.27,
+   "lo": 55.69,
+   "hi": 56.84,
+   "lo_naive": 56.01,
+   "hi_naive": 56.53,
+   "days": 696,
+   "ev_per_1": 0.0128
+  }
+ },
+ "book_by_quarter": [
+  {
+   "quarter": "2024-Q2",
+   "n": 2910,
+   "wins": 1650,
+   "wr": 56.7,
+   "lo": 53.52,
+   "hi": 59.88,
+   "lo_naive": 54.9,
+   "hi_naive": 58.5,
+   "days": 13,
+   "ev_per_1": 0.0206
+  },
+  {
+   "quarter": "2024-Q3",
+   "n": 18919,
+   "wins": 10761,
+   "wr": 56.88,
+   "lo": 55.27,
+   "hi": 58.49,
+   "lo_naive": 56.17,
+   "hi_naive": 57.59,
+   "days": 92,
+   "ev_per_1": 0.0238
+  },
+  {
+   "quarter": "2024-Q4",
+   "n": 17807,
+   "wins": 9521,
+   "wr": 53.47,
+   "lo": 51.93,
+   "hi": 55.0,
+   "lo_naive": 52.74,
+   "hi_naive": 54.2,
+   "days": 92,
+   "ev_per_1": -0.0376
+  },
+  {
+   "quarter": "2025-Q1",
+   "n": 17226,
+   "wins": 9747,
+   "wr": 56.58,
+   "lo": 55.08,
+   "hi": 58.09,
+   "lo_naive": 55.84,
+   "hi_naive": 57.32,
+   "days": 90,
+   "ev_per_1": 0.0185
+  },
+  {
+   "quarter": "2025-Q2",
+   "n": 18981,
+   "wins": 10702,
+   "wr": 56.38,
+   "lo": 54.87,
+   "hi": 57.89,
+   "lo_naive": 55.68,
+   "hi_naive": 57.09,
+   "days": 91,
+   "ev_per_1": 0.0149
+  },
+  {
+   "quarter": "2025-Q3",
+   "n": 17579,
+   "wins": 9867,
+   "wr": 56.13,
+   "lo": 54.72,
+   "hi": 57.54,
+   "lo_naive": 55.4,
+   "hi_naive": 56.86,
+   "days": 92,
+   "ev_per_1": 0.0103
+  },
+  {
+   "quarter": "2025-Q4",
+   "n": 17735,
+   "wins": 10031,
+   "wr": 56.56,
+   "lo": 54.63,
+   "hi": 58.49,
+   "lo_naive": 55.83,
+   "hi_naive": 57.29,
+   "days": 92,
+   "ev_per_1": 0.0181
+  },
+  {
+   "quarter": "2026-Q1",
+   "n": 18677,
+   "wins": 10671,
+   "wr": 57.13,
+   "lo": 55.55,
+   "hi": 58.72,
+   "lo_naive": 56.42,
+   "hi_naive": 57.84,
+   "days": 89,
+   "ev_per_1": 0.0284
+  },
+  {
+   "quarter": "2026-Q2",
+   "n": 18419,
+   "wins": 10689,
+   "wr": 58.03,
+   "lo": 56.48,
+   "hi": 59.59,
+   "lo_naive": 57.32,
+   "hi_naive": 58.75,
+   "days": 91,
+   "ev_per_1": 0.0446
+  },
+  {
+   "quarter": "2026-Q3",
+   "n": 19320,
+   "wins": 11409,
+   "wr": 59.05,
+   "lo": 57.65,
+   "hi": 60.46,
+   "lo_naive": 58.36,
+   "hi_naive": 59.75,
+   "days": 92,
+   "ev_per_1": 0.063
+  },
+  {
+   "quarter": "2026-Q4",
+   "n": 12833,
+   "wins": 7717,
+   "wr": 60.13,
+   "lo": 58.47,
+   "hi": 61.8,
+   "lo_naive": 59.29,
+   "hi_naive": 60.98,
+   "days": 66,
+   "ev_per_1": 0.0824
+  }
+ ],
+ "confidence_curve_frozen_unseen": [
+  {
+   "model": "ml_logit_5m",
+   "expiry_m": 5,
+   "buckets": [
+    {
+     "bucket": "top 20-5%",
+     "n": 194005,
+     "wins": 101851,
+     "wr": 52.5,
+     "lo": 52.22,
+     "hi": 52.78,
+     "lo_naive": 52.28,
+     "hi_naive": 52.72,
+     "days": 696,
+     "ev_per_1": -0.055
+    },
+    {
+     "bucket": "top 5-1%",
+     "n": 53153,
+     "wins": 28912,
+     "wr": 54.39,
+     "lo": 53.85,
+     "hi": 54.93,
+     "lo_naive": 53.97,
+     "hi_naive": 54.82,
+     "days": 696,
+     "ev_per_1": -0.0209
+    },
+    {
+     "bucket": "top 1-0.2%",
+     "n": 9962,
+     "wins": 5574,
+     "wr": 55.95,
+     "lo": 54.85,
+     "hi": 57.05,
+     "lo_naive": 54.98,
+     "hi_naive": 56.93,
+     "days": 609,
+     "ev_per_1": 0.0071
+    },
+    {
+     "bucket": "top 0.2-0.05%",
+     "n": 1865,
+     "wins": 1050,
+     "wr": 56.3,
+     "lo": 53.82,
+     "hi": 58.78,
+     "lo_naive": 54.05,
+     "hi_naive": 58.55,
+     "days": 279,
+     "ev_per_1": 0.0134
+    },
+    {
+     "bucket": "top 0.05%",
+     "n": 488,
+     "wins": 288,
+     "wr": 59.02,
+     "lo": 53.73,
+     "hi": 64.3,
+     "lo_naive": 54.65,
+     "hi_naive": 63.38,
+     "days": 153,
+     "ev_per_1": 0.0623
+    }
+   ]
+  },
+  {
+   "model": "ml_bins_5m",
+   "expiry_m": 5,
+   "buckets": [
+    {
+     "bucket": "top 20-5%",
+     "n": 192813,
+     "wins": 101999,
+     "wr": 52.9,
+     "lo": 52.62,
+     "hi": 53.18,
+     "lo_naive": 52.68,
+     "hi_naive": 53.12,
+     "days": 696,
+     "ev_per_1": -0.0478
+    },
+    {
+     "bucket": "top 5-1%",
+     "n": 63164,
+     "wins": 34541,
+     "wr": 54.68,
+     "lo": 54.21,
+     "hi": 55.16,
+     "lo_naive": 54.3,
+     "hi_naive": 55.07,
+     "days": 696,
+     "ev_per_1": -0.0157
+    },
+    {
+     "bucket": "top 1-0.2%",
+     "n": 13281,
+     "wins": 7383,
+     "wr": 55.59,
+     "lo": 54.67,
+     "hi": 56.51,
+     "lo_naive": 54.75,
+     "hi_naive": 56.44,
+     "days": 531,
+     "ev_per_1": 0.0006
+    },
+    {
+     "bucket": "top 0.2-0.05%",
+     "n": 3191,
+     "wins": 1785,
+     "wr": 55.94,
+     "lo": 54.11,
+     "hi": 57.77,
+     "lo_naive": 54.22,
+     "hi_naive": 57.66,
+     "days": 198,
+     "ev_per_1": 0.0069
+    },
+    {
+     "bucket": "top 0.05%",
+     "n": 861,
+     "wins": 515,
+     "wr": 59.81,
+     "lo": 55.94,
+     "hi": 63.69,
+     "lo_naive": 56.54,
+     "hi_naive": 63.09,
+     "days": 178,
+     "ev_per_1": 0.0767
+    }
+   ]
+  },
+  {
+   "model": "ml_net_5m",
+   "expiry_m": 5,
+   "buckets": [
+    {
+     "bucket": "top 20-5%",
+     "n": 210438,
+     "wins": 110304,
+     "wr": 52.42,
+     "lo": 52.15,
+     "hi": 52.69,
+     "lo_naive": 52.2,
+     "hi_naive": 52.63,
+     "days": 696,
+     "ev_per_1": -0.0565
+    },
+    {
+     "bucket": "top 5-1%",
+     "n": 67773,
+     "wins": 36457,
+     "wr": 53.79,
+     "lo": 53.34,
+     "hi": 54.24,
+     "lo_naive": 53.42,
+     "hi_naive": 54.17,
+     "days": 696,
+     "ev_per_1": -0.0317
+    },
+    {
+     "bucket": "top 1-0.2%",
+     "n": 14839,
+     "wins": 8208,
+     "wr": 55.31,
+     "lo": 54.41,
+     "hi": 56.22,
+     "lo_naive": 54.51,
+     "hi_naive": 56.11,
+     "days": 696,
+     "ev_per_1": -0.0044
+    },
+    {
+     "bucket": "top 0.2-0.05%",
+     "n": 2914,
+     "wins": 1637,
+     "wr": 56.18,
+     "lo": 54.23,
+     "hi": 58.12,
+     "lo_naive": 54.38,
+     "hi_naive": 57.98,
+     "days": 520,
+     "ev_per_1": 0.0112
+    },
+    {
+     "bucket": "top 0.05%",
+     "n": 794,
+     "wins": 459,
+     "wr": 57.81,
+     "lo": 54.02,
+     "hi": 61.59,
+     "lo_naive": 54.37,
+     "hi_naive": 61.24,
+     "days": 287,
+     "ev_per_1": 0.0406
+    }
+   ]
+  },
+  {
+   "model": "ml_bins_1m",
+   "expiry_m": 5,
+   "buckets": [
+    {
+     "bucket": "top 20-5%",
+     "n": 196329,
+     "wins": 103968,
+     "wr": 52.96,
+     "lo": 52.68,
+     "hi": 53.23,
+     "lo_naive": 52.74,
+     "hi_naive": 53.18,
+     "days": 696,
+     "ev_per_1": -0.0468
+    },
+    {
+     "bucket": "top 5-1%",
+     "n": 65321,
+     "wins": 35397,
+     "wr": 54.19,
+     "lo": 53.73,
+     "hi": 54.64,
+     "lo_naive": 53.81,
+     "hi_naive": 54.57,
+     "days": 696,
+     "ev_per_1": -0.0246
+    },
+    {
+     "bucket": "top 1-0.2%",
+     "n": 17317,
+     "wins": 9544,
+     "wr": 55.11,
+     "lo": 54.26,
+     "hi": 55.96,
+     "lo_naive": 54.37,
+     "hi_naive": 55.85,
+     "days": 695,
+     "ev_per_1": -0.008
+    },
+    {
+     "bucket": "top 0.2-0.05%",
+     "n": 3585,
+     "wins": 1979,
+     "wr": 55.2,
+     "lo": 53.47,
+     "hi": 56.94,
+     "lo_naive": 53.57,
+     "hi_naive": 56.83,
+     "days": 592,
+     "ev_per_1": -0.0064
+    },
+    {
+     "bucket": "top 0.05%",
+     "n": 1085,
+     "wins": 646,
+     "wr": 59.54,
+     "lo": 56.65,
+     "hi": 62.43,
+     "lo_naive": 56.62,
+     "hi_naive": 62.46,
+     "days": 230,
+     "ev_per_1": 0.0717
+    }
+   ]
+  },
+  {
+   "model": "ml_logit_10m",
+   "expiry_m": 10,
+   "buckets": [
+    {
+     "bucket": "top 20-5%",
+     "n": 121653,
+     "wins": 64558,
+     "wr": 53.07,
+     "lo": 52.72,
+     "hi": 53.41,
+     "lo_naive": 52.79,
+     "hi_naive": 53.35,
+     "days": 696,
+     "ev_per_1": -0.0448
+    },
+    {
+     "bucket": "top 5-1%",
+     "n": 35602,
+     "wins": 19529,
+     "wr": 54.85,
+     "lo": 54.23,
+     "hi": 55.48,
+     "lo_naive": 54.34,
+     "hi_naive": 55.37,
+     "days": 696,
+     "ev_per_1": -0.0126
+    },
+    {
+     "bucket": "top 1-0.2%",
+     "n": 6713,
+     "wins": 3780,
+     "wr": 56.31,
+     "lo": 54.9,
+     "hi": 57.72,
+     "lo_naive": 55.12,
+     "hi_naive": 57.5,
+     "days": 540,
+     "ev_per_1": 0.0136
+    },
+    {
+     "bucket": "top 0.2-0.05%",
+     "n": 1265,
+     "wins": 724,
+     "wr": 57.23,
+     "lo": 54.41,
+     "hi": 60.06,
+     "lo_naive": 54.51,
+     "hi_naive": 59.96,
+     "days": 228,
+     "ev_per_1": 0.0302
+    },
+    {
+     "bucket": "top 0.05%",
+     "n": 367,
+     "wins": 234,
+     "wr": 63.76,
+     "lo": 57.61,
+     "hi": 69.91,
+     "lo_naive": 58.84,
+     "hi_naive": 68.68,
+     "days": 130,
+     "ev_per_1": 0.1477
+    }
+   ]
+  },
+  {
+   "model": "ml_net_10m",
+   "expiry_m": 10,
+   "buckets": [
+    {
+     "bucket": "top 20-5%",
+     "n": 132415,
+     "wins": 69921,
+     "wr": 52.8,
+     "lo": 52.47,
+     "hi": 53.14,
+     "lo_naive": 52.54,
+     "hi_naive": 53.07,
+     "days": 696,
+     "ev_per_1": -0.0495
+    },
+    {
+     "bucket": "top 5-1%",
+     "n": 43478,
+     "wins": 23570,
+     "wr": 54.21,
+     "lo": 53.66,
+     "hi": 54.77,
+     "lo_naive": 53.74,
+     "hi_naive": 54.68,
+     "days": 696,
+     "ev_per_1": -0.0242
+    },
+    {
+     "bucket": "top 1-0.2%",
+     "n": 10637,
+     "wins": 6001,
+     "wr": 56.42,
+     "lo": 55.31,
+     "hi": 57.52,
+     "lo_naive": 55.47,
+     "hi_naive": 57.36,
+     "days": 601,
+     "ev_per_1": 0.0155
+    },
+    {
+     "bucket": "top 0.2-0.05%",
+     "n": 2449,
+     "wins": 1371,
+     "wr": 55.98,
+     "lo": 53.66,
+     "hi": 58.3,
+     "lo_naive": 54.02,
+     "hi_naive": 57.95,
+     "days": 306,
+     "ev_per_1": 0.0077
+    },
+    {
+     "bucket": "top 0.05%",
+     "n": 652,
+     "wins": 379,
+     "wr": 58.13,
+     "lo": 54.11,
+     "hi": 62.15,
+     "lo_naive": 54.34,
+     "hi_naive": 61.92,
+     "days": 205,
+     "ev_per_1": 0.0463
+    }
+   ]
+  },
+  {
+   "model": "ml_logit_10m",
+   "expiry_m": 15,
+   "buckets": [
+    {
+     "bucket": "top 20-5%",
+     "n": 96517,
+     "wins": 51308,
+     "wr": 53.16,
+     "lo": 52.78,
+     "hi": 53.54,
+     "lo_naive": 52.84,
+     "hi_naive": 53.47,
+     "days": 696,
+     "ev_per_1": -0.0431
+    },
+    {
+     "bucket": "top 5-1%",
+     "n": 30460,
+     "wins": 16746,
+     "wr": 54.98,
+     "lo": 54.29,
+     "hi": 55.67,
+     "lo_naive": 54.42,
+     "hi_naive": 55.54,
+     "days": 696,
+     "ev_per_1": -0.0104
+    },
+    {
+     "bucket": "top 1-0.2%",
+     "n": 5913,
+     "wins": 3364,
+     "wr": 56.89,
+     "lo": 55.45,
+     "hi": 58.33,
+     "lo_naive": 55.63,
+     "hi_naive": 58.15,
+     "days": 540,
+     "ev_per_1": 0.024
+    },
+    {
+     "bucket": "top 0.2-0.05%",
+     "n": 1164,
+     "wins": 672,
+     "wr": 57.73,
+     "lo": 54.73,
+     "hi": 60.74,
+     "lo_naive": 54.89,
+     "hi_naive": 60.57,
+     "days": 227,
+     "ev_per_1": 0.0392
+    },
+    {
+     "bucket": "top 0.05%",
+     "n": 342,
+     "wins": 210,
+     "wr": 61.4,
+     "lo": 55.08,
+     "hi": 67.72,
+     "lo_naive": 56.24,
+     "hi_naive": 66.56,
+     "days": 130,
+     "ev_per_1": 0.1053
+    }
+   ]
+  }
+ ],
+ "z_stretch_unseen": [
+  {
+   "filter": "any volatility",
+   "z_from": 2.0,
+   "z_to": 2.5,
+   "n": 93798,
+   "wins": 49943,
+   "wr": 53.25,
+   "lo": 52.87,
+   "hi": 53.62,
+   "lo_naive": 52.93,
+   "hi_naive": 53.56,
+   "days": 696,
+   "ev_per_1": -0.0416
+  },
+  {
+   "filter": "any volatility",
+   "z_from": 2.5,
+   "z_to": 3.0,
+   "n": 44453,
+   "wins": 24375,
+   "wr": 54.83,
+   "lo": 54.3,
+   "hi": 55.36,
+   "lo_naive": 54.37,
+   "hi_naive": 55.3,
+   "days": 696,
+   "ev_per_1": -0.013
+  },
+  {
+   "filter": "any volatility",
+   "z_from": 3.0,
+   "z_to": 3.5,
+   "n": 19146,
+   "wins": 10682,
+   "wr": 55.79,
+   "lo": 54.96,
+   "hi": 56.62,
+   "lo_naive": 55.09,
+   "hi_naive": 56.5,
+   "days": 696,
+   "ev_per_1": 0.0043
+  },
+  {
+   "filter": "any volatility",
+   "z_from": 3.5,
+   "z_to": 4.0,
+   "n": 8066,
+   "wins": 4598,
+   "wr": 57.0,
+   "lo": 55.74,
+   "hi": 58.27,
+   "lo_naive": 55.92,
+   "hi_naive": 58.09,
+   "days": 696,
+   "ev_per_1": 0.0261
+  },
+  {
+   "filter": "any volatility",
+   "z_from": 4.0,
+   "z_to": 5.0,
+   "n": 3946,
+   "wins": 2278,
+   "wr": 57.73,
+   "lo": 55.87,
+   "hi": 59.59,
+   "lo_naive": 56.19,
+   "hi_naive": 59.27,
+   "days": 683,
+   "ev_per_1": 0.0391
+  },
+  {
+   "filter": "any volatility",
+   "z_from": 5.0,
+   "z_to": 99.0,
+   "n": 962,
+   "wins": 576,
+   "wr": 59.88,
+   "lo": 56.1,
+   "hi": 63.65,
+   "lo_naive": 56.78,
+   "hi_naive": 62.97,
+   "days": 418,
+   "ev_per_1": 0.0778
+  },
+  {
+   "filter": "volatility above 1.25x normal",
+   "z_from": 2.0,
+   "z_to": 2.5,
+   "n": 36695,
+   "wins": 19582,
+   "wr": 53.36,
+   "lo": 52.75,
+   "hi": 53.98,
+   "lo_naive": 52.85,
+   "hi_naive": 53.87,
+   "days": 696,
+   "ev_per_1": -0.0394
+  },
+  {
+   "filter": "volatility above 1.25x normal",
+   "z_from": 2.5,
+   "z_to": 3.0,
+   "n": 22413,
+   "wins": 12274,
+   "wr": 54.76,
+   "lo": 54.03,
+   "hi": 55.5,
+   "lo_naive": 54.11,
+   "hi_naive": 55.41,
+   "days": 696,
+   "ev_per_1": -0.0143
+  },
+  {
+   "filter": "volatility above 1.25x normal",
+   "z_from": 3.0,
+   "z_to": 3.5,
+   "n": 11879,
+   "wins": 6630,
+   "wr": 55.81,
+   "lo": 54.78,
+   "hi": 56.85,
+   "lo_naive": 54.92,
+   "hi_naive": 56.71,
+   "days": 696,
+   "ev_per_1": 0.0046
+  },
+  {
+   "filter": "volatility above 1.25x normal",
+   "z_from": 3.5,
+   "z_to": 4.0,
+   "n": 5971,
+   "wins": 3415,
+   "wr": 57.19,
+   "lo": 55.74,
+   "hi": 58.65,
+   "lo_naive": 55.94,
+   "hi_naive": 58.45,
+   "days": 695,
+   "ev_per_1": 0.0295
+  },
+  {
+   "filter": "volatility above 1.25x normal",
+   "z_from": 4.0,
+   "z_to": 5.0,
+   "n": 3335,
+   "wins": 1927,
+   "wr": 57.78,
+   "lo": 55.76,
+   "hi": 59.81,
+   "lo_naive": 56.1,
+   "hi_naive": 59.46,
+   "days": 661,
+   "ev_per_1": 0.0401
+  },
+  {
+   "filter": "volatility above 1.25x normal",
+   "z_from": 5.0,
+   "z_to": 99.0,
+   "n": 909,
+   "wins": 545,
+   "wr": 59.96,
+   "lo": 56.05,
+   "hi": 63.86,
+   "lo_naive": 56.77,
+   "hi_naive": 63.14,
+   "days": 401,
+   "ev_per_1": 0.0792
+  }
+ ]
+}

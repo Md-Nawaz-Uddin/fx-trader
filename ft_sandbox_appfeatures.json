@@ -1,0 +1,126 @@
+{
+ "generated_utc": "2026-12-05 07:56:22",
+ "note": "Fee is the most you could pay per $1 stake and still break even versus leaving the ticket alone. Olymp feed from 21 Aug 2025.",
+ "rules": [
+  {
+   "id": "ml_bins_1m_top1|all|5m|ETHUSD",
+   "hold_m": 5,
+   "flip_down_n": 1605,
+   "flip_original_still_wins_pct": 32.15,
+   "flip_fee_cents_max": 64.3,
+   "extend_down_n": 1543,
+   "extend_saved_pct": 23.46,
+   "extend_fee_cents_max": 42.2
+  },
+  {
+   "id": "ml_net_5m_top5|adx_hi|10m|ETHUSD",
+   "hold_m": 10,
+   "flip_down_n": 2549,
+   "flip_original_still_wins_pct": 28.21,
+   "flip_fee_cents_max": 78.5,
+   "extend_down_n": 2486,
+   "extend_saved_pct": 27.43,
+   "extend_fee_cents_max": 49.4
+  },
+  {
+   "id": "ml_logit_5m_top5|adx_hi|10m|ETHUSD",
+   "hold_m": 10,
+   "flip_down_n": 2093,
+   "flip_original_still_wins_pct": 27.71,
+   "flip_fee_cents_max": 80.2,
+   "extend_down_n": 2064,
+   "extend_saved_pct": 27.91,
+   "extend_fee_cents_max": 50.2
+  },
+  {
+   "id": "ml_logit_10m_top5|all|15m|ETHUSD",
+   "hold_m": 15,
+   "flip_down_n": 2986,
+   "flip_original_still_wins_pct": 29.44,
+   "flip_fee_cents_max": 74.0,
+   "extend_down_n": 2960,
+   "extend_saved_pct": 26.35,
+   "extend_fee_cents_max": 47.4
+  },
+  {
+   "id": "donch_break_240~inv|vol_hi|15m|ETHUSD",
+   "hold_m": 15,
+   "flip_down_n": 1399,
+   "flip_original_still_wins_pct": 25.52,
+   "flip_fee_cents_max": 88.1,
+   "extend_down_n": 1429,
+   "extend_saved_pct": 24.07,
+   "extend_fee_cents_max": 43.3
+  },
+  {
+   "id": "ml_bins_5m_top5|vol_hi|5m|ETHUSD",
+   "hold_m": 5,
+   "flip_down_n": 2425,
+   "flip_original_still_wins_pct": 29.69,
+   "flip_fee_cents_max": 73.1,
+   "extend_down_n": 2415,
+   "extend_saved_pct": 25.55,
+   "extend_fee_cents_max": 46.0
+  },
+  {
+   "id": "ml_logit_10m_top5|weekday|15m|ALL",
+   "hold_m": 15,
+   "flip_down_n": 4269,
+   "flip_original_still_wins_pct": 26.49,
+   "flip_fee_cents_max": 84.6,
+   "extend_down_n": 4340,
+   "extend_saved_pct": 24.77,
+   "extend_fee_cents_max": 44.6
+  },
+  {
+   "id": "z120_snap3.0|all|10m|ALL",
+   "hold_m": 10,
+   "flip_down_n": 4748,
+   "flip_original_still_wins_pct": 25.21,
+   "flip_fee_cents_max": 89.2,
+   "extend_down_n": 4867,
+   "extend_saved_pct": 26.42,
+   "extend_fee_cents_max": 47.6
+  },
+  {
+   "id": "ml_logit_1m_top1|all|10m|ALL",
+   "hold_m": 10,
+   "flip_down_n": 4381,
+   "flip_original_still_wins_pct": 24.08,
+   "flip_fee_cents_max": 93.3,
+   "extend_down_n": 4454,
+   "extend_saved_pct": 23.42,
+   "extend_fee_cents_max": 42.2
+  },
+  {
+   "id": "donch_break_240~inv|vol_hi|5m|ALL",
+   "hold_m": 5,
+   "flip_down_n": 5920,
+   "flip_original_still_wins_pct": 30.35,
+   "flip_fee_cents_max": 70.7,
+   "extend_down_n": 5797,
+   "extend_saved_pct": 24.91,
+   "extend_fee_cents_max": 44.8
+  },
+  {
+   "id": "z120_snap3.0|vol_hi|5m|ALL",
+   "hold_m": 5,
+   "flip_down_n": 4455,
+   "flip_original_still_wins_pct": 29.2,
+   "flip_fee_cents_max": 74.9,
+   "extend_down_n": 4419,
+   "extend_saved_pct": 25.25,
+   "extend_fee_cents_max": 45.5
+  },
+  {
+   "id": "ml_net_5m_top5|adx_hi|5m|Bitcoin",
+   "hold_m": 5,
+   "flip_down_n": 2968,
+   "flip_original_still_wins_pct": 32.04,
+   "flip_fee_cents_max": 64.6,
+   "extend_down_n": 2910,
+   "extend_saved_pct": 27.56,
+   "extend_fee_cents_max": 49.6
+  }
+ ]
+}

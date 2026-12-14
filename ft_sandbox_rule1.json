@@ -1,0 +1,57 @@
+{
+ "generated_utc": "2026-12-05 13:34:41",
+ "rule": "ml_bins_1m_top1|all|5m|ETHUSD",
+ "production_changed": false,
+ "baseline": {
+  "choose": {
+   "n": 2171,
+   "wins": 1287,
+   "wr": 59.28,
+   "dollars": 145.6,
+   "loss_days": -194.8,
+   "worst_day": -6.4
+  },
+  "confirm": {
+   "n": 1718,
+   "wins": 1059,
+   "wr": 61.64,
+   "dollars": 188.2,
+   "loss_days": -106.6,
+   "worst_day": -5.6
+  }
+ },
+ "kept": [],
+ "updated_utc": "2026-12-05 13:42:15",
+ "precision_rule": "Keep an edit only when it removes more losses than wins on both windows.",
+ "stack": [],
+ "final_versus_live": {
+  "choose_live": {
+   "n": 2171,
+   "wins": 1287,
+   "losses": 884,
+   "wr": 59.28,
+   "dollars": 145.6
+  },
+  "choose_copy": {
+   "n": 2171,
+   "wins": 1287,
+   "losses": 884,
+   "wr": 59.28,
+   "dollars": 145.6
+  },
+  "confirm_live": {
+   "n": 1718,
+   "wins": 1059,
+   "losses": 659,
+   "wr": 61.64,
+   "dollars": 188.2
+  },
+  "confirm_copy": {
+   "n": 1718,
+   "wins": 1059,
+   "losses": 659,
+   "wr": 61.64,
+   "dollars": 188.2
+  }
+ }
+}

@@ -1,0 +1,217 @@
+{
+ "generated_utc": "2026-12-04 01:29:05",
+ "market": "crypto",
+ "bar_seconds": 60,
+ "payout_pct": 80.0,
+ "breakeven_pct": 55.56,
+ "frozen_at_utc": "2026-12-02 15:11",
+ "data_to_utc": "2026-12-04 01:21",
+ "window": "back (older than the lab data)",
+ "data_from_utc": "2025-10-08 00:00",
+ "lab_data_from_utc": "2026-05-16 00:00",
+ "forward_blocks": 220,
+ "all_rules_by_month": {
+  "2025-10": {
+   "trades": 4560,
+   "wr": 58.33
+  },
+  "2025-11": {
+   "trades": 5577,
+   "wr": 54.71
+  },
+  "2025-12": {
+   "trades": 6017,
+   "wr": 57.52
+  },
+  "2026-01": {
+   "trades": 6339,
+   "wr": 58.08
+  },
+  "2026-02": {
+   "trades": 5844,
+   "wr": 55.94
+  },
+  "2026-03": {
+   "trades": 6536,
+   "wr": 57.18
+  },
+  "2026-04": {
+   "trades": 6359,
+   "wr": 57.84
+  },
+  "2026-05": {
+   "trades": 2882,
+   "wr": 56.87
+  }
+ },
+ "all_rules_by_day": {
+  "days": 218,
+  "tickets_per_day_median": 194,
+  "wr_p10_median_p90": [
+   47.4,
+   57.5,
+   67.6
+  ],
+  "share_days_below_50": 0.17,
+  "share_days_below_breakeven": 0.394,
+  "each_day": null
+ },
+ "rules": [
+  {
+   "id": "ml_bins_1m_top1|all|5m|ETHUSD",
+   "lab": "60.8 / 60.5 / 64.5",
+   "forward_n": 1767,
+   "forward_wins": 1060,
+   "forward_wr": 59.99,
+   "forward_wr_tie_is_loss": 59.89,
+   "forward_lower_adj": 56.14,
+   "forward_z": 6.8,
+   "forward_days": 215,
+   "ev_per_1": 0.0798,
+   "status": "PASS"
+  },
+  {
+   "id": "ml_net_5m_top5|adx_hi|10m|ETHUSD",
+   "lab": "60.5 / 61.5 / 60.5",
+   "forward_n": 2886,
+   "forward_wins": 1664,
+   "forward_wr": 57.66,
+   "forward_wr_tie_is_loss": 57.6,
+   "forward_lower_adj": 54.77,
+   "forward_z": 6.97,
+   "forward_days": 219,
+   "ev_per_1": 0.0378,
+   "status": "undecided"
+  },
+  {
+   "id": "ml_logit_5m_top5|adx_hi|10m|ETHUSD",
+   "lab": "60.5 / 62.9 / 60.9",
+   "forward_n": 2460,
+   "forward_wins": 1430,
+   "forward_wr": 58.13,
+   "forward_wr_tie_is_loss": 58.06,
+   "forward_lower_adj": 54.96,
+   "forward_z": 6.74,
+   "forward_days": 219,
+   "ev_per_1": 0.0463,
+   "status": "undecided"
+  },
+  {
+   "id": "ml_logit_10m_top5|all|15m|ETHUSD",
+   "lab": "60.4 / 60.5 / 61.0",
+   "forward_n": 3347,
+   "forward_wins": 1888,
+   "forward_wr": 56.41,
+   "forward_wr_tie_is_loss": 56.39,
+   "forward_lower_adj": 53.8,
+   "forward_z": 6.45,
+   "forward_days": 219,
+   "ev_per_1": 0.0154,
+   "status": "undecided"
+  },
+  {
+   "id": "donch_break_240~inv|vol_hi|15m|ETHUSD",
+   "lab": "60.0 / 61.5 / 63.8",
+   "forward_n": 1578,
+   "forward_wins": 870,
+   "forward_wr": 55.13,
+   "forward_wr_tie_is_loss": 55.1,
+   "forward_lower_adj": 51.81,
+   "forward_z": 4.08,
+   "forward_days": 219,
+   "ev_per_1": -0.0076,
+   "status": "undecided"
+  },
+  {
+   "id": "ml_bins_5m_top5|vol_hi|5m|ETHUSD",
+   "lab": "60.1 / 60.3 / 59.9",
+   "forward_n": 2689,
+   "forward_wins": 1564,
+   "forward_wr": 58.16,
+   "forward_wr_tie_is_loss": 58.14,
+   "forward_lower_adj": 55.39,
+   "forward_z": 7.71,
+   "forward_days": 219,
+   "ev_per_1": 0.0469,
+   "status": "undecided"
+  },
+  {
+   "id": "ml_bins_1m_top5|vol_hi|3m|ETHUSD",
+   "lab": "59.2 / 58.8 / 59.4",
+   "forward_n": 3077,
+   "forward_wins": 1796,
+   "forward_wr": 58.37,
+   "forward_wr_tie_is_loss": 58.25,
+   "forward_lower_adj": 55.62,
+   "forward_z": 7.97,
+   "forward_days": 219,
+   "ev_per_1": 0.0506,
+   "status": "PASS"
+  },
+  {
+   "id": "ml_logit_10m_top5|weekday|15m|ALL",
+   "lab": "58.5 / 58.8 / 59.9",
+   "forward_n": 4676,
+   "forward_wins": 2566,
+   "forward_wr": 54.88,
+   "forward_wr_tie_is_loss": 54.54,
+   "forward_lower_adj": 52.19,
+   "forward_z": 4.78,
+   "forward_days": 157,
+   "ev_per_1": -0.0122,
+   "status": "undecided"
+  },
+  {
+   "id": "z120_snap3.0|all|10m|ALL",
+   "lab": "58.4 / 58.3 / 59.2",
+   "forward_n": 5453,
+   "forward_wins": 3127,
+   "forward_wr": 57.34,
+   "forward_wr_tie_is_loss": 56.7,
+   "forward_lower_adj": 54.89,
+   "forward_z": 7.86,
+   "forward_days": 219,
+   "ev_per_1": 0.0322,
+   "status": "undecided"
+  },
+  {
+   "id": "ml_logit_1m_top1|all|10m|ALL",
+   "lab": "58.1 / 59.7 / 60.7",
+   "forward_n": 4900,
+   "forward_wins": 2773,
+   "forward_wr": 56.59,
+   "forward_wr_tie_is_loss": 55.96,
+   "forward_lower_adj": 53.95,
+   "forward_z": 6.56,
+   "forward_days": 219,
+   "ev_per_1": 0.0187,
+   "status": "undecided"
+  },
+  {
+   "id": "donch_break_240~inv|vol_hi|5m|ALL",
+   "lab": "58.2 / 58.1 / 58.0",
+   "forward_n": 6239,
+   "forward_wins": 3547,
+   "forward_wr": 56.85,
+   "forward_wr_tie_is_loss": 56.29,
+   "forward_lower_adj": 54.72,
+   "forward_z": 8.46,
+   "forward_days": 219,
+   "ev_per_1": 0.0233,
+   "status": "undecided"
+  },
+  {
+   "id": "z120_snap3.0|vol_hi|5m|ALL",
+   "lab": "60.2 / 58.0 / 58.4",
+   "forward_n": 5042,
+   "forward_wins": 2892,
+   "forward_wr": 57.36,
+   "forward_wr_tie_is_loss": 56.77,
+   "forward_lower_adj": 54.55,
+   "forward_z": 6.89,
+   "forward_days": 219,
+   "ev_per_1": 0.0324,
+   "status": "undecided"
+  }
+ ]
+}

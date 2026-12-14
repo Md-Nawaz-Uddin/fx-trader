@@ -1,0 +1,375 @@
+{
+  "ts_utc": "2026-08-09 04:36:56",
+  "pair_hours": 218.9,
+  "up_bars": 4556,
+  "baseline_qualify_n": 31,
+  "baseline": {
+    "n": 31,
+    "wins": 13,
+    "wr_pct": 41.9,
+    "edge_vs_be": -12.1
+  },
+  "payout_be_pct": 54.0,
+  "min_n": 25,
+  "step": 1,
+  "top_viable": [
+    {
+      "name": "hard+macd_pos_accel",
+      "on": "hard_ok",
+      "n": 81,
+      "wins": 43,
+      "wr_pct": 53.1,
+      "edge_vs_be": -0.9
+    },
+    {
+      "name": "hard+macd_accel",
+      "on": "hard_ok",
+      "n": 238,
+      "wins": 115,
+      "wr_pct": 48.3,
+      "edge_vs_be": -5.7
+    },
+    {
+      "name": "base+chg_ge_0.004+rsi_ge_58",
+      "n": 25,
+      "wins": 12,
+      "wr_pct": 48.0,
+      "edge_vs_be": -6.0
+    },
+    {
+      "name": "base+chg_ge_0.004+rsi_ge_58+rsi_ge_52",
+      "n": 25,
+      "wins": 12,
+      "wr_pct": 48.0,
+      "edge_vs_be": -6.0
+    },
+    {
+      "name": "base+chg_ge_0.004+rsi_ge_58+rsi_ge_55",
+      "n": 25,
+      "wins": 12,
+      "wr_pct": 48.0,
+      "edge_vs_be": -6.0
+    },
+    {
+      "name": "base+chg_ge_0.004+rsi_ge_58+macd_pos",
+      "n": 25,
+      "wins": 12,
+      "wr_pct": 48.0,
+      "edge_vs_be": -6.0
+    },
+    {
+      "name": "base+chg_ge_0.004+rsi_ge_58+not_inside_sr",
+      "n": 25,
+      "wins": 12,
+      "wr_pct": 48.0,
+      "edge_vs_be": -6.0
+    },
+    {
+      "name": "hard+chg_0.003_0.015",
+      "on": "hard_ok",
+      "n": 192,
+      "wins": 91,
+      "wr_pct": 47.4,
+      "edge_vs_be": -6.6
+    },
+    {
+      "name": "hard+swing_0.35_0.80",
+      "on": "hard_ok",
+      "n": 628,
+      "wins": 293,
+      "wr_pct": 46.7,
+      "edge_vs_be": -7.3
+    },
+    {
+      "name": "hard+ema_atr_le_0.8",
+      "on": "hard_ok",
+      "n": 519,
+      "wins": 242,
+      "wr_pct": 46.6,
+      "edge_vs_be": -7.4
+    },
+    {
+      "name": "hard+rsi_ge_58",
+      "on": "hard_ok",
+      "n": 417,
+      "wins": 193,
+      "wr_pct": 46.3,
+      "edge_vs_be": -7.7
+    },
+    {
+      "name": "hard+adx_ge_32",
+      "on": "hard_ok",
+      "n": 820,
+      "wins": 379,
+      "wr_pct": 46.2,
+      "edge_vs_be": -7.8
+    },
+    {
+      "name": "hard+macd_pos",
+      "on": "hard_ok",
+      "n": 357,
+      "wins": 165,
+      "wr_pct": 46.2,
+      "edge_vs_be": -7.8
+    },
+    {
+      "name": "hard+adx_30_45",
+      "on": "hard_ok",
+      "n": 605,
+      "wins": 279,
+      "wr_pct": 46.1,
+      "edge_vs_be": -7.9
+    },
+    {
+      "name": "hard+rsi_ge_52",
+      "on": "hard_ok",
+      "n": 599,
+      "wins": 276,
+      "wr_pct": 46.1,
+      "edge_vs_be": -7.9
+    },
+    {
+      "name": "hard+htf5_up",
+      "on": "hard_ok",
+      "n": 928,
+      "wins": 427,
+      "wr_pct": 46.0,
+      "edge_vs_be": -8.0
+    },
+    {
+      "name": "hard+htf15_up",
+      "on": "hard_ok",
+      "n": 928,
+      "wins": 427,
+      "wr_pct": 46.0,
+      "edge_vs_be": -8.0
+    },
+    {
+      "name": "hard+htf_both_up",
+      "on": "hard_ok",
+      "n": 928,
+      "wins": 427,
+      "wr_pct": 46.0,
+      "edge_vs_be": -8.0
+    },
+    {
+      "name": "hard+htf5_up_or_flat",
+      "on": "hard_ok",
+      "n": 928,
+      "wins": 427,
+      "wr_pct": 46.0,
+      "edge_vs_be": -8.0
+    },
+    {
+      "name": "hard+adx_30_50",
+      "on": "hard_ok",
+      "n": 737,
+      "wins": 339,
+      "wr_pct": 46.0,
+      "edge_vs_be": -8.0
+    },
+    {
+      "name": "hard+swing_le_0.75",
+      "on": "hard_ok",
+      "n": 619,
+      "wins": 284,
+      "wr_pct": 45.9,
+      "edge_vs_be": -8.1
+    },
+    {
+      "name": "hard+rsi_ge_55",
+      "on": "hard_ok",
+      "n": 512,
+      "wins": 234,
+      "wr_pct": 45.7,
+      "edge_vs_be": -8.3
+    },
+    {
+      "name": "hard+chg_ge_0.004",
+      "on": "hard_ok",
+      "n": 221,
+      "wins": 101,
+      "wr_pct": 45.7,
+      "edge_vs_be": -8.3
+    },
+    {
+      "name": "hard+stoch_turn",
+      "on": "hard_ok",
+      "n": 88,
+      "wins": 40,
+      "wr_pct": 45.5,
+      "edge_vs_be": -8.5
+    },
+    {
+      "name": "hard+not_inside_sr",
+      "on": "hard_ok",
+      "n": 756,
+      "wins": 343,
+      "wr_pct": 45.4,
+      "edge_vs_be": -8.6
+    }
+  ],
+  "high_wr_low_n": [],
+  "singles_on_baseline": [
+    {
+      "name": "base+macd_accel",
+      "on": "baseline",
+      "n": 16,
+      "wins": 9,
+      "wr_pct": 56.2,
+      "edge_vs_be": 2.2
+    },
+    {
+      "name": "base+macd_pos_accel",
+      "on": "baseline",
+      "n": 16,
+      "wins": 9,
+      "wr_pct": 56.2,
+      "edge_vs_be": 2.2
+    },
+    {
+      "name": "base+stoch_turn",
+      "on": "baseline",
+      "n": 10,
+      "wins": 5,
+      "wr_pct": 50.0,
+      "edge_vs_be": -4.0
+    },
+    {
+      "name": "base+rsi_52_68",
+      "on": "baseline",
+      "n": 19,
+      "wins": 9,
+      "wr_pct": 47.4,
+      "edge_vs_be": -6.6
+    },
+    {
+      "name": "base+rsi_le_70",
+      "on": "baseline",
+      "n": 22,
+      "wins": 10,
+      "wr_pct": 45.5,
+      "edge_vs_be": -8.5
+    },
+    {
+      "name": "base+chg_ge_0.004",
+      "on": "baseline",
+      "n": 29,
+      "wins": 13,
+      "wr_pct": 44.8,
+      "edge_vs_be": -9.2
+    },
+    {
+      "name": "base+rsi_ge_58",
+      "on": "baseline",
+      "n": 27,
+      "wins": 12,
+      "wr_pct": 44.4,
+      "edge_vs_be": -9.6
+    },
+    {
+      "name": "base+rsi_ge_52",
+      "on": "baseline",
+      "n": 31,
+      "wins": 13,
+      "wr_pct": 41.9,
+      "edge_vs_be": -12.1
+    },
+    {
+      "name": "base+rsi_ge_55",
+      "on": "baseline",
+      "n": 31,
+      "wins": 13,
+      "wr_pct": 41.9,
+      "edge_vs_be": -12.1
+    },
+    {
+      "name": "base+macd_pos",
+      "on": "baseline",
+      "n": 31,
+      "wins": 13,
+      "wr_pct": 41.9,
+      "edge_vs_be": -12.1
+    },
+    {
+      "name": "base+not_inside_sr",
+      "on": "baseline",
+      "n": 31,
+      "wins": 13,
+      "wr_pct": 41.9,
+      "edge_vs_be": -12.1
+    },
+    {
+      "name": "base+htf5_up",
+      "on": "baseline",
+      "n": 31,
+      "wins": 13,
+      "wr_pct": 41.9,
+      "edge_vs_be": -12.1
+    },
+    {
+      "name": "base+htf15_up",
+      "on": "baseline",
+      "n": 31,
+      "wins": 13,
+      "wr_pct": 41.9,
+      "edge_vs_be": -12.1
+    },
+    {
+      "name": "base+htf_both_up",
+      "on": "baseline",
+      "n": 31,
+      "wins": 13,
+      "wr_pct": 41.9,
+      "edge_vs_be": -12.1
+    },
+    {
+      "name": "base+htf5_up_or_flat",
+      "on": "baseline",
+      "n": 31,
+      "wins": 13,
+      "wr_pct": 41.9,
+      "edge_vs_be": -12.1
+    },
+    {
+      "name": "base+reject",
+      "on": "baseline",
+      "n": 24,
+      "wins": 10,
+      "wr_pct": 41.7,
+      "edge_vs_be": -12.3
+    },
+    {
+      "name": "base+adx_30_45",
+      "on": "baseline",
+      "n": 24,
+      "wins": 10,
+      "wr_pct": 41.7,
+      "edge_vs_be": -12.3
+    },
+    {
+      "name": "base+room_ge_0.8",
+      "on": "baseline",
+      "n": 29,
+      "wins": 12,
+      "wr_pct": 41.4,
+      "edge_vs_be": -12.6
+    },
+    {
+      "name": "base+adx_30_50",
+      "on": "baseline",
+      "n": 27,
+      "wins": 11,
+      "wr_pct": 40.7,
+      "edge_vs_be": -13.3
+    },
+    {
+      "name": "base+adx_ge_32",
+      "on": "baseline",
+      "n": 27,
+      "wins": 11,
+      "wr_pct": 40.7,
+      "edge_vs_be": -13.3
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+ "generated_utc": "2026-12-05 14:12:58",
+ "full": {
+  "live now": {
+   "n": 77216,
+   "wins": 44574,
+   "losses": 32070,
+   "wr": 57.73,
+   "dollars": 3589.2,
+   "loss_days": -2323.4,
+   "worst_day": -57.4,
+   "days_stopped": 0,
+   "skipped": {
+    "direction": 0,
+    "day": 0,
+    "full": 10712,
+    "dup": 0
+   }
+  },
+  "one bet per coin and direction each minute": {
+   "n": 59382,
+   "wins": 34127,
+   "losses": 24726,
+   "wr": 57.47,
+   "dollars": 2575.6,
+   "loss_days": -1917.8,
+   "worst_day": -47.0,
+   "days_stopped": 0,
+   "skipped": {
+    "direction": 0,
+    "day": 0,
+    "full": 2789,
+    "dup": 55013
+   }
+  },
+  "also skip a 2% move from today's open": {
+   "n": 65250,
+   "wins": 37580,
+   "losses": 27150,
+   "wr": 57.59,
+   "dollars": 2914.0,
+   "loss_days": -2257.8,
+   "worst_day": -49.4,
+   "days_stopped": 0,
+   "skipped": {
+    "direction": 0,
+    "day": 0,
+    "full": 8399,
+    "dup": 0
+   }
+  },
+  "also skip a 3% move from today's open": {
+   "n": 71543,
+   "wins": 41203,
+   "losses": 29787,
+   "wr": 57.59,
+   "dollars": 3175.4,
+   "loss_days": -2320.6,
+   "worst_day": -57.2,
+   "days_stopped": 0,
+   "skipped": {
+    "direction": 0,
+    "day": 0,
+    "full": 9676,
+    "dup": 0
+   }
+  },
+  "also skip a 2% move over the last 2 hours": {
+   "n": 73926,
+   "wins": 42722,
+   "losses": 30644,
+   "wr": 57.79,
+   "dollars": 3533.6,
+   "loss_days": -2286.0,
+   "worst_day": -57.0,
+   "days_stopped": 0,
+   "skipped": {
+    "direction": 0,
+    "day": 0,
+    "full": 10160,
+    "dup": 0
+   }
+  }
+ },
+ "later": {
+  "live now": {
+   "n": 34348,
+   "wins": 20209,
+   "losses": 13810,
+   "wr": 58.84,
+   "dollars": 2357.2,
+   "loss_days": -662.4,
+   "worst_day": -39.6,
+   "days_stopped": 0,
+   "skipped": {
+    "direction": 0,
+    "day": 0,
+    "full": 4775,
+    "dup": 0
+   }
+  },
+  "one bet per coin and direction each minute": {
+   "n": 26435,
+   "wins": 15423,
+   "losses": 10708,
+   "wr": 58.34,
+   "dollars": 1630.4,
+   "loss_days": -621.0,
+   "worst_day": -34.0,
+   "days_stopped": 0,
+   "skipped": {
+    "direction": 0,
+    "day": 0,
+    "full": 1199,
+    "dup": 24442
+   }
+  },
+  "also skip a 2% move from today's open": {
+   "n": 30003,
+   "wins": 17620,
+   "losses": 12081,
+   "wr": 58.73,
+   "dollars": 2015.0,
+   "loss_days": -607.8,
+   "worst_day": -29.4,
+   "days_stopped": 0,
+   "skipped": {
+    "direction": 0,
+    "day": 0,
+    "full": 3843,
+    "dup": 0
+   }
+  },
+  "also skip a 3% move from today's open": {
+   "n": 32420,
+   "wins": 19058,
+   "losses": 13041,
+   "wr": 58.78,
+   "dollars": 2205.4,
+   "loss_days": -626.4,
+   "worst_day": -38.2,
+   "days_stopped": 0,
+   "skipped": {
+    "direction": 0,
+    "day": 0,
+    "full": 4435,
+    "dup": 0
+   }
+  },
+  "also skip a 2% move over the last 2 hours": {
+   "n": 33311,
+   "wins": 19624,
+   "losses": 13366,
+   "wr": 58.91,
+   "dollars": 2333.2,
+   "loss_days": -617.0,
+   "worst_day": -43.0,
+   "days_stopped": 0,
+   "skipped": {
+    "direction": 0,
+    "day": 0,
+    "full": 4582,
+    "dup": 0
+   }
+  }
+ },
+ "today_blocked_by_2pct_from_first_fill": 18,
+ "today_kept_wins": 8,
+ "today_kept_losses": 13
+}

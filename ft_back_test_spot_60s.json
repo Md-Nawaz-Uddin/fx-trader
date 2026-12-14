@@ -1,0 +1,154 @@
+{
+ "generated_utc": "2026-12-02 16:04:32",
+ "market": "spot",
+ "bar_seconds": 60,
+ "payout_pct": 80.0,
+ "breakeven_pct": 55.56,
+ "frozen_at_utc": "2026-12-02 14:05",
+ "data_to_utc": "2026-12-02 15:49",
+ "window": "back (older than the lab data)",
+ "data_from_utc": "2025-10-08 00:00",
+ "lab_data_from_utc": "2026-02-05 00:00",
+ "forward_blocks": 120,
+ "all_rules_by_month": {
+  "2025-10": {
+   "trades": 2485,
+   "wr": 53.2
+  },
+  "2025-11": {
+   "trades": 3199,
+   "wr": 50.73
+  },
+  "2025-12": {
+   "trades": 3271,
+   "wr": 55.95
+  },
+  "2026-01": {
+   "trades": 3182,
+   "wr": 51.7
+  },
+  "2026-02": {
+   "trades": 422,
+   "wr": 62.09
+  }
+ },
+ "rules": [
+  {
+   "id": "ml_logit_5m_top1|vol_hi|5m|ALL",
+   "lab": "58.1 / 54.9 / 54.9",
+   "forward_n": 2682,
+   "forward_wins": 1448,
+   "forward_wr": 53.99,
+   "forward_wr_tie_is_loss": 53.39,
+   "forward_lower_adj": 49.74,
+   "forward_z": 2.38,
+   "forward_days": 81,
+   "ev_per_1": -0.0282,
+   "status": "undecided"
+  },
+  {
+   "id": "ml_bins_1m_top5|vol_hi|30m|MAJORS",
+   "lab": "55.8 / 54.8 / 55.5",
+   "forward_n": 1594,
+   "forward_wins": 842,
+   "forward_wr": 52.82,
+   "forward_wr_tie_is_loss": 52.53,
+   "forward_lower_adj": 48.88,
+   "forward_z": 1.82,
+   "forward_days": 81,
+   "ev_per_1": -0.0492,
+   "status": "FAIL"
+  },
+  {
+   "id": "ml_logit_5m_top5|vol_hi|15m|MAJORS",
+   "lab": "55.5 / 54.2 / 54.1",
+   "forward_n": 2049,
+   "forward_wins": 1070,
+   "forward_wr": 52.22,
+   "forward_wr_tie_is_loss": 51.79,
+   "forward_lower_adj": 48.31,
+   "forward_z": 1.44,
+   "forward_days": 81,
+   "ev_per_1": -0.06,
+   "status": "FAIL"
+  },
+  {
+   "id": "ml_logit_10m_top1|vol_hi|30m|MAJORS",
+   "lab": "60.5 / 59.6 / 59.1",
+   "forward_n": 698,
+   "forward_wins": 370,
+   "forward_wr": 53.01,
+   "forward_wr_tie_is_loss": 52.78,
+   "forward_lower_adj": 46.19,
+   "forward_z": 1.12,
+   "forward_days": 81,
+   "ev_per_1": -0.0458,
+   "status": "undecided"
+  },
+  {
+   "id": "ml_logit_30m_top1|vol_hi|30m|ALL",
+   "lab": "57.5 / 56.7 / 56.4",
+   "forward_n": 1310,
+   "forward_wins": 700,
+   "forward_wr": 53.44,
+   "forward_wr_tie_is_loss": 53.23,
+   "forward_lower_adj": 47.44,
+   "forward_z": 1.45,
+   "forward_days": 81,
+   "ev_per_1": -0.0382,
+   "status": "undecided"
+  },
+  {
+   "id": "ml_logit_10m_top1|vol_hi|30m|ALL",
+   "lab": "57.5 / 54.5 / 54.5",
+   "forward_n": 2087,
+   "forward_wins": 1111,
+   "forward_wr": 53.23,
+   "forward_wr_tie_is_loss": 52.88,
+   "forward_lower_adj": 48.63,
+   "forward_z": 1.78,
+   "forward_days": 81,
+   "ev_per_1": -0.0418,
+   "status": "undecided"
+  },
+  {
+   "id": "ml_logit_5m_top1|vol_hi|10m|MAJORS",
+   "lab": "60.6 / 55.5 / 57.2",
+   "forward_n": 787,
+   "forward_wins": 420,
+   "forward_wr": 53.37,
+   "forward_wr_tie_is_loss": 52.9,
+   "forward_lower_adj": 47.59,
+   "forward_z": 1.48,
+   "forward_days": 81,
+   "ev_per_1": -0.0394,
+   "status": "undecided"
+  },
+  {
+   "id": "ml_logit_5m_top1|vol_hi|30m|MAJORS",
+   "lab": "59.9 / 57.1 / 57.8",
+   "forward_n": 680,
+   "forward_wins": 362,
+   "forward_wr": 53.24,
+   "forward_wr_tie_is_loss": 53.08,
+   "forward_lower_adj": 46.84,
+   "forward_z": 1.28,
+   "forward_days": 81,
+   "ev_per_1": -0.0418,
+   "status": "undecided"
+  },
+  {
+   "id": "ml_net_5m_top1|vol_hi|10m|MAJORS",
+   "lab": "61.3 / 57.1 / 57.1",
+   "forward_n": 672,
+   "forward_wins": 359,
+   "forward_wr": 53.42,
+   "forward_wr_tie_is_loss": 52.95,
+   "forward_lower_adj": 47.29,
+   "forward_z": 1.41,
+   "forward_days": 80,
+   "ev_per_1": -0.0384,
+   "status": "undecided"
+  }
+ ]
+}
