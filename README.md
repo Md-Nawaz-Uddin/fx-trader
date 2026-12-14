@@ -4,6 +4,12 @@ Fixed-time USD runner for Olymp. Crypto trades Bitcoin, ETHUSD, and LTCUSD. The 
 
 The commands below assume the clone is at `/home/nawaz/ps-docs`. On another machine, clone there, or edit the paths in both files under `systemd/` before installing them.
 
+The GitHub repo uses SHA-256. The new laptop needs Git 2.42 or newer (`git --version`). Clone with the same SSH key, or add a new key on that machine:
+
+```bash
+git clone git@github.com:Md-Nawaz-Uddin/fx-trader.git
+```
+
 ## 1. Python
 
 Python 3.12. From the clone folder:
